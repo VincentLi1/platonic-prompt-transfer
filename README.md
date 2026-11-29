@@ -4,17 +4,15 @@
 
 **A 135M donor changes how a 7B model answers the same prompt.** The donor reads a new policy, then passes its activations into named slots in the recipient. Swap the donor policy and the answer can change, even though the recipient sees identical text.
 
-[Try the replay](#try-it-in-one-command) · [Results at a glance](#results-at-a-glance) · [Reproduce the experiments](REPRODUCE.md)
+[How it works](#how-it-works) · [Results at a glance](#results-at-a-glance) · [Getting started](#getting-started)
 
-## Try it in one command
+## How it works
 
-```sh
-python3 scripts/demo.py --experiment iheval
-```
-
-Run from the repository root. The replay uses saved predictions from the original 360M run and the Python standard library. The 135M run gave the same answers. Run `python3 scripts/demo.py` for a second example that compares two transferred priorities.
+In this example, the recipient gets an English passage and a policy table with blank values. The donor supplies the internal model state for the English code. Two donor policies lead to different answers to the same question.
 
 ![SmolLM2-135M passes an English-to-red or English-to-blue binding into Qwen2.5-7B. The recipient reads the same English passage and blank policy slots in both runs, returning red and blue respectively.](docs/assets/donor-swap.svg)
+
+This project follows Cheng et al.’s activation alignment work and tests what crosses between models when the information first appears in a prompt. [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 
 ## Results at a glance
 
@@ -30,4 +28,17 @@ Run from the repository root. The replay uses saved predictions from the origina
 
 The scores use greedy next-token answers on held-out cases. The language-policy test adapts six released IHEval passages and is separate from the official benchmark score. See [results and controls](RESULTS.md) for methods, paired scores, and the inference-cost estimates.
 
-This project follows Cheng et al.’s activation alignment work and tests what crosses between models when the information first appears in a prompt. [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+## Getting started
+
+Clone the repository and replay the two demos with Python 3.11. The commands use saved predictions and require no package installs or model downloads.
+
+```sh
+git clone https://github.com/VincentLi1/platonic-prompt-transfer.git
+cd platonic-prompt-transfer
+python3 scripts/demo.py --experiment iheval
+python3 scripts/demo.py
+```
+
+The first demo replays the language-policy swap from the original 360M run. The 135M run gave the same answers. The second demo shows the recipient choosing between two queues using transferred priorities.
+
+For model downloads, environment setup, and live experiment commands, see the [reproduction guide](REPRODUCE.md).
