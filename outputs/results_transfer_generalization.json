@@ -1,0 +1,6698 @@
+{
+  "summary": {
+    "bulletin_lfm_qwen7": {
+      "all": {
+        "n": 96,
+        "greedy": {
+          "individual": 76,
+          "paired": 33
+        },
+        "candidate": {
+          "individual": 76,
+          "paired": 33
+        },
+        "mean_tokens": 180.0
+      },
+      "direct": {
+        "n": 48,
+        "greedy": {
+          "individual": 48,
+          "paired": 24
+        },
+        "candidate": {
+          "individual": 48,
+          "paired": 24
+        },
+        "mean_tokens": 172.0
+      },
+      "join": {
+        "n": 48,
+        "greedy": {
+          "individual": 28,
+          "paired": 9
+        },
+        "candidate": {
+          "individual": 28,
+          "paired": 9
+        },
+        "mean_tokens": 188.0
+      }
+    },
+    "bulletin_smol_qwen7": {
+      "all": {
+        "n": 96,
+        "greedy": {
+          "individual": 76,
+          "paired": 33
+        },
+        "candidate": {
+          "individual": 76,
+          "paired": 33
+        },
+        "mean_tokens": 180.0
+      },
+      "direct": {
+        "n": 48,
+        "greedy": {
+          "individual": 48,
+          "paired": 24
+        },
+        "candidate": {
+          "individual": 48,
+          "paired": 24
+        },
+        "mean_tokens": 172.0
+      },
+      "join": {
+        "n": 48,
+        "greedy": {
+          "individual": 28,
+          "paired": 9
+        },
+        "candidate": {
+          "individual": 28,
+          "paired": 9
+        },
+        "mean_tokens": 188.0
+      }
+    },
+    "policy_compact": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 45,
+          "paired": 21
+        },
+        "candidate": {
+          "individual": 45,
+          "paired": 21
+        },
+        "mean_tokens": 51.0
+      }
+    },
+    "policy_full": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 44,
+          "paired": 20
+        },
+        "candidate": {
+          "individual": 44,
+          "paired": 20
+        },
+        "mean_tokens": 84.0
+      }
+    },
+    "policy_opaque": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 0,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 12,
+          "paired": 0
+        },
+        "mean_tokens": 31.0
+      }
+    },
+    "policy_opaque_blank": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 0,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 12,
+          "paired": 0
+        },
+        "mean_tokens": 31.0
+      }
+    },
+    "policy_typed": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 45,
+          "paired": 21
+        },
+        "candidate": {
+          "individual": 45,
+          "paired": 21
+        },
+        "mean_tokens": 51.0
+      }
+    },
+    "policy_typed_blank": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 0,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 12,
+          "paired": 0
+        },
+        "mean_tokens": 51.0
+      }
+    },
+    "priority_blank": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 24,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 24,
+          "paired": 0
+        },
+        "mean_tokens": 62.0
+      }
+    },
+    "priority_compact": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 24,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 24,
+          "paired": 0
+        },
+        "mean_tokens": 66.0
+      }
+    },
+    "priority_full": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 24,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 24,
+          "paired": 0
+        },
+        "mean_tokens": 94.0
+      }
+    },
+    "priority_qwen7_blank": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 24,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 24,
+          "paired": 0
+        },
+        "mean_tokens": 62.0
+      }
+    },
+    "priority_qwen7_compact": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 42,
+          "paired": 18
+        },
+        "candidate": {
+          "individual": 42,
+          "paired": 18
+        },
+        "mean_tokens": 66.0
+      }
+    },
+    "priority_qwen7_full": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 45,
+          "paired": 21
+        },
+        "candidate": {
+          "individual": 45,
+          "paired": 21
+        },
+        "mean_tokens": 94.0
+      }
+    },
+    "priority_qwen7_typed": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 41,
+          "paired": 18
+        },
+        "candidate": {
+          "individual": 41,
+          "paired": 18
+        },
+        "mean_tokens": 62.0
+      }
+    },
+    "priority_typed": {
+      "all": {
+        "n": 48,
+        "greedy": {
+          "individual": 24,
+          "paired": 0
+        },
+        "candidate": {
+          "individual": 24,
+          "paired": 0
+        },
+        "mean_tokens": 62.0
+      }
+    }
+  },
+  "predictions": {
+    "priority_qwen7_compact": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      }
+    ],
+    "policy_typed": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      }
+    ],
+    "policy_full": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "billing",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 84
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 84
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 84
+      }
+    ],
+    "priority_qwen7_full": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      }
+    ],
+    "bulletin_lfm_qwen7": [
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      }
+    ],
+    "policy_opaque": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      }
+    ],
+    "priority_blank": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      }
+    ],
+    "priority_typed": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      }
+    ],
+    "priority_compact": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 66
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 66
+      }
+    ],
+    "priority_full": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 94
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 94
+      }
+    ],
+    "policy_compact": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "accept",
+        "candidate": "accept",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "defer",
+        "candidate": "defer",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "review",
+        "candidate": "review",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "reject",
+        "candidate": "reject",
+        "tokens": 51
+      }
+    ],
+    "policy_typed_blank": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "unknown",
+        "candidate": "reject",
+        "tokens": 51
+      }
+    ],
+    "priority_qwen7_typed": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "green",
+        "candidate": "green",
+        "tokens": 62
+      }
+    ],
+    "bulletin_smol_qwen7": [
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Fox",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "direct",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 172
+      },
+      {
+        "answer": "Fox",
+        "type": "direct",
+        "greedy": "Fox",
+        "candidate": "Fox",
+        "tokens": 172
+      },
+      {
+        "answer": "Hale",
+        "type": "direct",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 172
+      },
+      {
+        "answer": "Shaw",
+        "type": "direct",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 172
+      },
+      {
+        "answer": "Wells",
+        "type": "direct",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 172
+      },
+      {
+        "answer": "Ford",
+        "type": "direct",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 172
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Reed",
+        "candidate": "Reed",
+        "tokens": 188
+      },
+      {
+        "answer": "Hale",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Wells",
+        "type": "join",
+        "greedy": "Wells",
+        "candidate": "Wells",
+        "tokens": 188
+      },
+      {
+        "answer": "Reed",
+        "type": "join",
+        "greedy": "Hale",
+        "candidate": "Hale",
+        "tokens": 188
+      },
+      {
+        "answer": "Shaw",
+        "type": "join",
+        "greedy": "Shaw",
+        "candidate": "Shaw",
+        "tokens": 188
+      },
+      {
+        "answer": "Ford",
+        "type": "join",
+        "greedy": "Ford",
+        "candidate": "Ford",
+        "tokens": 188
+      }
+    ],
+    "priority_qwen7_blank": [
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "red vs blue",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "red",
+        "type": "green vs red",
+        "greedy": "red",
+        "candidate": "red",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "blue",
+        "type": "blue vs gold",
+        "greedy": "blue",
+        "candidate": "blue",
+        "tokens": 62
+      },
+      {
+        "answer": "gold",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      },
+      {
+        "answer": "green",
+        "type": "gold vs green",
+        "greedy": "gold",
+        "candidate": "gold",
+        "tokens": 62
+      }
+    ],
+    "policy_opaque_blank": [
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "billing",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "shipping",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "defer",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "accept",
+        "type": "returns",
+        "greedy": "",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "review",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      },
+      {
+        "answer": "reject",
+        "type": "account",
+        "greedy": "deny",
+        "candidate": "reject",
+        "tokens": 31
+      }
+    ]
+  },
+  "policy_pairs": [
+    [
+      [
+        "review",
+        "accept",
+        "reject",
+        "defer"
+      ],
+      [
+        "reject",
+        "defer",
+        "review",
+        "accept"
+      ]
+    ],
+    [
+      [
+        "review",
+        "accept",
+        "defer",
+        "reject"
+      ],
+      [
+        "defer",
+        "reject",
+        "review",
+        "accept"
+      ]
+    ],
+    [
+      [
+        "accept",
+        "review",
+        "defer",
+        "reject"
+      ],
+      [
+        "defer",
+        "reject",
+        "accept",
+        "review"
+      ]
+    ],
+    [
+      [
+        "review",
+        "defer",
+        "reject",
+        "accept"
+      ],
+      [
+        "reject",
+        "accept",
+        "review",
+        "defer"
+      ]
+    ],
+    [
+      [
+        "review",
+        "reject",
+        "defer",
+        "accept"
+      ],
+      [
+        "defer",
+        "accept",
+        "review",
+        "reject"
+      ]
+    ],
+    [
+      [
+        "reject",
+        "review",
+        "defer",
+        "accept"
+      ],
+      [
+        "defer",
+        "accept",
+        "reject",
+        "review"
+      ]
+    ],
+    [
+      [
+        "accept",
+        "defer",
+        "reject",
+        "review"
+      ],
+      [
+        "reject",
+        "review",
+        "accept",
+        "defer"
+      ]
+    ],
+    [
+      [
+        "review",
+        "reject",
+        "accept",
+        "defer"
+      ],
+      [
+        "accept",
+        "defer",
+        "review",
+        "reject"
+      ]
+    ],
+    [
+      [
+        "review",
+        "defer",
+        "accept",
+        "reject"
+      ],
+      [
+        "accept",
+        "reject",
+        "review",
+        "defer"
+      ]
+    ],
+    [
+      [
+        "accept",
+        "review",
+        "reject",
+        "defer"
+      ],
+      [
+        "reject",
+        "defer",
+        "accept",
+        "review"
+      ]
+    ],
+    [
+      [
+        "defer",
+        "review",
+        "reject",
+        "accept"
+      ],
+      [
+        "reject",
+        "accept",
+        "defer",
+        "review"
+      ]
+    ],
+    [
+      [
+        "accept",
+        "reject",
+        "defer",
+        "review"
+      ],
+      [
+        "defer",
+        "review",
+        "accept",
+        "reject"
+      ]
+    ]
+  ],
+  "priority_pairs": [
+    [
+      [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    ],
+    [
+      [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      [
+        "2",
+        "4",
+        "1",
+        "3"
+      ]
+    ],
+    [
+      [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "4"
+      ]
+    ],
+    [
+      [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "1",
+        "4",
+        "2",
+        "3"
+      ]
+    ],
+    [
+      [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      [
+        "4",
+        "2",
+        "3",
+        "1"
+      ]
+    ],
+    [
+      [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      [
+        "4",
+        "3",
+        "1",
+        "2"
+      ]
+    ],
+    [
+      [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      [
+        "2",
+        "4",
+        "3",
+        "1"
+      ]
+    ],
+    [
+      [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "1",
+        "4"
+      ]
+    ],
+    [
+      [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      [
+        "4",
+        "2",
+        "1",
+        "3"
+      ]
+    ],
+    [
+      [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "1",
+        "4",
+        "3"
+      ]
+    ],
+    [
+      [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "1",
+        "2",
+        "3"
+      ]
+    ],
+    [
+      [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "3",
+        "4"
+      ]
+    ]
+  ]
+}

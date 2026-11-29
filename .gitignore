@@ -1,0 +1,10 @@
+work/
+.venv/
+.mlx/
+.lfm/
+__pycache__/
+*.pyc
+*.safetensors
+*.npy
+*.npz
+.DS_Store
