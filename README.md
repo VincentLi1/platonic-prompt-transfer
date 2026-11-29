@@ -2,9 +2,9 @@
 
 **A 135M donor changes how a 7B model answers the same prompt.** The donor reads a new policy, then passes its activations into named slots in the recipient. Swap the donor policy and the answer can change, even though the recipient sees identical text.
 
-![SmolLM2-135M passes an English-to-red or English-to-blue binding into Qwen2.5-7B. The recipient reads the same English passage and blank policy slots in both runs, returning red and blue respectively.](docs/assets/donor-swap.svg)
+![A small brass instrument sends an amber beam to a larger blue-and-brass instrument, which projects a different signal.](docs/assets/readme-hero.jpg)
 
-[Try the replay](#try-it-in-one-command) · [Read the results](RESULTS.md) · [Reproduce the experiments](REPRODUCE.md)
+[Try the replay](#try-it-in-one-command) · [Results at a glance](#results-at-a-glance) · [Reproduce the experiments](REPRODUCE.md)
 
 ## Try it in one command
 
@@ -13,6 +13,8 @@ python3 scripts/demo.py --experiment iheval
 ```
 
 Run from the repository root. The replay uses saved predictions from the original 360M run and the Python standard library. The 135M run gave the same answers. Run `python3 scripts/demo.py` for a second example that compares two transferred priorities.
+
+![SmolLM2-135M passes an English-to-red or English-to-blue binding into Qwen2.5-7B. The recipient reads the same English passage and blank policy slots in both runs, returning red and blue respectively.](docs/assets/donor-swap.svg)
 
 ## Results at a glance
 
