@@ -1,6 +1,6 @@
-![A small brass instrument sends an amber beam to a larger blue-and-brass instrument, which projects a different signal.](docs/assets/readme-hero.jpg)
-
 # Transfer prompt-time information between language models
+
+![A small brass instrument sends an amber beam to a larger blue-and-brass instrument, which projects a different signal.](docs/assets/readme-hero.jpg)
 
 **A 135M donor changes how a 7B model answers the same prompt.** The donor reads a new policy, then passes its activations into named slots in the recipient. Swap the donor policy and the answer can change, even though the recipient sees identical text.
 
