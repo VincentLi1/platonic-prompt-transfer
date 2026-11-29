@@ -9,7 +9,12 @@ from reproduce_published_qwen_pair import MODELS as QWEN_MODELS
 from reproduce_recent_platos_key import MODELS as RECENT_MODELS
 
 
-MODELS = {**QWEN_MODELS, "smol": SMALL_MODELS["smol"], "lfm": RECENT_MODELS["lfm"]}
+MODELS = {
+    **QWEN_MODELS,
+    "smol": SMALL_MODELS["smol"],
+    "smol135": ("HuggingFaceTB/SmolLM2-135M", "93efa2f097d58c2a74874c7e644dbc9b0cee75a2"),
+    "lfm": RECENT_MODELS["lfm"],
+}
 
 
 def main():

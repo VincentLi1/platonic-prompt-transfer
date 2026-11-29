@@ -1,0 +1,468 @@
+{
+  "source_sha256": "c41111840f95749a34b474cc768475a201b6d6b0b641a2f03f9cbb10f494429d",
+  "predictions": {
+    "135m_short": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 233
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "recipient_tokens": 233
+      }
+    ],
+    "135m_2k": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 233
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "recipient_tokens": 233
+      }
+    ],
+    "135m_8k": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 233
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "recipient_tokens": 233
+      }
+    ],
+    "360m_8k": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 233
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "recipient_tokens": 233
+      }
+    ],
+    "embeddings": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 192
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 221
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 149
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "recipient_tokens": 156
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "recipient_tokens": 215
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "recipient_tokens": 233
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "recipient_tokens": 233
+      }
+    ]
+  },
+  "summary": {
+    "135m_short": {
+      "individual": 10,
+      "paired": 4
+    },
+    "135m_2k": {
+      "individual": 10,
+      "paired": 4
+    },
+    "135m_8k": {
+      "individual": 10,
+      "paired": 4
+    },
+    "360m_8k": {
+      "individual": 10,
+      "paired": 4
+    },
+    "embeddings": {
+      "individual": 10,
+      "paired": 4
+    }
+  },
+  "donor_tokens": {
+    "smol135": {
+      "short": 80,
+      "2048": 2048,
+      "8192": 8192
+    },
+    "smol": {
+      "short": 80,
+      "8192": 8192
+    }
+  }
+}

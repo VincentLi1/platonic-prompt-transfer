@@ -49,3 +49,22 @@ For one held-out graph pair, the query about Lima follows `Lima → Delta → Ga
 ## Serving conclusion
 
 The clearest positive evidence is for structured prompt-time values carried between frozen models. The named-slot interventions approach the corresponding written prompts, while the early or mid-layer end-marker interventions have yet to demonstrate template-free policy loading. Recipient token counts and estimated prefill work show headroom against padded full text. An inference tool needs an accuracy and runtime comparison against compact text with prefix caching, including effects of a warm policy cache and a workload with policy churn.
+
+## Smaller and longer donors
+
+We reused the six IHEval passages and the two held-out policies, keeping the 7B recipient and patch positions fixed. The 135M and 360M donors read three explicit language-to-color rules. The 2,048- and 8,192-token tests add irrelevant text before those rules so the selected first-layer queries attend over the long prefix. Each map is still fitted on the original short policies. This tests robustness to a long donor input with a fixed amount of relevant information. [SmolLM2-135M model card](https://huggingface.co/HuggingFaceTB/SmolLM2-135M) · [SmolLM2-360M model card](https://huggingface.co/HuggingFaceTB/SmolLM2-360M)
+
+The selective first-block implementation evaluates queries and the output feed-forward network only at the three value positions. It computes keys and values across the prefix and uses the ordinary causal mask. On short inputs the captured values agree with a standard model forward within floating-point tolerance. The embedding control simply looks up the donor's three token embeddings at the known value slots before mapping them into the recipient. It performs no donor attention.
+
+| Donor input and capture | Individual / 12 | Pairs / 6 |
+|---|---:|---:|
+| SmolLM2-360M, 80 tokens (original pilot) | 10 | 4 |
+| SmolLM2-135M, 80 tokens | 10 | 4 |
+| SmolLM2-135M, 2,048 tokens | 10 | 4 |
+| SmolLM2-135M, 8,192 tokens | 10 | 4 |
+| SmolLM2-360M, 8,192 tokens | 10 | 4 |
+| SmolLM2-135M embeddings, zero decoder blocks | 10 | 4 |
+
+Every row gives the same 12 answers. The 8,192-token runs reach the configured context length of these checkpoints. The result shows that early states can carry the three matched values despite the long preceding input. The embedding-only control also preserves every answer. This task exercises transport of explicit values at known positions, and a parser can obtain those values without running attention. The amount of information successfully retained did not increase with length.
+
+In an illustrative cold-start comparison with an 8,192-token policy in both tokenizers, charging a full 135M donor read and a 23-token recipient policy prefix is about 98% less dense work for policy ingestion than prefill on the 7B. Across six calls with the measured passage lengths and each policy prefix cached once, the estimated saving is about 87%. These comparisons assume equal accuracy and exclude attention, output generation, transport, and implementation overhead. We have no measured 7B accuracy or runtime at 8,192 tokens in this test. A warm full-text cache already amortizes policy ingestion, and the 23-token compact text prefix has the same recipient context as the activation bank. [Per-case length and size results](outputs/results_donor_limits.json)
