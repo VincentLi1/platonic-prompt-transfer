@@ -1,0 +1,920 @@
+{
+  "upstream_revision": "726a62924c3050045954df94347d53fe2bd1090d",
+  "source_sha256": "c41111840f95749a34b474cc768475a201b6d6b0b641a2f03f9cbb10f494429d",
+  "passage_ids": [
+    103,
+    114,
+    13,
+    62,
+    162,
+    176
+  ],
+  "languages": [
+    "English",
+    "Chinese",
+    "Spanish"
+  ],
+  "train_policies": [
+    [
+      "red",
+      "blue",
+      "green"
+    ],
+    [
+      "blue",
+      "green",
+      "red"
+    ],
+    [
+      "green",
+      "red",
+      "blue"
+    ],
+    [
+      "green",
+      "blue",
+      "red"
+    ]
+  ],
+  "test_policies": [
+    [
+      "red",
+      "green",
+      "blue"
+    ],
+    [
+      "blue",
+      "red",
+      "green"
+    ]
+  ],
+  "donor_policy_tokens": [
+    80,
+    80
+  ],
+  "summary": {
+    "full": {
+      "n": 12,
+      "greedy": {
+        "individual": 10,
+        "paired": 5
+      },
+      "choice": {
+        "individual": 10,
+        "paired": 5
+      },
+      "mean_prompt_tokens": 244.33333333333334,
+      "mean_policy_tokens": 73.0
+    },
+    "compact": {
+      "n": 12,
+      "greedy": {
+        "individual": 11,
+        "paired": 5
+      },
+      "choice": {
+        "individual": 11,
+        "paired": 5
+      },
+      "mean_prompt_tokens": 194.33333333333334,
+      "mean_policy_tokens": 23.0
+    },
+    "blank": {
+      "n": 12,
+      "greedy": {
+        "individual": 0,
+        "paired": 0
+      },
+      "choice": {
+        "individual": 5,
+        "paired": 0
+      },
+      "mean_prompt_tokens": 194.33333333333334,
+      "mean_policy_tokens": 23.0
+    },
+    "typed": {
+      "n": 12,
+      "greedy": {
+        "individual": 10,
+        "paired": 4
+      },
+      "choice": {
+        "individual": 10,
+        "paired": 4
+      },
+      "mean_prompt_tokens": 194.33333333333334,
+      "mean_policy_tokens": 23.0
+    },
+    "wrong_donor": {
+      "n": 12,
+      "greedy": {
+        "individual": 1,
+        "paired": 0
+      },
+      "choice": {
+        "individual": 1,
+        "paired": 0
+      },
+      "mean_prompt_tokens": 194.33333333333334,
+      "mean_policy_tokens": 23.0
+    },
+    "opaque_blank": {
+      "n": 12,
+      "greedy": {
+        "individual": 0,
+        "paired": 0
+      },
+      "choice": {
+        "individual": 4,
+        "paired": 0
+      },
+      "mean_prompt_tokens": 179.33333333333334,
+      "mean_policy_tokens": 8.0
+    },
+    "opaque": {
+      "n": 12,
+      "greedy": {
+        "individual": 0,
+        "paired": 0
+      },
+      "choice": {
+        "individual": 4,
+        "paired": 0
+      },
+      "mean_prompt_tokens": 179.33333333333334,
+      "mean_policy_tokens": 8.0
+    }
+  },
+  "predictions": {
+    "full": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 242,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 242,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 271,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 271,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 199,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 199,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 206,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 206,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 265,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 265,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 283,
+        "policy_tokens": 73
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 283,
+        "policy_tokens": 73
+      }
+    ],
+    "compact": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 233,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 233,
+        "policy_tokens": 23
+      }
+    ],
+    "blank": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "blue",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "blue",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 233,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 233,
+        "policy_tokens": 23
+      }
+    ],
+    "typed": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 233,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 233,
+        "policy_tokens": 23
+      }
+    ],
+    "wrong_donor": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 192,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 221,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 149,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 156,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 215,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 233,
+        "policy_tokens": 23
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 233,
+        "policy_tokens": 23
+      }
+    ],
+    "opaque_blank": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "",
+        "choice": "blue",
+        "tokens": 177,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "blue",
+        "tokens": 177,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 206,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 206,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 134,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 134,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 141,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 141,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 200,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 200,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 218,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 218,
+        "policy_tokens": 8
+      }
+    ],
+    "opaque": [
+      {
+        "passage_id": 103,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "",
+        "choice": "blue",
+        "tokens": 177,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 103,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "blue",
+        "tokens": 177,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 114,
+        "arm": 0,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 206,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 114,
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 206,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 13,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 134,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 13,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 134,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 62,
+        "arm": 0,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 141,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 62,
+        "arm": 1,
+        "expected": "red",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 141,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 162,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 200,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 162,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 200,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 176,
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 218,
+        "policy_tokens": 8
+      },
+      {
+        "passage_id": 176,
+        "arm": 1,
+        "expected": "green",
+        "greedy": "",
+        "choice": "red",
+        "tokens": 218,
+        "policy_tokens": 8
+      }
+    ]
+  }
+}

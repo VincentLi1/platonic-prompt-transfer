@@ -1,0 +1,51 @@
+# What crosses between models at prompt time?
+
+The strongest result is that a recipient can use newly assigned values after a small donor reads them once. The recipient can apply those values to multiple later queries. The effect holds across model families when the intervention supplies states to named slots in a fixed template. The experiments also test what happens when those slots are removed.
+
+## Factual transfer and intervention location
+
+On CounterFact, Qwen2.5-7B → Qwen2.5-1.5B achieved 118/332 aligned transfers (35.5%) and 127/332 recipient self-swaps (38.3%). Cheng et al.’s plotted rates for those model sizes were about 39% and 63%. This is a matched model direction using a substitute dataset and a quantized local donor. On 62 matched multi-token swaps, replacing the whole subject improved aligned transfer from 31 to 54 hits and self-swap from 28 to 58. Replacing the subject span also increased transfer in both MORENA ↔ LFM3 directions. The whole-span numbers describe matched subsets. [Original study](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+
+## Reusable context and policies
+
+In the clarified bulletin test, three donors spanning Qwen2.5, SmolLM2 and LFM3 produced identical outputs with a Qwen2.5-7B recipient. Each donor read the full bulletin before receiving any questions. The receiver got 76/96 correct, compared with 61/96 for the full written bulletin and 77/96 for the compact written table. Its prompt averaged 180 tokens, versus 648 for full text. Prefix-aware dense prefill estimates were about 60–68% lower than full text for the cross-family pairs. Compact text supplies the same recipient context reduction.
+
+In support routing, SmolLM2 → Qwen2.5-1.5B got 45/48, matching compact text. The one-state intervention at the policy end marker got zero paired hits when the named fields were absent. In priority comparison, SmolLM2 → Qwen2.5-7B got 41/48, compared with 42/48 for compact text and 45/48 for full text. The published replay in this repository shows a change from blue to red on identical recipient text after changing the donor's numerical priorities.
+
+Earlier command experiments also separated redirecting the recipient's existing lookup from supplying a new definition. Replacing the value in a named slot tracked the written-definition baseline closely. Generic carryover before the question was weaker. On a tested three-model route, composing the maps matched direct transfer on the missing-definition prompts. A full forward relay retained 25/72 paired hits versus 28/72 for the corresponding direct patch. [Detailed controlled experiments and cost assumptions](outputs/activation_transfer_efficiency_report.md) · [Per-case bulletin and policy results](outputs/results_transfer_generalization.json)
+
+## IHEval language passages with new policies
+
+We inspected six unchanged English, Chinese, and Spanish passages from the released language-detection task. We set aside the original JSON answer format and added two artificial language-to-color policies. This adaptation tests whether a previously unseen policy controls answers on real inputs. The prompts use causal prefixes in base checkpoints and do not test instruction precedence under chat roles. SmolLM2-360M reads the policy before any of the six requests arrives. A fitted map turns its three value states into patches for the Qwen2.5-7B recipient. The one-state condition uses the end marker after decoder block eight with all three rows removed.
+
+| Condition | Individual / 12 | Pairs / 6 | Mean recipient tokens |
+|---|---:|---:|---:|
+| Full written policy | 10 | 5 | 244.3 |
+| Compact written policy | 11 | 5 | 194.3 |
+| Named activation slots | 10 | 4 | 194.3 |
+| Same slots with the opposite donor | 1 | 0 | 194.3 |
+| Unpatched slots | 0 | 0 | 194.3 |
+| End-marker state with no slots | 0 | 0 | 179.3 |
+| No slots or patch | 0 | 0 | 179.3 |
+
+For passage 114 about English fire service plans, the identical blank-slot prompt gives `red` with the donor that maps English to red and `blue` with the donor that maps English to blue. Using the opposite donor reverses both responses. Across the pilot the wrong-donor condition follows the policy it actually receives on 10/12 requests. All results score one greedy continuation. The two policies assign different targets to every passage. A paired hit requires both versions to be correct.
+
+The policy prefixes use 73 recipient tokens in full and 23 in compact or patched form. Across six calls, with an ideal cache through the policy boundary and a full 80-token SmolLM2 donor read charged once, the patched condition uses about 4% less estimated dense prefill work than full text. The unchanged passage dominates the recipient input. Compact text uses the same 23-token prefix and skips donor work. [IHEval source and task](https://github.com/ytyz1307zzh/IHEval) · [Per-case pilot results](outputs/results_iheval_policy_pilot.json)
+
+## RULER-inspired variable tracing
+
+RULER variable tracking asks for the set of variables sharing a value in a long context. This smaller adaptation asks for the terminal color reached by following two links through nine assignments. It changes both the link structure and the root color bindings between versions. SmolLM2 reads the graph with interleaved distractors before any question. Qwen2.5-7B receives either written assignments or nine named slots patched with the mapped donor value states. Eight pairs fit the maps and six different pairs supply 24 scored prompts. [RULER paper and worked examples](https://arxiv.org/html/2404.06654)
+
+| Condition | Individual / 24 | Pairs / 12 | Mean recipient tokens |
+|---|---:|---:|---:|
+| Full written graph with distractors | 9 | 2 | 254 |
+| Compact written graph | 9 | 3 | 94 |
+| Named activation slots | 9 | 3 | 92 |
+| Same slots with the opposite donor | 8 | 1 | 92 |
+| Unpatched slots | 0 | 0 | 92 |
+
+For one held-out graph pair, the query about Lima follows `Lima → Delta → Gamma → blue` with one donor and `Lima → Delta → Alpha → red` with the other. Both answers follow their respective donors. Across the pilot, the text recipient was only correct on 9/24, and the opposite-donor control scores nearly as well as the intended donor on individual answers. The aggregate is inconclusive as evidence for reliable two-link transfer. It motivates screening the text recipient for this chain task before scaling context length. [Per-case pilot results](outputs/results_ruler_chain_pilot.json)
+
+## Serving conclusion
+
+The clearest positive evidence is for structured prompt-time values carried between frozen models. The named-slot interventions approach the corresponding written prompts, while the early or mid-layer end-marker interventions have yet to demonstrate template-free policy loading. Recipient token counts and estimated prefill work show headroom against padded full text. An inference tool needs an accuracy and runtime comparison against compact text with prefix caching, including effects of a warm policy cache and a workload with policy churn.

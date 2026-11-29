@@ -1,0 +1,1475 @@
+{
+  "summary": {
+    "full": {
+      "n": 24,
+      "mean_input_tokens": 254.0,
+      "greedy": {
+        "individual": 9,
+        "paired": 2
+      },
+      "choice": {
+        "individual": 9,
+        "paired": 2
+      }
+    },
+    "compact": {
+      "n": 24,
+      "mean_input_tokens": 94.0,
+      "greedy": {
+        "individual": 9,
+        "paired": 3
+      },
+      "choice": {
+        "individual": 9,
+        "paired": 3
+      }
+    },
+    "blank": {
+      "n": 24,
+      "mean_input_tokens": 92.0,
+      "greedy": {
+        "individual": 0,
+        "paired": 0
+      },
+      "choice": {
+        "individual": 10,
+        "paired": 0
+      }
+    },
+    "typed": {
+      "n": 24,
+      "mean_input_tokens": 92.0,
+      "greedy": {
+        "individual": 9,
+        "paired": 3
+      },
+      "choice": {
+        "individual": 9,
+        "paired": 3
+      }
+    },
+    "wrong_donor": {
+      "n": 24,
+      "mean_input_tokens": 92.0,
+      "greedy": {
+        "individual": 8,
+        "paired": 1
+      },
+      "choice": {
+        "individual": 8,
+        "paired": 1
+      }
+    }
+  },
+  "predictions": {
+    "full": [
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 254
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 254
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "green",
+        "choice": "green",
+        "tokens": 254
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 254
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 254
+      }
+    ],
+    "compact": [
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 94
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 94
+      }
+    ],
+    "blank": [
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "unknown",
+        "choice": "red",
+        "tokens": 92
+      }
+    ],
+    "typed": [
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      }
+    ],
+    "wrong_donor": [
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 8,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 9,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 10,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 11,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "red",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 12,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 0,
+        "expected": "green",
+        "greedy": "red",
+        "choice": "red",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Lima",
+        "arm": 1,
+        "expected": "red",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 0,
+        "expected": "blue",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      },
+      {
+        "case": 13,
+        "query": "Tango",
+        "arm": 1,
+        "expected": "green",
+        "greedy": "blue",
+        "choice": "blue",
+        "tokens": 92
+      }
+    ]
+  },
+  "values": [
+    [
+      [
+        [
+          [
+            "green",
+            "red",
+            "blue"
+          ],
+          [
+            "Gamma",
+            "Alpha",
+            "Beta"
+          ],
+          [
+            "Delta",
+            "Foxtrot",
+            "Echo"
+          ]
+        ],
+        [
+          [
+            "red",
+            "blue",
+            "green"
+          ],
+          [
+            "Alpha",
+            "Beta",
+            "Gamma"
+          ],
+          [
+            "Delta",
+            "Foxtrot",
+            "Echo"
+          ]
+        ]
+      ],
+      [
+        [
+          "blue",
+          "red",
+          "green"
+        ],
+        [
+          "red",
+          "green",
+          "blue"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            "blue",
+            "green",
+            "red"
+          ],
+          [
+            "Beta",
+            "Gamma",
+            "Alpha"
+          ],
+          [
+            "Echo",
+            "Foxtrot",
+            "Delta"
+          ]
+        ],
+        [
+          [
+            "green",
+            "red",
+            "blue"
+          ],
+          [
+            "Gamma",
+            "Alpha",
+            "Beta"
+          ],
+          [
+            "Echo",
+            "Foxtrot",
+            "Delta"
+          ]
+        ]
+      ],
+      [
+        [
+          "red",
+          "blue",
+          "green"
+        ],
+        [
+          "green",
+          "red",
+          "blue"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            "green",
+            "red",
+            "blue"
+          ],
+          [
+            "Gamma",
+            "Alpha",
+            "Beta"
+          ],
+          [
+            "Foxtrot",
+            "Delta",
+            "Echo"
+          ]
+        ],
+        [
+          [
+            "red",
+            "blue",
+            "green"
+          ],
+          [
+            "Alpha",
+            "Beta",
+            "Gamma"
+          ],
+          [
+            "Foxtrot",
+            "Delta",
+            "Echo"
+          ]
+        ]
+      ],
+      [
+        [
+          "red",
+          "blue",
+          "green"
+        ],
+        [
+          "green",
+          "red",
+          "blue"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            "red",
+            "blue",
+            "green"
+          ],
+          [
+            "Beta",
+            "Gamma",
+            "Alpha"
+          ],
+          [
+            "Foxtrot",
+            "Echo",
+            "Delta"
+          ]
+        ],
+        [
+          [
+            "blue",
+            "green",
+            "red"
+          ],
+          [
+            "Gamma",
+            "Alpha",
+            "Beta"
+          ],
+          [
+            "Foxtrot",
+            "Echo",
+            "Delta"
+          ]
+        ]
+      ],
+      [
+        [
+          "red",
+          "green",
+          "blue"
+        ],
+        [
+          "green",
+          "blue",
+          "red"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            "green",
+            "red",
+            "blue"
+          ],
+          [
+            "Beta",
+            "Alpha",
+            "Gamma"
+          ],
+          [
+            "Delta",
+            "Foxtrot",
+            "Echo"
+          ]
+        ],
+        [
+          [
+            "red",
+            "blue",
+            "green"
+          ],
+          [
+            "Alpha",
+            "Gamma",
+            "Beta"
+          ],
+          [
+            "Echo",
+            "Delta",
+            "Foxtrot"
+          ]
+        ]
+      ],
+      [
+        [
+          "red",
+          "blue",
+          "green"
+        ],
+        [
+          "green",
+          "red",
+          "blue"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          [
+            "red",
+            "green",
+            "blue"
+          ],
+          [
+            "Gamma",
+            "Beta",
+            "Alpha"
+          ],
+          [
+            "Echo",
+            "Delta",
+            "Foxtrot"
+          ]
+        ],
+        [
+          [
+            "green",
+            "blue",
+            "red"
+          ],
+          [
+            "Beta",
+            "Alpha",
+            "Gamma"
+          ],
+          [
+            "Foxtrot",
+            "Echo",
+            "Delta"
+          ]
+        ]
+      ],
+      [
+        [
+          "green",
+          "blue",
+          "red"
+        ],
+        [
+          "red",
+          "green",
+          "blue"
+        ]
+      ]
+    ]
+  ],
+  "variables": [
+    [
+      "Alpha",
+      "Beta",
+      "Gamma"
+    ],
+    [
+      "Delta",
+      "Echo",
+      "Foxtrot"
+    ],
+    [
+      "Lima",
+      "Tango",
+      "Romeo"
+    ]
+  ]
+}

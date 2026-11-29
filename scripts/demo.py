@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-DATA = Path(__file__).resolve().parents[1] / "outputs" / "results_transfer_generalization.json"
+OUTPUTS = Path(__file__).resolve().parents[1] / "outputs"
 
 
 def priority_demo(data):
@@ -31,10 +31,27 @@ def priority_demo(data):
               f"{hits['paired']}/{result['n'] // 2} paired")
 
 
+def language_demo(data):
+    print("Identical recipient input: IHEval passage 114, with three unknown language codes.")
+    for policy, prediction in zip(data["test_policies"],
+                                  (p for p in data["predictions"]["typed"] if p["passage_id"] == 114)):
+        bindings = ", ".join(f"{lang}={value}" for lang, value in zip(data["languages"], policy))
+        print(f"Donor policy: {bindings}. Recipient answered {prediction['greedy']}.")
+    print("\nAll held-out language-policy queries, Qwen2.5-7B")
+    for method, scores in data["summary"].items():
+        hits = scores["greedy"]
+        print(f"{method:12s} {hits['individual']}/{scores['n']} individual, "
+              f"{hits['paired']}/{scores['n'] // 2} paired")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args()
-    priority_demo(json.loads(DATA.read_text()))
+    parser.add_argument("--experiment", choices=("priority", "iheval"), default="priority")
+    args = parser.parse_args()
+    if args.experiment == "iheval":
+        language_demo(json.loads((OUTPUTS / "results_iheval_policy_pilot.json").read_text()))
+    else:
+        priority_demo(json.loads((OUTPUTS / "results_transfer_generalization.json").read_text()))
 
 
 if __name__ == "__main__":
