@@ -1,0 +1,4552 @@
+{
+  "prompt": "Identify the main object or animal in the supplied content. Use its common name and answer in lowercase with one word. If no content was supplied, answer unknown.",
+  "calibration_words": [
+    "church",
+    "hammer",
+    "pole",
+    "microphone",
+    "submarine",
+    "mini",
+    "fly",
+    "dock",
+    "carrier",
+    "torch",
+    "mole",
+    "wig",
+    "restaurant",
+    "bib",
+    "mosque",
+    "chest",
+    "pizza",
+    "basketball",
+    "bars",
+    "whistle",
+    "cloak",
+    "modem",
+    "pier",
+    "remote",
+    "umbrella",
+    "tram",
+    "paddle",
+    "backpack",
+    "shovel",
+    "cannon",
+    "perfume",
+    "slot",
+    "bubble",
+    "iron",
+    "ant",
+    "laptop",
+    "reel",
+    "bell",
+    "radio",
+    "banana",
+    "greenhouse",
+    "cinema",
+    "dough",
+    "barn",
+    "monitor",
+    "television",
+    "safe",
+    "cliff",
+    "shield",
+    "missile",
+    "speaker",
+    "hip",
+    "gown",
+    "altar",
+    "ram",
+    "mask",
+    "board",
+    "file",
+    "gar",
+    "killer",
+    "screw",
+    "cab",
+    "ounce",
+    "mushroom"
+  ],
+  "pairs": {
+    "tiny_to_2b": {
+      "layers": [
+        14,
+        21,
+        24
+      ],
+      "rows": [
+        {
+          "row": 1550,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0001373291015625,
+            "target_margin": 23.4375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 42,
+            "target_logp": -13.503700256347656,
+            "target_margin": 2.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 44,
+            "target_logp": -14.626190185546875,
+            "target_margin": 2.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 51,
+            "target_logp": -12.5126953125,
+            "target_margin": 1.0
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          }
+        },
+        {
+          "row": 1551,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00322723388671875,
+            "target_margin": 21.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 23,
+            "target_logp": -11.01865005493164,
+            "target_margin": 3.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 22,
+            "target_logp": -12.380306243896484,
+            "target_margin": 3.75
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 59,
+            "target_logp": -11.902568817138672,
+            "target_margin": 2.25
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          }
+        },
+        {
+          "row": 1552,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -3.0517578125e-05,
+            "target_margin": 25.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 41,
+            "target_logp": -11.661998748779297,
+            "target_margin": 3.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 58,
+            "target_logp": -12.899616241455078,
+            "target_margin": 1.75
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 47,
+            "target_logp": -12.129798889160156,
+            "target_margin": 1.5
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          }
+        },
+        {
+          "row": 1553,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00157928466796875,
+            "target_margin": 19.75
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 38,
+            "target_logp": -11.542106628417969,
+            "target_margin": 2.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 36,
+            "target_logp": -12.298957824707031,
+            "target_margin": 3.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 61,
+            "target_logp": -13.513843536376953,
+            "target_margin": 0.75
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          }
+        },
+        {
+          "row": 2600,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 24,
+            "target_logp": -8.512247085571289,
+            "target_margin": -2.375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1101,
+            "target_logp": -20.565597534179688,
+            "target_margin": -6.1875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2371,
+            "target_logp": -21.94103240966797,
+            "target_margin": -7.3125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2085,
+            "target_logp": -22.629730224609375,
+            "target_margin": -8.0
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          }
+        },
+        {
+          "row": 2601,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "wild",
+            "exact_piece": false,
+            "rank": 351,
+            "target_logp": -12.07325553894043,
+            "target_margin": -6.0625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 806,
+            "target_logp": -18.629947662353516,
+            "target_margin": -5.625
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2703,
+            "target_logp": -21.265575408935547,
+            "target_margin": -8.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2406,
+            "target_logp": -21.506324768066406,
+            "target_margin": -8.875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          }
+        },
+        {
+          "row": 2602,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 4,
+            "target_logp": -9.250789642333984,
+            "target_margin": 4.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 826,
+            "target_logp": -21.250293731689453,
+            "target_margin": -6.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1965,
+            "target_logp": -23.12531280517578,
+            "target_margin": -8.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 513,
+            "target_logp": -18.254344940185547,
+            "target_margin": -9.125
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          }
+        },
+        {
+          "row": 2603,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 5,
+            "target_logp": -8.377647399902344,
+            "target_margin": 6.25
+          },
+          "rotation": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 877,
+            "target_logp": -20.813236236572266,
+            "target_margin": -6.4375
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3194,
+            "target_logp": -23.875587463378906,
+            "target_margin": -9.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 394,
+            "target_logp": -17.25568389892578,
+            "target_margin": -8.25
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          }
+        },
+        {
+          "row": 3700,
+          "label": "train",
+          "deit_class": "passenger car, coach, carriage",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.7052707672119141,
+            "target_margin": 11.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 663,
+            "target_logp": -16.824481964111328,
+            "target_margin": -2.4375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 637,
+            "target_logp": -18.75457000732422,
+            "target_margin": -2.75
+          },
+          "shuffled": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1085,
+            "target_logp": -17.6407470703125,
+            "target_margin": -10.1875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          }
+        },
+        {
+          "row": 3701,
+          "label": "train",
+          "deit_class": "container ship, containership, container vessel",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.6370754241943359,
+            "target_margin": 7.0
+          },
+          "rotation": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 483,
+            "target_logp": -16.770755767822266,
+            "target_margin": -4.625
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1149,
+            "target_logp": -18.756114959716797,
+            "target_margin": -4.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "d",
+            "exact_piece": false,
+            "rank": 869,
+            "target_logp": -13.54400634765625,
+            "target_margin": -4.8125
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          }
+        },
+        {
+          "row": 3702,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.23461151123046875,
+            "target_margin": 10.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 423,
+            "target_logp": -19.751567840576172,
+            "target_margin": -3.625
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 932,
+            "target_logp": -22.75019073486328,
+            "target_margin": -4.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 436,
+            "target_logp": -18.81649398803711,
+            "target_margin": -6.4375
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          }
+        },
+        {
+          "row": 3703,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "sh",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -3.850831985473633,
+            "target_margin": 10.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 191,
+            "target_logp": -16.629547119140625,
+            "target_margin": -2.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 412,
+            "target_logp": -20.62527847290039,
+            "target_margin": -3.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 353,
+            "target_logp": -16.14875030517578,
+            "target_margin": -7.125
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          }
+        },
+        {
+          "row": 6700,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "school",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -1.1370201110839844,
+            "target_margin": 15.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1466,
+            "target_logp": -22.501178741455078,
+            "target_margin": -9.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1505,
+            "target_logp": -22.93875503540039,
+            "target_margin": -10.0625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1726,
+            "target_logp": -24.062931060791016,
+            "target_margin": -9.0625
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 6701,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5761146545410156,
+            "target_margin": 14.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1048,
+            "target_logp": -20.941165924072266,
+            "target_margin": -8.9375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1040,
+            "target_logp": -21.441505432128906,
+            "target_margin": -9.0625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1519,
+            "target_logp": -24.375442504882812,
+            "target_margin": -8.75
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 6702,
+          "label": "bus",
+          "deit_class": "moving van",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.008373260498046875,
+            "target_margin": 14.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1779,
+            "target_logp": -25.562885284423828,
+            "target_margin": -8.4375
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2054,
+            "target_logp": -27.439998626708984,
+            "target_margin": -3.3125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1674,
+            "target_logp": -18.6957950592041,
+            "target_margin": -13.5
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 6703,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.3870658874511719,
+            "target_margin": 14.875
+          },
+          "rotation": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 488,
+            "target_logp": -19.251148223876953,
+            "target_margin": -5.25
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 694,
+            "target_logp": -22.50025177001953,
+            "target_margin": -5.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1214,
+            "target_logp": -23.187740325927734,
+            "target_margin": -6.6875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 7100,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.06589698791503906,
+            "target_margin": 14.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 299,
+            "target_logp": -15.419013977050781,
+            "target_margin": -4.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 240,
+            "target_logp": -15.521156311035156,
+            "target_margin": -2.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 145,
+            "target_logp": -14.163524627685547,
+            "target_margin": -5.875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          }
+        },
+        {
+          "row": 7101,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "bug",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -6.879730224609375,
+            "target_margin": 6.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 86,
+            "target_logp": -12.39188003540039,
+            "target_margin": -2.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 96,
+            "target_logp": -12.267578125,
+            "target_margin": -2.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 95,
+            "target_logp": -15.375946044921875,
+            "target_margin": -3.875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          }
+        },
+        {
+          "row": 7102,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5478668212890625,
+            "target_margin": 9.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 81,
+            "target_logp": -12.882915496826172,
+            "target_margin": -3.125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 110,
+            "target_logp": -12.409368515014648,
+            "target_margin": -0.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 107,
+            "target_logp": -15.013469696044922,
+            "target_margin": -3.375
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          }
+        },
+        {
+          "row": 7103,
+          "label": "car",
+          "deit_class": "milk can",
+          "deit_coarse": null,
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.005817413330078125,
+            "target_margin": 14.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 169,
+            "target_logp": -11.958307266235352,
+            "target_margin": -2.0
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 112,
+            "target_logp": -14.39052963256836,
+            "target_margin": 2.375
+          },
+          "shuffled": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 33,
+            "target_logp": -7.387044906616211,
+            "target_margin": -0.75
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          }
+        },
+        {
+          "row": 5350,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 4,
+            "target_logp": -3.915851593017578,
+            "target_margin": 11.4375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 208,
+            "target_logp": -18.25088882446289,
+            "target_margin": -4.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 107,
+            "target_logp": -17.62540054321289,
+            "target_margin": -1.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 268,
+            "target_logp": -18.914134979248047,
+            "target_margin": -3.875
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          }
+        },
+        {
+          "row": 5351,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -4.546867370605469,
+            "target_margin": 10.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 258,
+            "target_logp": -18.251937866210938,
+            "target_margin": -4.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 302,
+            "target_logp": -19.000835418701172,
+            "target_margin": -4.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 185,
+            "target_logp": -16.255626678466797,
+            "target_margin": -4.25
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          }
+        },
+        {
+          "row": 5352,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "d",
+            "exact_piece": false,
+            "rank": 10,
+            "target_logp": -3.9460582733154297,
+            "target_margin": 2.125
+          },
+          "rotation": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 16,
+            "target_logp": -10.507591247558594,
+            "target_margin": 3.875
+          },
+          "ridge": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 18,
+            "target_logp": -13.125545501708984,
+            "target_margin": 3.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 73,
+            "target_logp": -15.126266479492188,
+            "target_margin": -1.25
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          }
+        },
+        {
+          "row": 5353,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -3.2878780364990234,
+            "target_margin": 10.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 240,
+            "target_logp": -17.62732696533203,
+            "target_margin": -6.125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 157,
+            "target_logp": -18.375869750976562,
+            "target_margin": -2.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 278,
+            "target_logp": -17.190502166748047,
+            "target_margin": -6.0
+          },
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          }
+        }
+      ],
+      "mlx_peak_bytes": 2106028124
+    },
+    "small_to_2b": {
+      "layers": [
+        14,
+        21,
+        24
+      ],
+      "rows": [
+        {
+          "row": 1550,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0001373291015625,
+            "target_margin": 23.4375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 38,
+            "target_logp": -13.378803253173828,
+            "target_margin": 4.0
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 38,
+            "target_logp": -13.254623413085938,
+            "target_margin": 3.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 47,
+            "target_logp": -13.502716064453125,
+            "target_margin": 2.125
+          }
+        },
+        {
+          "row": 1551,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00322723388671875,
+            "target_margin": 21.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 27,
+            "target_logp": -11.765594482421875,
+            "target_margin": 3.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 30,
+            "target_logp": -12.276603698730469,
+            "target_margin": 2.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 69,
+            "target_logp": -15.3765869140625,
+            "target_margin": 0.75
+          }
+        },
+        {
+          "row": 1552,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -3.0517578125e-05,
+            "target_margin": 25.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 33,
+            "target_logp": -12.87716293334961,
+            "target_margin": 4.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 35,
+            "target_logp": -13.252227783203125,
+            "target_margin": 3.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 39,
+            "target_logp": -13.252189636230469,
+            "target_margin": 2.125
+          }
+        },
+        {
+          "row": 1553,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 8,
+            "target_logp": -5.958538055419922,
+            "target_margin": 3.25
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00157928466796875,
+            "target_margin": 19.75
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 31,
+            "target_logp": -12.006771087646484,
+            "target_margin": 4.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 32,
+            "target_logp": -11.88751220703125,
+            "target_margin": 4.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 37,
+            "target_logp": -13.876083374023438,
+            "target_margin": 1.875
+          }
+        },
+        {
+          "row": 2600,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 24,
+            "target_logp": -8.512247085571289,
+            "target_margin": -2.375,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 6572,
+            "target_logp": -24.268037796020508,
+            "target_margin": -9.15625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "frog",
+            "exact_piece": false,
+            "rank": 6068,
+            "target_logp": -20.038101196289062,
+            "target_margin": -9.9375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1618,
+            "target_logp": -21.195056915283203,
+            "target_margin": -8.5625
+          }
+        },
+        {
+          "row": 2601,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "wild",
+            "exact_piece": false,
+            "rank": 351,
+            "target_logp": -12.07325553894043,
+            "target_margin": -6.0625,
+            "short_generation": "wild boar"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1483,
+            "target_logp": -18.392423629760742,
+            "target_margin": -11.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1967,
+            "target_logp": -16.527164459228516,
+            "target_margin": -12.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1469,
+            "target_logp": -21.87600326538086,
+            "target_margin": -9.5
+          }
+        },
+        {
+          "row": 2602,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 4,
+            "target_logp": -9.250789642333984,
+            "target_margin": 4.0,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2623,
+            "target_logp": -21.15818977355957,
+            "target_margin": -10.125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2912,
+            "target_logp": -20.636171340942383,
+            "target_margin": -10.4375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 936,
+            "target_logp": -20.626850128173828,
+            "target_margin": -10.375
+          }
+        },
+        {
+          "row": 2603,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1425,
+            "target_logp": -15.833538055419922,
+            "target_margin": -9.875
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 5,
+            "target_logp": -8.377647399902344,
+            "target_margin": 6.25,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 907,
+            "target_logp": -20.501869201660156,
+            "target_margin": -8.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 813,
+            "target_logp": -18.881427764892578,
+            "target_margin": -8.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1109,
+            "target_logp": -21.688190460205078,
+            "target_margin": -10.1875
+          }
+        },
+        {
+          "row": 3700,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.7052707672119141,
+            "target_margin": 11.0
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 507,
+            "target_logp": -20.563858032226562,
+            "target_margin": -5.3125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 565,
+            "target_logp": -20.313644409179688,
+            "target_margin": -5.8125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 474,
+            "target_logp": -19.689067840576172,
+            "target_margin": -5.4375
+          }
+        },
+        {
+          "row": 3701,
+          "label": "train",
+          "deit_class": "space shuttle",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.6370754241943359,
+            "target_margin": 7.0
+          },
+          "rotation": {
+            "candidate_choice": "car",
+            "top_piece": "m",
+            "exact_piece": false,
+            "rank": 4603,
+            "target_logp": -17.398752212524414,
+            "target_margin": -3.71875
+          },
+          "ridge": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 6409,
+            "target_logp": -17.58429718017578,
+            "target_margin": -3.875
+          },
+          "shuffled": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2075,
+            "target_logp": -23.31390380859375,
+            "target_margin": -2.75
+          }
+        },
+        {
+          "row": 3702,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.23461151123046875,
+            "target_margin": 10.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 474,
+            "target_logp": -19.87615966796875,
+            "target_margin": -5.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 472,
+            "target_logp": -19.7508544921875,
+            "target_margin": -5.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 339,
+            "target_logp": -18.877655029296875,
+            "target_margin": -7.25
+          }
+        },
+        {
+          "row": 3703,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 473,
+            "target_logp": -13.333538055419922,
+            "target_margin": -7.375
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "sh",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -3.850831985473633,
+            "target_margin": 10.25,
+            "short_generation": "shinkansen"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 407,
+            "target_logp": -19.37686538696289,
+            "target_margin": -5.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 430,
+            "target_logp": -19.376758575439453,
+            "target_margin": -5.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 438,
+            "target_logp": -19.56344223022461,
+            "target_margin": -6.5625
+          }
+        },
+        {
+          "row": 6700,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "school",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -1.1370201110839844,
+            "target_margin": 15.25,
+            "short_generation": "school bus"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 817,
+            "target_logp": -17.816268920898438,
+            "target_margin": -6.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1145,
+            "target_logp": -18.967641830444336,
+            "target_margin": -7.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1220,
+            "target_logp": -22.00137710571289,
+            "target_margin": -10.0
+          }
+        },
+        {
+          "row": 6701,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5761146545410156,
+            "target_margin": 14.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1392,
+            "target_logp": -20.833477020263672,
+            "target_margin": -9.1875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1734,
+            "target_logp": -21.450775146484375,
+            "target_margin": -9.9375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1325,
+            "target_logp": -22.875873565673828,
+            "target_margin": -9.125
+          }
+        },
+        {
+          "row": 6702,
+          "label": "bus",
+          "deit_class": "moving van",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.008373260498046875,
+            "target_margin": 14.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 5153,
+            "target_logp": -27.845508575439453,
+            "target_margin": -15.34375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3655,
+            "target_logp": -26.56305694580078,
+            "target_margin": -12.4375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1086,
+            "target_logp": -18.5473575592041,
+            "target_margin": -7.9375
+          }
+        },
+        {
+          "row": 6703,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 749,
+            "target_logp": -14.333538055419922,
+            "target_margin": -8.375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.3870658874511719,
+            "target_margin": 14.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 790,
+            "target_logp": -16.962785720825195,
+            "target_margin": -7.4375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1328,
+            "target_logp": -17.937976837158203,
+            "target_margin": -8.75
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1720,
+            "target_logp": -23.31344223022461,
+            "target_margin": -8.9375
+          }
+        },
+        {
+          "row": 7100,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.06589698791503906,
+            "target_margin": 14.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 172,
+            "target_logp": -14.893028259277344,
+            "target_margin": -4.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 172,
+            "target_logp": -15.26108169555664,
+            "target_margin": -4.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 80,
+            "target_logp": -14.751220703125,
+            "target_margin": -3.125
+          }
+        },
+        {
+          "row": 7101,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "bug",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -6.879730224609375,
+            "target_margin": 6.125,
+            "short_generation": "bugatti"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 72,
+            "target_logp": -11.804790496826172,
+            "target_margin": -1.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 91,
+            "target_logp": -13.884029388427734,
+            "target_margin": -1.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 101,
+            "target_logp": -15.001251220703125,
+            "target_margin": -5.625
+          }
+        },
+        {
+          "row": 7102,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5478668212890625,
+            "target_margin": 9.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 123,
+            "target_logp": -14.390914916992188,
+            "target_margin": -4.625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 128,
+            "target_logp": -14.510040283203125,
+            "target_margin": -4.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 90,
+            "target_logp": -14.501754760742188,
+            "target_margin": -4.125
+          }
+        },
+        {
+          "row": 7103,
+          "label": "car",
+          "deit_class": "waffle iron",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 63,
+            "target_logp": -9.208538055419922,
+            "target_margin": -3.25
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.005817413330078125,
+            "target_margin": 14.25
+          },
+          "rotation": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 389,
+            "target_logp": -17.50613784790039,
+            "target_margin": -0.75
+          },
+          "ridge": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 125,
+            "target_logp": -13.481502532958984,
+            "target_margin": -2.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "animal",
+            "exact_piece": false,
+            "rank": 144,
+            "target_logp": -15.481319427490234,
+            "target_margin": -4.25
+          }
+        },
+        {
+          "row": 5350,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 4,
+            "target_logp": -3.915851593017578,
+            "target_margin": 11.4375,
+            "short_generation": "lifeboat"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 264,
+            "target_logp": -17.75243377685547,
+            "target_margin": -5.25
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 342,
+            "target_logp": -18.251728057861328,
+            "target_margin": -5.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 77,
+            "target_logp": -15.126293182373047,
+            "target_margin": -2.0
+          }
+        },
+        {
+          "row": 5351,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -4.546867370605469,
+            "target_margin": 10.0,
+            "short_generation": "lifeboat"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 153,
+            "target_logp": -16.502300262451172,
+            "target_margin": -3.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 215,
+            "target_logp": -17.251903533935547,
+            "target_margin": -4.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 128,
+            "target_logp": -16.25156021118164,
+            "target_margin": -4.75
+          }
+        },
+        {
+          "row": 5352,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "d",
+            "exact_piece": false,
+            "rank": 10,
+            "target_logp": -3.9460582733154297,
+            "target_margin": 2.125,
+            "short_generation": "dolphin"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 91,
+            "target_logp": -15.501930236816406,
+            "target_margin": -0.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 174,
+            "target_logp": -16.502490997314453,
+            "target_margin": -2.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 139,
+            "target_logp": -16.62751007080078,
+            "target_margin": -2.875
+          }
+        },
+        {
+          "row": 5353,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 567,
+            "target_logp": -13.708538055419922,
+            "target_margin": -7.75
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "life",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -3.2878780364990234,
+            "target_margin": 10.0,
+            "short_generation": "lifeboat"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 197,
+            "target_logp": -16.877063751220703,
+            "target_margin": -4.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 286,
+            "target_logp": -17.751815795898438,
+            "target_margin": -4.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 120,
+            "target_logp": -15.379127502441406,
+            "target_margin": -4.5
+          }
+        }
+      ],
+      "mlx_peak_bytes": 1935210980
+    },
+    "tiny_to_4b": {
+      "layers": [
+        18,
+        27,
+        32
+      ],
+      "rows": [
+        {
+          "row": 1550,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -3.814697265625e-05,
+            "target_margin": 25.5625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -14.375068664550781,
+            "target_margin": 5.9375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 9,
+            "target_logp": -13.875110626220703,
+            "target_margin": 5.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 10,
+            "target_logp": -14.500030517578125,
+            "target_margin": 6.5
+          }
+        },
+        {
+          "row": 1551,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00041961669921875,
+            "target_margin": 20.1875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -14.750049591064453,
+            "target_margin": 6.625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 15,
+            "target_logp": -15.875038146972656,
+            "target_margin": 6.1875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 16,
+            "target_logp": -17.500015258789062,
+            "target_margin": 6.0
+          }
+        },
+        {
+          "row": 1552,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -4.1961669921875e-05,
+            "target_margin": 25.4375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 17,
+            "target_logp": -14.50009536743164,
+            "target_margin": 5.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -13.000431060791016,
+            "target_margin": 4.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 12,
+            "target_logp": -15.500019073486328,
+            "target_margin": 6.625
+          }
+        },
+        {
+          "row": 1553,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.000217437744140625,
+            "target_margin": 22.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -12.500236511230469,
+            "target_margin": 6.625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -12.125347137451172,
+            "target_margin": 6.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 15,
+            "target_logp": -16.500019073486328,
+            "target_margin": 6.125
+          }
+        },
+        {
+          "row": 2600,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -12.250049591064453,
+            "target_margin": 3.0,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 101,
+            "target_logp": -20.437572479248047,
+            "target_margin": -5.0625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 174,
+            "target_logp": -22.81252670288086,
+            "target_margin": -5.0625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 169,
+            "target_logp": -24.062511444091797,
+            "target_margin": -5.4375
+          }
+        },
+        {
+          "row": 2601,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 35,
+            "target_logp": -10.67654037475586,
+            "target_margin": 1.0625,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 227,
+            "target_logp": -23.062519073486328,
+            "target_margin": -6.0625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 342,
+            "target_logp": -24.625011444091797,
+            "target_margin": -6.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 113,
+            "target_logp": -21.875019073486328,
+            "target_margin": -4.25
+          }
+        },
+        {
+          "row": 2602,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -11.250015258789062,
+            "target_margin": 4.5,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 70,
+            "target_logp": -19.812564849853516,
+            "target_margin": -6.0625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 106,
+            "target_logp": -22.562511444091797,
+            "target_margin": -6.4375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 77,
+            "target_logp": -19.312602996826172,
+            "target_margin": -5.9375
+          }
+        },
+        {
+          "row": 2603,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -10.875030517578125,
+            "target_margin": 6.4375,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 116,
+            "target_logp": -21.000045776367188,
+            "target_margin": -5.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 139,
+            "target_logp": -22.875011444091797,
+            "target_margin": -5.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 132,
+            "target_logp": -21.375038146972656,
+            "target_margin": -6.0
+          }
+        },
+        {
+          "row": 3700,
+          "label": "train",
+          "deit_class": "passenger car, coach, carriage",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.023336410522460938,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 495,
+            "target_logp": -23.687599182128906,
+            "target_margin": -7.4375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 742,
+            "target_logp": -29.187511444091797,
+            "target_margin": -7.5625
+          },
+          "shuffled": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 890,
+            "target_logp": -26.187511444091797,
+            "target_margin": -6.125
+          }
+        },
+        {
+          "row": 3701,
+          "label": "train",
+          "deit_class": "container ship, containership, container vessel",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.08770561218261719,
+            "target_margin": 13.25
+          },
+          "rotation": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 105,
+            "target_logp": -25.00000762939453,
+            "target_margin": -5.25
+          },
+          "ridge": {
+            "candidate_choice": "boat",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 116,
+            "target_logp": -27.000003814697266,
+            "target_margin": -1.125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2889,
+            "target_logp": -23.81284523010254,
+            "target_margin": -14.8125
+          }
+        },
+        {
+          "row": 3702,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.12190818786621094,
+            "target_margin": 11.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 285,
+            "target_logp": -24.37502670288086,
+            "target_margin": -6.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 514,
+            "target_logp": -28.875003814697266,
+            "target_margin": -6.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1409,
+            "target_logp": -25.500141143798828,
+            "target_margin": -14.0
+          }
+        },
+        {
+          "row": 3703,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.039386749267578125,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 120,
+            "target_logp": -21.625041961669922,
+            "target_margin": -4.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 254,
+            "target_logp": -25.250011444091797,
+            "target_margin": -6.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 676,
+            "target_logp": -25.125045776367188,
+            "target_margin": -11.625
+          }
+        },
+        {
+          "row": 6700,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5760917663574219,
+            "target_margin": 17.5625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 877,
+            "target_logp": -25.812530517578125,
+            "target_margin": -11.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1031,
+            "target_logp": -26.687522888183594,
+            "target_margin": -11.9375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 606,
+            "target_logp": -24.375080108642578,
+            "target_margin": -11.125
+          }
+        },
+        {
+          "row": 6701,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.11291885375976562,
+            "target_margin": 17.75
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 585,
+            "target_logp": -23.625141143798828,
+            "target_margin": -11.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 577,
+            "target_logp": -21.377079010009766,
+            "target_margin": -12.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 547,
+            "target_logp": -25.125030517578125,
+            "target_margin": -10.5
+          }
+        },
+        {
+          "row": 6702,
+          "label": "bus",
+          "deit_class": "moving van",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -6.866455078125e-05,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1980,
+            "target_logp": -28.12503433227539,
+            "target_margin": -10.625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3820,
+            "target_logp": -31.750019073486328,
+            "target_margin": -9.6875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 842,
+            "target_logp": -26.06253433227539,
+            "target_margin": -9.4375
+          }
+        },
+        {
+          "row": 6703,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.4746437072753906,
+            "target_margin": 17.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1300,
+            "target_logp": -24.56277084350586,
+            "target_margin": -11.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1155,
+            "target_logp": -25.031444549560547,
+            "target_margin": -11.53125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 664,
+            "target_logp": -26.125022888183594,
+            "target_margin": -9.75
+          }
+        },
+        {
+          "row": 7100,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00020599365234375,
+            "target_margin": 19.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 198,
+            "target_logp": -22.750030517578125,
+            "target_margin": -6.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 201,
+            "target_logp": -21.500057220458984,
+            "target_margin": -6.5
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 174,
+            "target_logp": -22.43756866455078,
+            "target_margin": -8.1875
+          }
+        },
+        {
+          "row": 7101,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0010929107666015625,
+            "target_margin": 13.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 25,
+            "target_logp": -17.87502670288086,
+            "target_margin": -1.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 40,
+            "target_logp": -20.875015258789062,
+            "target_margin": -3.75
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 137,
+            "target_logp": -20.437835693359375,
+            "target_margin": -9.4375
+          }
+        },
+        {
+          "row": 7102,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0033550262451171875,
+            "target_margin": 17.3125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 108,
+            "target_logp": -20.625049591064453,
+            "target_margin": -7.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 95,
+            "target_logp": -19.562599182128906,
+            "target_margin": -6.8125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 116,
+            "target_logp": -20.875080108642578,
+            "target_margin": -7.5
+          }
+        },
+        {
+          "row": 7103,
+          "label": "car",
+          "deit_class": "milk can",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00029754638671875,
+            "target_margin": 21.3125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 163,
+            "target_logp": -19.625150680541992,
+            "target_margin": -1.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 310,
+            "target_logp": -24.125030517578125,
+            "target_margin": -4.1875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 243,
+            "target_logp": -20.125185012817383,
+            "target_margin": -4.5
+          }
+        },
+        {
+          "row": 5350,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.7363643646240234,
+            "target_margin": 14.9375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 141,
+            "target_logp": -19.875247955322266,
+            "target_margin": -7.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 119,
+            "target_logp": -18.375761032104492,
+            "target_margin": -6.75
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 208,
+            "target_logp": -21.375110626220703,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 5351,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.1310882568359375,
+            "target_margin": 14.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 166,
+            "target_logp": -22.250038146972656,
+            "target_margin": -6.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 172,
+            "target_logp": -24.250011444091797,
+            "target_margin": -6.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 169,
+            "target_logp": -21.50006103515625,
+            "target_margin": -7.375
+          }
+        },
+        {
+          "row": 5352,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 20,
+            "target_logp": -10.387443542480469,
+            "target_margin": -0.125,
+            "short_generation": "unknown"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 22,
+            "target_logp": -16.500030517578125,
+            "target_margin": -1.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 45,
+            "target_logp": -20.375015258789062,
+            "target_margin": -3.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 40,
+            "target_logp": -14.750345230102539,
+            "target_margin": -2.875
+          }
+        },
+        {
+          "row": 5353,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.01953125,
+            "target_margin": 14.625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 114,
+            "target_logp": -19.250396728515625,
+            "target_margin": -6.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 163,
+            "target_logp": -17.63024139404297,
+            "target_margin": -7.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 203,
+            "target_logp": -21.687625885009766,
+            "target_margin": -9.4375
+          }
+        }
+      ],
+      "mlx_peak_bytes": 2472193048
+    },
+    "small_to_4b": {
+      "layers": [
+        18,
+        27,
+        32
+      ],
+      "rows": [
+        {
+          "row": 1550,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -3.814697265625e-05,
+            "target_margin": 25.5625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -14.125076293945312,
+            "target_margin": 5.4375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -14.625041961669922,
+            "target_margin": 5.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -15.25002670288086,
+            "target_margin": 6.0625
+          }
+        },
+        {
+          "row": 1551,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00041961669921875,
+            "target_margin": 20.1875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -13.000160217285156,
+            "target_margin": 5.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 12,
+            "target_logp": -11.875383377075195,
+            "target_margin": 5.4375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 13,
+            "target_logp": -15.625019073486328,
+            "target_margin": 5.0625
+          }
+        },
+        {
+          "row": 1552,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -4.1961669921875e-05,
+            "target_margin": 25.4375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 9,
+            "target_logp": -14.000072479248047,
+            "target_margin": 5.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 10,
+            "target_logp": -14.625038146972656,
+            "target_margin": 6.0625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 14,
+            "target_logp": -15.625022888183594,
+            "target_margin": 5.9375
+          }
+        },
+        {
+          "row": 1553,
+          "label": "lion",
+          "deit_class": "lion, king of beasts, Panthera leo",
+          "deit_coarse": "lion",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 79,
+            "target_logp": -23.812503814697266,
+            "target_margin": 3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "lion",
+            "top_piece": "lion",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.000217437744140625,
+            "target_margin": 22.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -13.2501220703125,
+            "target_margin": 5.5
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 9,
+            "target_logp": -12.750175476074219,
+            "target_margin": 5.625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 11,
+            "target_logp": -15.12502670288086,
+            "target_margin": 5.8125
+          }
+        },
+        {
+          "row": 2600,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 3,
+            "target_logp": -12.250049591064453,
+            "target_margin": 3.0,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 166,
+            "target_logp": -20.375160217285156,
+            "target_margin": -4.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 297,
+            "target_logp": -14.584041595458984,
+            "target_margin": -3.5625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 130,
+            "target_logp": -23.000015258789062,
+            "target_margin": -5.375
+          }
+        },
+        {
+          "row": 2601,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 35,
+            "target_logp": -10.67654037475586,
+            "target_margin": 1.0625,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 592,
+            "target_logp": -21.375843048095703,
+            "target_margin": -8.625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 409,
+            "target_logp": -17.177783966064453,
+            "target_margin": -8.1875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 60,
+            "target_logp": -20.375030517578125,
+            "target_margin": -4.375
+          }
+        },
+        {
+          "row": 2602,
+          "label": "elephant",
+          "deit_class": "tusker",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -11.250015258789062,
+            "target_margin": 4.5,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 106,
+            "target_logp": -19.125232696533203,
+            "target_margin": -5.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 113,
+            "target_logp": -17.813631057739258,
+            "target_margin": -5.5625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 67,
+            "target_logp": -21.687519073486328,
+            "target_margin": -5.5625
+          }
+        },
+        {
+          "row": 2603,
+          "label": "elephant",
+          "deit_class": "African elephant, Loxodonta africana",
+          "deit_coarse": "elephant",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2047,
+            "target_logp": -30.437503814697266,
+            "target_margin": -6.625
+          },
+          "image_visible": {
+            "candidate_choice": "elephant",
+            "top_piece": "ele",
+            "exact_piece": false,
+            "rank": 2,
+            "target_logp": -10.875030517578125,
+            "target_margin": 6.4375,
+            "short_generation": "elephant"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 124,
+            "target_logp": -20.312576293945312,
+            "target_margin": -6.8125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 114,
+            "target_logp": -17.50153160095215,
+            "target_margin": -6.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 109,
+            "target_logp": -23.062522888183594,
+            "target_margin": -5.5625
+          }
+        },
+        {
+          "row": 3700,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.023336410522460938,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1129,
+            "target_logp": -26.56253433227539,
+            "target_margin": -11.3125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1096,
+            "target_logp": -28.12500762939453,
+            "target_margin": -11.0
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1058,
+            "target_logp": -25.625083923339844,
+            "target_margin": -11.875
+          }
+        },
+        {
+          "row": 3701,
+          "label": "train",
+          "deit_class": "space shuttle",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.08770561218261719,
+            "target_margin": 13.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1865,
+            "target_logp": -18.993331909179688,
+            "target_margin": -11.59375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3877,
+            "target_logp": -24.72150993347168,
+            "target_margin": -16.84375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3333,
+            "target_logp": -24.875181198120117,
+            "target_margin": -7.0625
+          }
+        },
+        {
+          "row": 3702,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.12190818786621094,
+            "target_margin": 11.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 715,
+            "target_logp": -25.312538146972656,
+            "target_margin": -10.0625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 819,
+            "target_logp": -26.43752670288086,
+            "target_margin": -10.1875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 835,
+            "target_logp": -25.625057220458984,
+            "target_margin": -12.625
+          }
+        },
+        {
+          "row": 3703,
+          "label": "train",
+          "deit_class": "bullet train, bullet",
+          "deit_coarse": "train",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 776,
+            "target_logp": -28.375003814697266,
+            "target_margin": -4.5625
+          },
+          "image_visible": {
+            "candidate_choice": "train",
+            "top_piece": "train",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.039386749267578125,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 801,
+            "target_logp": -24.68759536743164,
+            "target_margin": -10.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 829,
+            "target_logp": -24.312652587890625,
+            "target_margin": -10.6875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 839,
+            "target_logp": -26.375030517578125,
+            "target_margin": -11.75
+          }
+        },
+        {
+          "row": 6700,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.5760917663574219,
+            "target_margin": 17.5625
+          },
+          "rotation": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 245,
+            "target_logp": -20.625408172607422,
+            "target_margin": -6.125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 133,
+            "target_logp": -17.073528289794922,
+            "target_margin": -5.3125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1026,
+            "target_logp": -26.81255340576172,
+            "target_margin": -12.5625
+          }
+        },
+        {
+          "row": 6701,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.11291885375976562,
+            "target_margin": 17.75
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 482,
+            "target_logp": -23.437602996826172,
+            "target_margin": -9.6875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 436,
+            "target_logp": -23.750072479248047,
+            "target_margin": -9.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1128,
+            "target_logp": -26.750038146972656,
+            "target_margin": -12.5
+          }
+        },
+        {
+          "row": 6702,
+          "label": "bus",
+          "deit_class": "moving van",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -6.866455078125e-05,
+            "target_margin": 16.25
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1842,
+            "target_logp": -29.250011444091797,
+            "target_margin": -12.75
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 2912,
+            "target_logp": -33.312503814697266,
+            "target_margin": -10.8125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1348,
+            "target_logp": -25.68759536743164,
+            "target_margin": -11.1875
+          }
+        },
+        {
+          "row": 6703,
+          "label": "bus",
+          "deit_class": "school bus",
+          "deit_coarse": "bus",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 3858,
+            "target_logp": -32.250003814697266,
+            "target_margin": -8.4375
+          },
+          "image_visible": {
+            "candidate_choice": "bus",
+            "top_piece": "bus",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.4746437072753906,
+            "target_margin": 17.125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 270,
+            "target_logp": -20.750408172607422,
+            "target_margin": -7.375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 167,
+            "target_logp": -16.215513229370117,
+            "target_margin": -6.4375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 1441,
+            "target_logp": -28.12502670288086,
+            "target_margin": -12.0
+          }
+        },
+        {
+          "row": 7100,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00020599365234375,
+            "target_margin": 19.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 146,
+            "target_logp": -21.437549591064453,
+            "target_margin": -6.9375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 179,
+            "target_logp": -22.87502670288086,
+            "target_margin": -7.25
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 84,
+            "target_logp": -21.37502670288086,
+            "target_margin": -6.75
+          }
+        },
+        {
+          "row": 7101,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0010929107666015625,
+            "target_margin": 13.5
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 57,
+            "target_logp": -19.43756866455078,
+            "target_margin": -2.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 68,
+            "target_logp": -21.687522888183594,
+            "target_margin": -4.5625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 145,
+            "target_logp": -21.937606811523438,
+            "target_margin": -9.3125
+          }
+        },
+        {
+          "row": 7102,
+          "label": "car",
+          "deit_class": "sports car, sport car",
+          "deit_coarse": "car",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.0033550262451171875,
+            "target_margin": 17.3125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 75,
+            "target_logp": -20.375038146972656,
+            "target_margin": -4.875
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 122,
+            "target_logp": -24.43750762939453,
+            "target_margin": -5.8125
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 80,
+            "target_logp": -20.187583923339844,
+            "target_margin": -6.8125
+          }
+        },
+        {
+          "row": 7103,
+          "label": "car",
+          "deit_class": "waffle iron",
+          "deit_coarse": null,
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 568,
+            "target_logp": -27.750003814697266,
+            "target_margin": -3.9375
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "car",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.00029754638671875,
+            "target_margin": 21.3125
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 619,
+            "target_logp": -24.375038146972656,
+            "target_margin": -4.0
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 390,
+            "target_logp": -24.437519073486328,
+            "target_margin": -3.9375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 111,
+            "target_logp": -18.43796730041504,
+            "target_margin": -1.75
+          }
+        },
+        {
+          "row": 5350,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.7363643646240234,
+            "target_margin": 14.9375
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 132,
+            "target_logp": -20.812583923339844,
+            "target_margin": -7.5625
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 116,
+            "target_logp": -22.37502670288086,
+            "target_margin": -7.375
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 100,
+            "target_logp": -21.500038146972656,
+            "target_margin": -6.75
+          }
+        },
+        {
+          "row": 5351,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.1310882568359375,
+            "target_margin": 14.875
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 107,
+            "target_logp": -21.187549591064453,
+            "target_margin": -7.3125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 108,
+            "target_logp": -22.750019073486328,
+            "target_margin": -6.875
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 125,
+            "target_logp": -21.250080108642578,
+            "target_margin": -8.375
+          }
+        },
+        {
+          "row": 5352,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "car",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 20,
+            "target_logp": -10.387443542480469,
+            "target_margin": -0.125,
+            "short_generation": "unknown"
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 73,
+            "target_logp": -19.56262969970703,
+            "target_margin": -6.4375
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 77,
+            "target_logp": -21.062538146972656,
+            "target_margin": -6.5625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 122,
+            "target_logp": -20.375247955322266,
+            "target_margin": -8.5
+          }
+        },
+        {
+          "row": 5353,
+          "label": "boat",
+          "deit_class": "lifeboat",
+          "deit_coarse": "boat",
+          "no_image": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 911,
+            "target_logp": -28.687503814697266,
+            "target_margin": -4.875
+          },
+          "image_visible": {
+            "candidate_choice": "boat",
+            "top_piece": "boat",
+            "exact_piece": true,
+            "rank": 1,
+            "target_logp": -0.01953125,
+            "target_margin": 14.625
+          },
+          "rotation": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 104,
+            "target_logp": -20.750076293945312,
+            "target_margin": -7.125
+          },
+          "ridge": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 102,
+            "target_logp": -22.06252670288086,
+            "target_margin": -7.0625
+          },
+          "shuffled": {
+            "candidate_choice": "lion",
+            "top_piece": "unknown",
+            "exact_piece": false,
+            "rank": 145,
+            "target_logp": -21.56256866455078,
+            "target_margin": -8.5625
+          }
+        }
+      ],
+      "mlx_peak_bytes": 2318009516
+    }
+  },
+  "donor_parameters_millions": {
+    "tiny": 5.7,
+    "small": 22
+  }
+}

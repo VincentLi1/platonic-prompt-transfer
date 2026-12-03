@@ -51,6 +51,19 @@ To test donor size and length, fetch the 135M checkpoint and run the limits expe
 
 The script checks first-block captures at three selected positions against an ordinary model forward on the short policies. The long inputs use causal attention from those positions over the complete preceding prefix. Results include the embedding-only control and both model sizes at 8,192 donor tokens.
 
+### Code and retrieved-passage pilots
+
+The follow-up scripts use 4-bit MLX checkpoints. The retrieved-passage pilot expects Qwen3.5-0.8B and Qwen3.5-2B under `work/codebase_transfer_qwen35/{0.8B,2B}`, with pinned revisions recorded in [the code pilot results](outputs/results_codebase_latent_transfer_qwen35.json). Use MLX 0.32.5, MLX-LM 0.32.2, Transformers 5.24.1, NumPy, and Pillow in the follow-up environment. With the weights in place, run these stages sequentially from the repo root.
+
+```sh
+for stage in source target diagnose strength; do
+  python outputs/retrieved_text_calibration.py --stage "$stage" || break
+done
+python outputs/retrieved_full_text_check.py
+```
+
+The audit reads the saved multiple-choice results and runs the direct-name and fact-only full-text controls. The [technical report](outputs/activation_transfer_efficiency_report.md#pilot-on-two-file-code-questions) links the code and prose scripts and per-case artifacts. The [Jacobian-space report](outputs/jspace_replication_report.md#run-order) has its own setup and run order.
+
 ## Inputs and measurements
 
 - **Bulletins** contain six town-to-director records, six route-to-town records, and unrelated notes. A direct lookup asks for a town's director. A join first finds a route's destination and then its director.

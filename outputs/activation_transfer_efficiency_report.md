@@ -269,3 +269,160 @@ The 1.5B's written baseline is at the paired floor. The 7B uses the transferred 
 - **IHEval, rule following and task execution** is a candidate for the system-prompt question. The reference, aligned, and conflicting conditions separate task ability from the effect of the system role. Inspection of the task cards shows that an extraction task sets a system-wide instruction to return verbs, while the user supplies the passage and may ask for a different task. The prose and complete output matter, so testing this needs a generation and scoring loop, along with an instruction-tuned recipient. Hold out task templates and vary the necessary system instruction under a fixed user request to test prompt-time transfer. [IHEval paper and task cards](https://arxiv.org/html/2502.08745) · [Evaluation code](https://github.com/ytyz1307zzh/IHEval)
 - **SysBench** supplies one system message and five user turns per dialogue. In released dialogue 1, a Wuhan tourism assistant handles an out-of-scope Beijing request and a Wuhan recommendation request that also asks for a booking. The policy requires a local food inclusion and restricts booking. Dialogue 18 uses a different policy that combines question asking, a joke count, and a language constraint. Dialogue 60 includes response rules tied to the user's wording. These samples are useful for comparing enduring behavior across different requests, but the official judge uses a model and the inspected examples are Chinese. A controlled pilot needs a strong full-text baseline and independently checkable scoring criteria. [SysBench repository](https://github.com/PKU-Baichuan-MLSystemLab/SysBench) · [Released examples](https://github.com/PKU-Baichuan-MLSystemLab/SysBench/blob/main/datas/system_benchmark_eval_datas.json)
 - **RULER variable tracking** is a test of prompt-time connections at scale. In the paper's worked example, several independent assignments are embedded in noise and the answer is the full set of variables that inherit a particular value through a chain. Its deterministic answer key makes it useful for measuring dependence on chain depth and context length. A reuse experiment can ask several questions of the same generated document. Report that adaptation separately from the original benchmark. [RULER worked examples and templates](https://arxiv.org/html/2404.06654)
+
+## Pilot on two-file code questions
+
+Qwen2.5-Coder-0.5B read synthetic Python repository snapshots before any question was available. Qwen2.5-Coder-1.5B received either the source text, a question alone, or activations mapped from the donor. Both models used 4-bit MLX checkpoints. Six calibration snapshots used different function and mode identifiers from the eight held-out snapshots. The held-out snapshots formed four counterfactual pairs with identical questions and changed answers. Direct questions asked for a named function's return value. Cross-file questions asked for `run(mode)`'s return value, requiring a registry lookup in one file and a function lookup in another.
+
+The indexed method replaced 12 early states in a compact receiver scaffold with `unknown` placeholders for six return values and six registry entries. The scaffold disclosed identifiers and structure. The four-position summary method used the generic end-of-snapshot marker and exposed no code scaffold. All counts below use the unrestricted greedy next token.
+
+| Method | Short direct | Short cross-file | Long direct | Long cross-file |
+|---|---:|---:|---:|---:|
+| Question only | 2/8 | 0/8 | 2/8 | 0/8 |
+| Full code shown to recipient | 7/8 | 8/8 | 7/8 | 6/8 |
+| Gold-retrieved source excerpt | 8/8 | 8/8 | 8/8 | 8/8 |
+| Cross-model indexed activation | 8/8 | 1/8 | 8/8 | 3/8 |
+| Recipient's own indexed activation | 7/8 | 8/8 | 7/8 | 8/8 |
+| Other repo version's mapped indexed activation | 0/8 | 1/8 | 0/8 | 1/8 |
+| Cross-model four-position summary | 2/8 | 0/8 | 2/8 | 0/8 |
+
+The median long full-code prompt was 3,116 tokens, versus 218 tokens for the indexed scaffold and 93 tokens for the selected source excerpt. The indexed result demonstrates a reusable activation handoff for direct facts. It uses predefined code slots and the dataset only tests a small synthetic repository. The byte cost of transferring vectors, context preparation, and timing were not measured. The gold-retrieved excerpt is a strong accuracy baseline and assumes the correct dependencies are already found.
+
+For example, `pulse()` returned blue in one held-out version and purple in the other. Cross-model indexed transfer followed both changes. For `run("daily")` on those same two versions, cross-model transfer answered blue and purple, while the correct answers were green and blue. The full-source and retrieved-source controls followed the code.
+
+[Experiment script](codebase_latent_transfer.py) · [Per-case results and complete example repository](results_codebase_latent_transfer.json)
+
+### Qwen3.5 follow-up on the identical repositories
+
+We reran all 32 question and context combinations with 4-bit Qwen3.5-0.8B as donor and Qwen3.5-2B as recipient. The prompt content, holdout split, answer scoring, and 12 block-one patch positions were the same. We used Qwen3.5's own chat template with thinking disabled. Different tokenization and chat formatting made the compact scaffold and full long-source prompts 234 and 3,492 tokens at the median. Qwen3.5 is a general-purpose family. Checkpoint family, size, and training all changed relative to Qwen2.5-Coder.
+
+| Qwen3.5 condition | Short direct | Short cross-file | Long direct | Long cross-file |
+|---|---:|---:|---:|---:|
+| Question only | 1/8 | 1/8 | 1/8 | 1/8 |
+| Blank scaffold | 0/8 | 0/8 | 0/8 | 0/8 |
+| Full source | 7/8 | 6/8 | 8/8 | 5/8 |
+| Gold-retrieved source | 8/8 | 8/8 | 8/8 | 8/8 |
+| Cross-model indexed transfer | 8/8 | 1/8 | 8/8 | 1/8 |
+| Recipient's own indexed states | 8/8 | 6/8 | 8/8 | 6/8 |
+| Wrong-version indexed transfer | 0/8 | 1/8 | 0/8 | 1/8 |
+| Shuffled-map indexed transfer | 4/8 | 3/8 | 3/8 | 2/8 |
+| Cross-model four-position summary | 1/8 | 1/8 | 1/8 | 1/8 |
+
+Qwen3.5 preserved direct transfer and showed no cross-file gain over the shuffled map. The long-context self-transfer comparison favored the scaffold by one case, versus two cases for Qwen2.5-Coder. It reused states from a separate full-source read by the 2B model. These counts do not establish a speedup or a general accuracy advantage. The two Qwen3.5 model workers completed sequentially and peaked at 1.83 GiB RSS. [Per-case Qwen3.5 results](results_codebase_latent_transfer_qwen35.json)
+
+### Locating the cross-file failure
+
+On the same eight short-repo joins, we now ask two diagnostic questions per case. The first asks which function the dispatcher names. The second supplies the correct function name and asks its return value. The original end-to-end question asks only for the ultimate color. Mixed interventions use mapped states for only one group of six slots and states from a separate recipient run for the other group.
+
+| Qwen3.5 condition | Find the function | Get its color when named | Answer the original join |
+|---|---:|---:|---:|
+| Full source | 8/8 | 7/8 | 6/8 |
+| All mapped, held-out identifiers | 2/8 | 8/8 | 1/8 |
+| Mapped returns with native registry targets | 8/8 | 7/8 | 6/8 |
+| Native returns with mapped registry targets | 2/8 | 8/8 | 1/8 |
+| All mapped, calibrating on evaluation identifier strings with different assignments | 8/8 | 7/8 | 6/8 |
+| All native | 8/8 | 7/8 | 6/8 |
+
+The identifier familiarity control kept the six calibration snapshots' colors and permutations fixed, changing the function and mode strings only. The held-out snapshots still had different complete assignments and were used only for evaluation. The disjoint-name map transferred color tokens that recurred in its calibration data and failed at transferring the identifiers needed to link the two files. Each of the six test function identifiers is one token at the patch site for both Qwen3.5 models. Separate maps for registry and return slots did not restore the join with disjoint identifiers. An explicit two-pass procedure that fed the predicted name into the color question scored 2/8 for disjoint-name transfer and 7/8 for familiar-name transfer. The latter procedure passes the predicted identifier as text between its two calls.
+
+No evaluation snapshot duplicated a calibration return-value table or registry table. The familiar-name map also answered both joins on one pair whose queried registry link had never occurred in the six calibration snapshots. The two snapshots bound `daily` to `pulse` and `shift`, respectively.
+
+[Qwen3.5 diagnostics](results_codebase_transfer_qwen_diagnostic.json)
+
+### Liquid AI replication
+
+We evaluated the same matched snapshots and question strings on the August 2026 LFM2.5-2.6B checkpoint. We mapped states from either LFM2.5-1.2B-Instruct or Qwen3.5-0.8B into the same recipient. We used quantized MLX exports, the same one-position-per-field patch, and closed LFM2.5-2.6B's default reasoning block before scoring to match the answer-only setup. Greedy scoring allowed multiple subword tokens to form the answer. The full long prompt used 3,096 tokens at the median and the scaffold used 225.
+
+| Receiving condition on LFM2.5-2.6B | Short direct | Short cross-file | Long direct | Long cross-file |
+|---|---:|---:|---:|---:|
+| Blank scaffold | 0/8 | 2/8 | 0/8 | 2/8 |
+| Full source | 6/8 | 4/8 | 3/8 | 0/8 |
+| Gold-retrieved excerpt | 8/8 | 7/8 | 8/8 | 7/8 |
+| LFM2.5-1.2B mapped states | 6/8 | 2/8 | 6/8 | 2/8 |
+| Qwen3.5-0.8B mapped states | 5/8 | 2/8 | 6/8 | 2/8 |
+| Recipient's own indexed states | 7/8 | 2/8 | 7/8 | 2/8 |
+
+On the short repo with full text, the Liquid recipient found the right function on 7/8 and the right color given the function on 8/8, but answered 4/8 joins end to end. Its own indexed states recovered the function on 4/8. Mapped states recovered it on 2/8 from Liquid and 1/8 from Qwen. Familiar identifiers restored both maps to the recipient-native 4/8 routing score. End-to-end accuracy remained at 2/8. Liquid checkpoints split some symbols into multiple subwords, and the original extraction rule transfers the last position of each value. This limits the conclusions that can be drawn about deeper composition from the Liquid experiment. [LFM2.5-2.6B model card](https://huggingface.co/LiquidAI/LFM2.5-2.6B) · [Per-case results](results_codebase_transfer_lfm.json) · [Diagnostic script](codebase_transfer_diagnostics.py)
+
+### Single-token multiple choice
+
+We repeated the eight short-repo Qwen3.5 cases with six options for each diagnostic question. The two option orders were reversals of each other and were shared between the two versions of a repo. Each letter A–F extended the exact prompt by one verified token. The letter with the highest next-token probability supplied the answer. Each denominator of 16 counts eight cases twice.
+
+| Condition | Function choice | Color with function given | End-to-end choice |
+|---|---:|---:|---:|
+| Blank scaffold | 2/16 | 3/16 | 4/16 |
+| Original mapped states | 1/16 | 14/16 | 3/16 |
+| Shuffled map | 1/16 | 2/16 | 3/16 |
+| Familiar-name map | 9/16 | 13/16 | 7/16 |
+| Recipient's own states | 10/16 | 13/16 | 7/16 |
+| Full short source | 9/16 | 13/16 | 7/16 |
+
+On the original prompt, restricting the score to valid one-token spellings without adding a choice list yielded 1/8 for function lookup, 8/8 for color with the function given, and 1/8 end to end with the original map. The explicit choices preserved the ability to read the color. The route and join scores matched the shuffled map. [Per-order probabilities](results_codebase_multiple_choice.json)
+
+### Calibrating on frequent Python tokens
+
+We ranked 428,866 Qwen tokenizer tokens from 113 production-source Python files in pinned Flask, Requests, and pytest snapshots. Calibration paired three real-code occurrences per selected token across the same Qwen3.5 donor and recipient. We excluded the held-out function names and keys from the calibration snippets to measure generalization to unseen names. A separate condition used 48 frequent eligible identifiers in synthetic registry targets. The less-common identifier control used the same number of names, the same assignments, and the same prompt layout.
+
+| Calibration | Function, original prompt constrained | Function, A–F | Join, original prompt constrained | Join, A–F |
+|---|---:|---:|---:|---:|
+| Original | 1/8 | 1/16 | 1/8 | 3/16 |
+| Top 32 code tokens plus original anchors | 2/8 | 1/16 | 1/8 | 3/16 |
+| Top 256 code tokens plus original anchors | 4/8 | 2/16 | 1/8 | 3/16 |
+| Top 256 code tokens alone | 4/8 | 2/16 | 2/8 | 3/16 |
+| 48 frequent identifiers in registry slots | 2/8 | 2/16 | 1/8 | 3/16 |
+| 48 less-common identifiers in registry slots | 2/8 | 2/16 | 1/8 | 3/16 |
+| Same repository identifiers with changed assignments | 7/8 | 9/16 | 6/8 | 7/16 |
+
+The largest raw-token maps improved the original-prompt function ranking in this pilot. They improved the A–F function score by one across the two choice orders, and left the A–F end-to-end score at 3/16. All unseen-name maps scored 8/8 on the original constrained color question with the correct function supplied. [Corpus counts, revisions, and per-case scores](results_codebase_python_calibration.json)
+
+### Name-list calibration and query-conditioned J-Comm pilot
+
+We reused the eight short-repo Qwen3.5 cases and the two previous A–F orders. To isolate the value of knowing the names, the roster condition calibrates the registry map using only isolated function names in three simple text prefixes. Both models get the same list. The test mode keys and the function-to-mode assignments do not appear in these name prompts. Return-value slots retain the original generic map. The donor reads the source before any question in these indexed conditions.
+
+In the query-conditioned conditions, the small donor sees the repo and the same multiple-choice question as the recipient. It reweights the probabilities of the six letters with one GEAR update and consumes the resulting soft embedding. H sends the weights so the receiving model can reconstruct an embedding at one dedicated position. J passes signed readouts of the donor state at block 21 on 24 shared token anchors, using two generic local Jacobian calibration prompts. The receiver reconstructs a residual update using the regularized dual dictionary and writes it at the message position. This is a one-step adaptation of the interface, with fixed candidate letters and an identically framed final-answer cue in all hint conditions. The published protocol uses a longer latent trajectory and a much larger anchor dictionary. The query-state Procrustes control maps the same donor residual and replaces one receiver state at the same site.
+
+| Condition | Find function | Answer the cross-file question |
+|---|---:|---:|
+| Indexed original map | 1/16 | 3/16 |
+| Indexed map calibrated on synthetic registries with familiar names | 9/16 | 7/16 |
+| Indexed map calibrated on isolated function names only for the registry | 9/16 | 7/16 |
+| Blank hint | 2/16 | 3/16 |
+| Query-state Procrustes | 2/16 | 1/16 |
+| Sender answer letter handed to the recipient | 12/16 | 6/16 |
+| H alone | 12/16 | 6/16 |
+| J alone | 2/16 | 3/16 |
+| H plus J | 12/16 | 6/16 |
+| H from the other repo version | 0/16 | 3/16 |
+| Matched H plus J from the other repo version | 12/16 | 6/16 |
+
+H and H+J selected the same answer on all 32 trials. Matched and opposite-version J paired with the same H also selected the same answer on all trials. The sender itself scored 12/16 and 6/16. The isolated-name calibration matched full familiar-name calibration on aggregate accuracy without exposing test links. The two indexed methods agreed on 31/32 of the exact outputs. [J-Comm, Sections 3–4](https://arxiv.org/html/2610.32871v1) · [Per-trial results](results_codebase_jcomm.json)
+
+The roster experiment also placed each isolated name in three mock registry entries with unrelated placeholder keys. That map scored 9/16 on finding the function and 7/16 on the cross-file question, matching the bare-name map. A nearest-prototype probe on the donor identified the actual referenced name on 48/48 registry positions. Sending the resulting six-way continuous scores into receiver-native registry prototypes scored 9/16 and 6/16. Knowing which name the donor state encodes only partially translated into correctly using the binding downstream. [Registry-roster results](results_codebase_jcomm_roster.json)
+
+### New registries after a name-only exchange
+
+We generated four new function-name rosters, disjoint from both earlier training and test names. Each roster has two repo versions with the same return values and identical recipient prompts. Two linked registry entries swap between versions. Both models see the roster for calibration in isolated name prompts. The source code, mode-to-function assignments, and return values are absent from those prompts. The 0.8B donor supplies the mapped states. The 2B recipient uses the same scaffold in every patched condition. The common first-block Procrustes setup is an indexed adaptation of Platonic transfer. The usual value map stays fixed while the registry map changes.
+
+| Condition | Function, original constrained | Full lookup, original constrained | Function, A–F | Full lookup, A–F |
+|---|---:|---:|---:|---:|
+| Ordinary map | 3/8 | 1/8 | 4/16 | 2/16 |
+| Shared-name calibration | 5/8 | 5/8 | 8/16 | 5/16 |
+| Same-size map from the wrong roster | 2/8 | 2/8 | 2/16 | 2/16 |
+| Correct roster with shuffled alignment pairs | 2/8 | 2/8 | 3/16 | 2/16 |
+| Correct roster with other version's registry states | 0/8 | 0/8 | 0/16 | 1/16 |
+| Full source in text | 5/8 | 4/8 | 8/16 | 6/16 |
+| Native states | 5/8 | 4/8 | 8/16 | 5/16 |
+
+On one matched pair, the same question reversed its constrained answer from green to yellow when the `alpha` binding changed from `coil` to `bolt`. The original map chose blue for both versions. Exchanging only the registry states reversed the name-calibrated outputs to yellow and green. The alternate A–F template showed a smaller benefit. The donor-side nearest-prototype probe also scored 48/48 here. Each position is one registry entry, across eight repo snapshots with six entries apiece. The probe chooses among known names from the donor vector alone. [Per-case results](results_codebase_roster_handshake.json)
+
+### Query and keyword calibration for retrieved prose
+
+The prose pilot used four fictional exhibit records with two alternate retrieved passages per record. A passage contains an abandoned draft location and one current location. Only the current location changes between arms. The recipient gets the question and six room names. The donor also receives the retrieved passage. Both models have frozen weights. The donor message is its block-21 answer-position change from adding the passage. A Procrustes map fitted on six independent synthetic examples translates that change into an addition to the recipient's question-only state. The calibration examples use all six labels once in each map. We independently varied whether the calibration uses the exact test query and whether it uses the candidate room names. Each test case was run in both A–F orders with verified single-token letters.
+
+The 2B recipient had 10/16 correct with the actual passage in text, and the 0.8B donor had 9/16. The question-only baseline, all four calibration conditions, the opposite-passage control, and the shuffled-map control each gave 4/16. All selected answers from the mapped conditions were identical to the question-only answers at the initial intervention strength. [Passages and per-case results](results_retrieved_text_calibration.json)
+
+The recipient's own passage-conditioned delta at the same answer position also scored 4/16 at unit strength and changed none of the baseline answers. In an exploratory gain sweep, the generic map scored 7/16 at four times the initial strength, with 2/16 for the other passage, 2/16 for shuffled alignment, and 3/16 for the calibration mean alone at the same gain. The matched map scored 5/16 at eight times strength. Sharing the query and room-name list gave 4/16 at four times strength and 5/16 at eight times strength. These gain settings were inspected on the test cases. In a separate hint format, transmitting the sender's six probabilities as an embedding yielded 8/16 versus 0/16 with the donor's other passage and 2/16 with a blank hint. The hard answer-letter control yielded 9/16. [Gain and hint results](results_retrieved_text_diagnostic.json) · [Matched-gain controls](results_retrieved_text_strength_control.json)
+
+### Full-text prompt audit
+
+All six errors with the original multiple-choice prompt selected B. None selected the canceled location or the staff break room. Giving the recipient only the sentence stating the current location while retaining the same choices produced 16/16. With the original passage, removing the choices and supplying the response prefix `The current room is` also produced 16/16. Greedy decoding emitted ` Room` followed by the correct name on each row. Removing choices makes the two original choice-order variants identical, so the direct-answer score is 8/8 over distinct inputs. With the passage omitted, unrestricted direct answers scored 0/8. The activation-transfer runs above used letter choices. [Audit script](retrieved_full_text_check.py) · [Saved full-text audit predictions](results_retrieved_full_text_check.json)

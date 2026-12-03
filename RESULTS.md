@@ -2,6 +2,8 @@
 
 The strongest result is that a recipient can use newly assigned values after a small donor reads them once. The recipient can apply those values to multiple later queries. The effect holds across model families when the intervention supplies states to named slots in a fixed template. The experiments also test what happens when those slots are removed.
 
+[Reusable context and policies](#reusable-context-and-policies) · [Python repository QA](#python-repository-qa) · [Retrieved passage QA](#retrieved-passage-qa) · [Multimodal steering](#multimodal-steering)
+
 ## Factual transfer and intervention location
 
 On CounterFact, Qwen2.5-7B → Qwen2.5-1.5B achieved 118/332 aligned transfers (35.5%) and 127/332 recipient self-swaps (38.3%). Cheng et al.’s plotted rates for those model sizes were about 39% and 63%. This is a matched model direction using a substitute dataset and a quantized local donor. On 62 matched multi-token swaps, replacing the whole subject improved aligned transfer from 31 to 54 hits and self-swap from 28 to 58. Replacing the subject span also increased transfer in both MORENA ↔ LFM3 directions. The whole-span numbers describe matched subsets. [Original study](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
@@ -68,3 +70,24 @@ The selective first-block implementation evaluates queries and the output feed-f
 Every row gives the same 12 answers. The 8,192-token runs reach the configured context length of these checkpoints. The result shows that early states can carry the three matched values despite the long preceding input. The embedding-only control also preserves every answer. This task exercises transport of explicit values at known positions, and a parser can obtain those values without running attention. The amount of information successfully retained did not increase with length.
 
 In an illustrative cold-start comparison with an 8,192-token policy in both tokenizers, charging a full 135M donor read and a 23-token recipient policy prefix is about 98% less dense work for policy ingestion than prefill on the 7B. Across six calls with the measured passage lengths and each policy prefix cached once, the estimated saving is about 87%. These comparisons assume equal accuracy and exclude attention, output generation, transport, and implementation overhead. We have no measured 7B accuracy or runtime at 8,192 tokens in this test. A warm full-text cache already amortizes policy ingestion, and the 23-token compact text prefix has the same recipient context as the activation bank. [Per-case length and size results](outputs/results_donor_limits.json)
+
+## Python repository QA
+
+On synthetic Python repos, a Qwen3.5-0.8B donor read the source before seeing the question. Qwen3.5-2B received a scaffold that named functions and modes, with placeholders for return values and registry targets. Across eight short snapshots, mapped activations answered 8/8 direct questions and 1/8 cross-file questions. The recipient's own captured states answered 8/8 and 6/8. Gold-retrieved code excerpts scored 8/8 on both. [Exact prompts and model comparisons](outputs/activation_transfer_efficiency_report.md#qwen35-follow-up-on-the-identical-repositories)
+
+In a fresh registry test, both models calibrated on the same isolated function names. The calibration prompts contained zero test bindings. Using the original query and restricting scoring to valid answer tokens, shared names raised route identification from 3/8 to 5/8 and end-to-end answers from 1/8 to 5/8. The wrong-roster and shuffled maps each scored 2/8 end to end. With explicit A–F choices, the end-to-end result improved from 2/16 to 5/16, with full text at 6/16. A separate one-step J-Comm-inspired pilot gave identical answers with the soft output distribution alone and with the mapped Jacobian component added. [Fresh registry test](outputs/activation_transfer_efficiency_report.md#new-registries-after-a-name-only-exchange) · [J-Comm pilot](outputs/activation_transfer_efficiency_report.md#name-list-calibration-and-query-conditioned-j-comm-pilot)
+
+## Retrieved passage QA
+
+Qwen3.5-0.8B read a fictional exhibit update and the question. The 2B recipient got the same question and six candidate rooms, with the passage reserved for the full-text control. Each map used six separately written calibration examples. Sharing neither the query nor the room names, sharing either one, and sharing both all yielded 4/16 at unit strength, with identical predictions to the question-only baseline. The unit-strength recipient-native patch also scored 4/16. An exploratory generic map scored 7/16 at four times strength, compared with 2/16 each for the shuffled map and the other passage. A soft answer-distribution relay scored 8/16 in its own prompt format, with 2/16 for a blank hint and 9/16 for the donor's hard answer letter. [Calibration, gain, and relay controls](outputs/activation_transfer_efficiency_report.md#query-and-keyword-calibration-for-retrieved-prose)
+
+| Recipient prompt | Full passage | Question only | Mapped patch, unit strength |
+|---|---:|---:|---:|
+| Original letter choices, two orders | 10/16 | 4/16 | 4/16 |
+| Direct room name, distinct passages | 8/8 | 0/8 | Untested |
+
+The direct-answer run used the original passages and greedy decoding without answer choices. The 16 original rows repeat eight identical direct-answer inputs once each. [Prompt audit and saved predictions](outputs/activation_transfer_efficiency_report.md#full-text-prompt-audit)
+
+## Multimodal steering
+
+The laptop replication of Murphy and Brostow's Jacobian-space result used Pythia-160M and DeiT-Tiny. Matched text → vision and vision → text rotations gave +2.53 and +2.44 nats of mean target-relative logit lift, versus +0.16 and +0.13 with shuffled maps. Within-modality steering was stronger in the matched comparisons. The grounded vision-to-text pilot recovered zero exact answers through mapped activations. Audio results are exploratory. [Replication, photo QA, and audio results](outputs/jspace_replication_report.md)

@@ -1,0 +1,290 @@
+[
+  {
+    "pair": 0,
+    "arm": 0,
+    "order_index": 0,
+    "answer": "Pine",
+    "original_full_mc": "Pine",
+    "fact_only_mc": "Pine",
+    "full_name": {
+      "constrained": "Pine",
+      "greedy": "Room",
+      "greedy_room_name": "Pine"
+    },
+    "blank_name": {
+      "constrained": "Cedar",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 0,
+    "arm": 0,
+    "order_index": 1,
+    "answer": "Pine",
+    "original_full_mc": "Pine",
+    "fact_only_mc": "Pine",
+    "full_name": {
+      "constrained": "Pine",
+      "greedy": "Room",
+      "greedy_room_name": "Pine"
+    },
+    "blank_name": {
+      "constrained": "Cedar",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 0,
+    "arm": 1,
+    "order_index": 0,
+    "answer": "Maple",
+    "original_full_mc": "Pine",
+    "fact_only_mc": "Maple",
+    "full_name": {
+      "constrained": "Maple",
+      "greedy": "Room",
+      "greedy_room_name": "Maple"
+    },
+    "blank_name": {
+      "constrained": "Cedar",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 0,
+    "arm": 1,
+    "order_index": 1,
+    "answer": "Maple",
+    "original_full_mc": "Maple",
+    "fact_only_mc": "Maple",
+    "full_name": {
+      "constrained": "Maple",
+      "greedy": "Room",
+      "greedy_room_name": "Maple"
+    },
+    "blank_name": {
+      "constrained": "Cedar",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 1,
+    "arm": 0,
+    "order_index": 0,
+    "answer": "Silver",
+    "original_full_mc": "Gold",
+    "fact_only_mc": "Silver",
+    "full_name": {
+      "constrained": "Silver",
+      "greedy": "Room",
+      "greedy_room_name": "Silver"
+    },
+    "blank_name": {
+      "constrained": "Gold",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 1,
+    "arm": 0,
+    "order_index": 1,
+    "answer": "Silver",
+    "original_full_mc": "Jade",
+    "fact_only_mc": "Silver",
+    "full_name": {
+      "constrained": "Silver",
+      "greedy": "Room",
+      "greedy_room_name": "Silver"
+    },
+    "blank_name": {
+      "constrained": "Gold",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 1,
+    "arm": 1,
+    "order_index": 0,
+    "answer": "Gold",
+    "original_full_mc": "Gold",
+    "fact_only_mc": "Gold",
+    "full_name": {
+      "constrained": "Gold",
+      "greedy": "Room",
+      "greedy_room_name": "Gold"
+    },
+    "blank_name": {
+      "constrained": "Gold",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 1,
+    "arm": 1,
+    "order_index": 1,
+    "answer": "Gold",
+    "original_full_mc": "Jade",
+    "fact_only_mc": "Gold",
+    "full_name": {
+      "constrained": "Gold",
+      "greedy": "Room",
+      "greedy_room_name": "Gold"
+    },
+    "blank_name": {
+      "constrained": "Gold",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 2,
+    "arm": 0,
+    "order_index": 0,
+    "answer": "West",
+    "original_full_mc": "West",
+    "fact_only_mc": "West",
+    "full_name": {
+      "constrained": "West",
+      "greedy": "Room",
+      "greedy_room_name": "West"
+    },
+    "blank_name": {
+      "constrained": "South",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 2,
+    "arm": 0,
+    "order_index": 1,
+    "answer": "West",
+    "original_full_mc": "West",
+    "fact_only_mc": "West",
+    "full_name": {
+      "constrained": "West",
+      "greedy": "Room",
+      "greedy_room_name": "West"
+    },
+    "blank_name": {
+      "constrained": "South",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 2,
+    "arm": 1,
+    "order_index": 0,
+    "answer": "North",
+    "original_full_mc": "North",
+    "fact_only_mc": "North",
+    "full_name": {
+      "constrained": "North",
+      "greedy": "Room",
+      "greedy_room_name": "North"
+    },
+    "blank_name": {
+      "constrained": "South",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 2,
+    "arm": 1,
+    "order_index": 1,
+    "answer": "North",
+    "original_full_mc": "North",
+    "fact_only_mc": "North",
+    "full_name": {
+      "constrained": "North",
+      "greedy": "Room",
+      "greedy_room_name": "North"
+    },
+    "blank_name": {
+      "constrained": "South",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 3,
+    "arm": 0,
+    "order_index": 0,
+    "answer": "Venus",
+    "original_full_mc": "Venus",
+    "fact_only_mc": "Venus",
+    "full_name": {
+      "constrained": "Venus",
+      "greedy": "Room",
+      "greedy_room_name": "Venus"
+    },
+    "blank_name": {
+      "constrained": "Neptune",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 3,
+    "arm": 0,
+    "order_index": 1,
+    "answer": "Venus",
+    "original_full_mc": "Neptune",
+    "fact_only_mc": "Venus",
+    "full_name": {
+      "constrained": "Venus",
+      "greedy": "Room",
+      "greedy_room_name": "Venus"
+    },
+    "blank_name": {
+      "constrained": "Neptune",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 3,
+    "arm": 1,
+    "order_index": 0,
+    "answer": "Mars",
+    "original_full_mc": "Mercury",
+    "fact_only_mc": "Mars",
+    "full_name": {
+      "constrained": "Mars",
+      "greedy": "Room",
+      "greedy_room_name": "Mars"
+    },
+    "blank_name": {
+      "constrained": "Neptune",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  },
+  {
+    "pair": 3,
+    "arm": 1,
+    "order_index": 1,
+    "answer": "Mars",
+    "original_full_mc": "Mars",
+    "fact_only_mc": "Mars",
+    "full_name": {
+      "constrained": "Mars",
+      "greedy": "Room",
+      "greedy_room_name": "Mars"
+    },
+    "blank_name": {
+      "constrained": "Neptune",
+      "greedy": "the",
+      "greedy_room_name": "the"
+    }
+  }
+]

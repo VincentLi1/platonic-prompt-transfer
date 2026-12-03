@@ -1,0 +1,3096 @@
+{
+  "cases": [
+    {
+      "pair": 3,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "blue",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "green",
+        "file": 4,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "purple",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "blue",
+        "file": 5,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "green",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "purple",
+        "file": 3,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "yellow",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "blue",
+        "file": 4,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "green",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "orange",
+        "file": 0,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "yellow",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "purple",
+        "file": 1,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "red",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "purple",
+        "file": 4,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "yellow",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "context": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "yellow",
+        "file": 5,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 235
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "blue",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "green",
+        "file": 4,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "purple",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "blue",
+        "file": 5,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "green",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "purple",
+        "file": 3,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "yellow",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "blue",
+        "file": 4,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "green",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "orange",
+        "file": 0,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "yellow",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "m",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "purple",
+        "file": 1,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "red",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "purple",
+        "file": 4,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "yellow",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 233
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 3491
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 74
+        },
+        "slots_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "slots_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 233
+        },
+        "slots_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 233
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 56
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "context": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "yellow",
+        "file": 5,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "empty_slots": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "full_code": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 3493
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 110
+        },
+        "slots_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "slots_self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 235
+        },
+        "slots_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 235
+        },
+        "slots_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 235
+        },
+        "summary_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        },
+        "summary_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 58
+        }
+      }
+    }
+  ],
+  "dataset": [
+    {
+      "pair": 0,
+      "arm": 0,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "red",
+        "purple",
+        "yellow",
+        "orange",
+        "blue",
+        "green"
+      ],
+      "routes": [
+        2,
+        4,
+        3,
+        5,
+        1,
+        0
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does willow() return?",
+          "answer": "orange",
+          "file": 3
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"offline\") return?",
+          "answer": "yellow",
+          "file": 2,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "arm": 1,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "purple",
+        "yellow",
+        "orange",
+        "blue",
+        "green",
+        "red"
+      ],
+      "routes": [
+        3,
+        5,
+        4,
+        0,
+        2,
+        1
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does willow() return?",
+          "answer": "blue",
+          "file": 3
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"offline\") return?",
+          "answer": "blue",
+          "file": 3,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "arm": 0,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "yellow",
+        "green",
+        "red",
+        "orange",
+        "purple",
+        "blue"
+      ],
+      "routes": [
+        4,
+        5,
+        3,
+        2,
+        1,
+        0
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does spruce() return?",
+          "answer": "blue",
+          "file": 5
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"preview\") return?",
+          "answer": "orange",
+          "file": 3,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "arm": 1,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "green",
+        "red",
+        "orange",
+        "purple",
+        "blue",
+        "yellow"
+      ],
+      "routes": [
+        5,
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does spruce() return?",
+          "answer": "yellow",
+          "file": 5
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"preview\") return?",
+          "answer": "blue",
+          "file": 4,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "arm": 0,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "orange",
+        "blue",
+        "green",
+        "red",
+        "purple",
+        "yellow"
+      ],
+      "routes": [
+        4,
+        0,
+        1,
+        5,
+        2,
+        3
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pine() return?",
+          "answer": "blue",
+          "file": 1
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"preview\") return?",
+          "answer": "blue",
+          "file": 1,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "arm": 1,
+      "train": true,
+      "names": [
+        "maple",
+        "pine",
+        "birch",
+        "willow",
+        "hazel",
+        "spruce"
+      ],
+      "modes": [
+        "offline",
+        "cloud",
+        "preview",
+        "batch",
+        "mirror",
+        "debug"
+      ],
+      "values": [
+        "blue",
+        "green",
+        "red",
+        "purple",
+        "yellow",
+        "orange"
+      ],
+      "routes": [
+        5,
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pine() return?",
+          "answer": "green",
+          "file": 1
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"preview\") return?",
+          "answer": "red",
+          "file": 2,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "blue",
+        "purple",
+        "yellow",
+        "orange",
+        "green",
+        "red"
+      ],
+      "routes": [
+        4,
+        3,
+        2,
+        1,
+        5,
+        0
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pulse() return?",
+          "answer": "blue",
+          "file": 0
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"daily\") return?",
+          "answer": "green",
+          "file": 4,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "purple",
+        "yellow",
+        "orange",
+        "green",
+        "red",
+        "blue"
+      ],
+      "routes": [
+        5,
+        4,
+        3,
+        2,
+        0,
+        1
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pulse() return?",
+          "answer": "purple",
+          "file": 0
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"daily\") return?",
+          "answer": "blue",
+          "file": 5,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "green",
+        "yellow",
+        "orange",
+        "purple",
+        "red",
+        "blue"
+      ],
+      "routes": [
+        4,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pulse() return?",
+          "answer": "green",
+          "file": 0
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"relay\") return?",
+          "answer": "purple",
+          "file": 3,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "yellow",
+        "orange",
+        "purple",
+        "red",
+        "blue",
+        "green"
+      ],
+      "routes": [
+        5,
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does pulse() return?",
+          "answer": "yellow",
+          "file": 0
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"relay\") return?",
+          "answer": "blue",
+          "file": 4,
+          "mode": 2
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "orange",
+        "red",
+        "purple",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "routes": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does glide() return?",
+          "answer": "green",
+          "file": 4
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"daily\") return?",
+          "answer": "orange",
+          "file": 0,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "red",
+        "purple",
+        "blue",
+        "green",
+        "yellow",
+        "orange"
+      ],
+      "routes": [
+        1,
+        2,
+        4,
+        3,
+        0,
+        5
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does glide() return?",
+          "answer": "yellow",
+          "file": 4
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"daily\") return?",
+          "answer": "purple",
+          "file": 1,
+          "mode": 0
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "yellow",
+        "green",
+        "blue",
+        "orange",
+        "purple",
+        "red"
+      ],
+      "routes": [
+        1,
+        4,
+        3,
+        0,
+        5,
+        2
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does trace() return?",
+          "answer": "red",
+          "file": 5
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"rapid\") return?",
+          "answer": "purple",
+          "file": 4,
+          "mode": 1
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "train": false,
+      "names": [
+        "pulse",
+        "shift",
+        "fold",
+        "tilt",
+        "glide",
+        "trace"
+      ],
+      "modes": [
+        "daily",
+        "rapid",
+        "relay",
+        "manual",
+        "live",
+        "archive"
+      ],
+      "values": [
+        "green",
+        "blue",
+        "orange",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "routes": [
+        2,
+        5,
+        4,
+        1,
+        0,
+        3
+      ],
+      "questions": [
+        {
+          "kind": "direct",
+          "text": "What color does trace() return?",
+          "answer": "yellow",
+          "file": 5
+        },
+        {
+          "kind": "join",
+          "text": "What color does run(\"rapid\") return?",
+          "answer": "yellow",
+          "file": 5,
+          "mode": 1
+        }
+      ]
+    }
+  ],
+  "models": {
+    "0.8B": "da28692b5f139cb0ec58a356b437486b7dac7462",
+    "2B": "674aaa7240b91e8012fcad5d791b7dfe5ba90207"
+  },
+  "layers_one_based": {
+    "slots": 1,
+    "summary": 18
+  },
+  "example_repository": "# src/palette/0.py\ndef pulse():\n    return \"blue\"\n\n# src/palette/1.py\ndef shift():\n    return \"purple\"\n\n# src/palette/2.py\ndef fold():\n    return \"yellow\"\n\n# src/palette/3.py\ndef tilt():\n    return \"orange\"\n\n# src/palette/4.py\ndef glide():\n    return \"green\"\n\n# src/palette/5.py\ndef trace():\n    return \"red\"\n\n# src/runtime.py\nHANDLERS = {\n    \"daily\": glide,\n    \"rapid\": tilt,\n    \"relay\": fold,\n    \"manual\": shift,\n    \"live\": trace,\n    \"archive\": pulse,\n}\n\ndef run(mode):\n    return HANDLERS[mode]()\n",
+  "worker_mlx_peak_bytes": 2082627834
+}

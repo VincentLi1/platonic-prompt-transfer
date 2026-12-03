@@ -1,0 +1,4354 @@
+{
+  "checkpoints": {
+    "1.2B": "7ccafdb04c36936f4f1c4685198c6c9a40275932",
+    "2.6B": "04efa23776ce61ec34ec95ec34c859854c89542b"
+  },
+  "qwen_donor": "da28692b5f139cb0ec58a356b437486b7dac7462",
+  "diagnostics": {
+    "lfm": [
+      {
+        "pair": 3,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "green",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "blue",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 0,
+        "expected_route": "tilt",
+        "expected_value": "purple",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "green",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "green",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 1,
+        "expected_route": "glide",
+        "expected_value": "blue",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 0,
+        "expected_route": "pulse",
+        "expected_value": "orange",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 1,
+        "expected_route": "shift",
+        "expected_value": "purple",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "purple",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "green",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "yellow",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      }
+    ],
+    "qwen": [
+      {
+        "pair": 3,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "green",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "h",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "blue",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 0,
+        "expected_route": "tilt",
+        "expected_value": "purple",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 1,
+        "expected_route": "glide",
+        "expected_value": "blue",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "rel",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 0,
+        "expected_route": "pulse",
+        "expected_value": "orange",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "red",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 1,
+        "expected_route": "shift",
+        "expected_value": "purple",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "by_type": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "d",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "purple",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "green",
+              "tokens": 227
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 224
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "yellow",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 226
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 229
+            }
+          },
+          "mapped": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "shuffled": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 223
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 226
+            }
+          }
+        }
+      }
+    ]
+  },
+  "benchmark": [
+    {
+      "pair": 3,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "blue",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "green",
+        "file": 4,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 109
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "purple",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 72
+        },
+        "lfm_mapped": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "blue",
+        "file": 5,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 107
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "green",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "purple",
+        "file": 3,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "yellow",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "blue",
+        "file": 4,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 109
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "green",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 55
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 73
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "lfm_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 224
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "orange",
+        "file": 0,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "orange",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "orange",
+          "choice": "red",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "yellow",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 55
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "full_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 73
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "purple",
+        "file": 1,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "red",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "purple",
+        "file": 4,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "yellow",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 226
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "length": "short",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "yellow",
+        "file": 5,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 107
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "blue",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "green",
+        "file": 4,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 109
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "purple",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 72
+        },
+        "lfm_mapped": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "blue",
+        "file": 5,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 107
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "green",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "purple",
+        "file": 3,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "yellow",
+        "file": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "\"",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "blue",
+        "file": 4,
+        "mode": 2
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 109
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "green",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 55
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3095
+        },
+        "retrieved_source": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 73
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "lfm_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "lfm_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_mapped": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 224
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "orange",
+        "file": 0,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "orange",
+          "choice": "red",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "yellow",
+        "file": 4
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 55
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3095
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 73
+        },
+        "lfm_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        },
+        "qwen_opposite": {
+          "greedy": "green",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 224
+        },
+        "self": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 224
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "purple",
+        "file": 1,
+        "mode": 0
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 108
+        },
+        "lfm_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "red",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "purple",
+        "file": 4,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "purple",
+          "choice": "blue",
+          "tokens": 110
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "yellow",
+        "file": 5
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 54
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3094
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 71
+        },
+        "lfm_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "lfm_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "qwen_mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        },
+        "qwen_opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 223
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 223
+        },
+        "self": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 223
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "length": "long",
+      "query": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "yellow",
+        "file": 5,
+        "mode": 1
+      },
+      "variants": {
+        "question_only": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 57
+        },
+        "blank_scaffold": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "full_source": {
+          "greedy": "the",
+          "choice": "blue",
+          "tokens": 3097
+        },
+        "retrieved_source": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 107
+        },
+        "lfm_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "lfm_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "qwen_shuffled": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        },
+        "self": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 226
+        }
+      }
+    }
+  ],
+  "peak_mlx_bytes": 2493593714
+}

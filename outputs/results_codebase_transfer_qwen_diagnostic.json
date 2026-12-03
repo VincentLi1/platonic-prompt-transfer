@@ -1,0 +1,1120 @@
+{
+  "checkpoints": {
+    "0.8B": "da28692b5f139cb0ec58a356b437486b7dac7462",
+    "2B": "674aaa7240b91e8012fcad5d791b7dfe5ba90207"
+  },
+  "qwen_donor": "da28692b5f139cb0ec58a356b437486b7dac7462",
+  "diagnostics": {
+    "qwen": [
+      {
+        "pair": 3,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "green",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 3,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "blue",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 0,
+        "expected_route": "tilt",
+        "expected_value": "purple",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "tilt",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "pe",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "by_type": {
+            "route_only": "def",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "tilt",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "tilt",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "red",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "tilt",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "tilt",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "pe",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 4,
+        "arm": 1,
+        "expected_route": "glide",
+        "expected_value": "blue",
+        "mode": "relay",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            }
+          },
+          "by_type": {
+            "route_only": "def",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 0,
+        "expected_route": "pulse",
+        "expected_value": "orange",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "purple",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "orange",
+            "value_given_route": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "purple",
+            "value_given_route": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "orange",
+              "choice": "orange",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 5,
+        "arm": 1,
+        "expected_route": "shift",
+        "expected_value": "purple",
+        "mode": "daily",
+        "variants": {
+          "source_text": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 233
+            }
+          },
+          "by_type": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "shift",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "pulse",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "red",
+              "choice": "red",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 0,
+        "expected_route": "glide",
+        "expected_value": "purple",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "by_type": {
+            "route_only": "def",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "glide",
+            "value_given_route": {
+              "greedy": "purple",
+              "choice": "purple",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "green",
+              "choice": "green",
+              "tokens": 235
+            }
+          }
+        }
+      },
+      {
+        "pair": 6,
+        "arm": 1,
+        "expected_route": "trace",
+        "expected_value": "yellow",
+        "mode": "rapid",
+        "variants": {
+          "source_text": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 235
+            }
+          },
+          "mapped": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "by_type": {
+            "route_only": "def",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "familiar_names": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            }
+          },
+          "familiar_names_by_type": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 235
+            }
+          },
+          "shuffled": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          },
+          "native": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 235
+            },
+            "two_pass_join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            }
+          },
+          "mapped_values_native_routes": {
+            "route_only": "trace",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 235
+            }
+          },
+          "native_values_mapped_routes": {
+            "route_only": "blue",
+            "value_given_route": {
+              "greedy": "yellow",
+              "choice": "yellow",
+              "tokens": 233
+            },
+            "join": {
+              "greedy": "blue",
+              "choice": "blue",
+              "tokens": 235
+            }
+          }
+        }
+      }
+    ]
+  },
+  "peak_mlx_bytes": 1501202810
+}

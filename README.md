@@ -28,6 +28,12 @@ This project follows Cheng et al.’s activation alignment work and tests what c
 
 The scores use greedy next-token answers on held-out cases. The language-policy test adapts six released IHEval passages and is separate from the official benchmark score. See [results and controls](RESULTS.md) for methods, paired scores, and the inference-cost estimates.
 
+### Latest experiments
+
+- **Python repository QA.** Transfer recovered direct return values on 8/8 short Qwen3.5 cases. Cross-file lookup scored 1/8. On a fresh test, calibrating both models on the same function names improved constrained cross-file lookup from 1/8 to 5/8. [Code results and examples](RESULTS.md#python-repository-qa)
+- **Retrieved passage QA.** Sharing the question and candidate room names left transfer at the 4/16 question-only baseline. The original multiple-choice full-text baseline scored 10/16. Asking for the room name directly gave 8/8 on distinct full-text inputs. [Calibration and prompt controls](RESULTS.md#retrieved-passage-qa)
+- **Cross-modal steering.** A local Jacobian-space replication increased target-relative logits in both text–vision directions. The same line of experiments found zero exact answers in a pilot that transferred photo information from a classifier to a language model. [Multimodal report](outputs/jspace_replication_report.md)
+
 ## Getting started
 
 Clone the repository and replay the two demos with Python 3.11. The commands use saved predictions and require no package installs or model downloads.
