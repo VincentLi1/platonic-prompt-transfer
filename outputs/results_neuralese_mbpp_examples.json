@@ -1,0 +1,3215 @@
+{
+  "summary": {
+    "mapped_0": {
+      "seen": 1,
+      "all_held_out": 1,
+      "pass": 1
+    },
+    "text_1": {
+      "seen": 14,
+      "all_held_out": 14,
+      "pass": 14
+    },
+    "native_64_1": {
+      "seen": 14,
+      "all_held_out": 14,
+      "pass": 14
+    },
+    "mapped_64_1": {
+      "seen": 2,
+      "all_held_out": 2,
+      "pass": 2
+    },
+    "text_3": {
+      "seen": 15,
+      "all_held_out": 14,
+      "pass": 14
+    },
+    "native_64_3": {
+      "seen": 8,
+      "all_held_out": 7,
+      "pass": 7
+    },
+    "mapped_64_3": {
+      "seen": 0,
+      "all_held_out": 0,
+      "pass": 0
+    },
+    "text_5": {
+      "seen": 14,
+      "all_held_out": 14,
+      "pass": 14
+    },
+    "native_64_5": {
+      "seen": 10,
+      "all_held_out": 8,
+      "pass": 8
+    },
+    "mapped_64_5": {
+      "seen": 2,
+      "all_held_out": 2,
+      "pass": 2
+    },
+    "exact_native_5": {
+      "seen": 14,
+      "all_held_out": 14,
+      "pass": 14
+    },
+    "opposite_5": {
+      "seen": 0,
+      "all_held_out": 0,
+      "pass": 0
+    }
+  },
+  "cases": [
+    {
+      "id": 118,
+      "spec": "# Task: Write a function to convert a string to a list of strings split on the space character.\n# Example: assert f0(\"python programming\")==['python','programming']",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(\"python programming\")==['python','programming']"
+      ],
+      "edge": [
+        "assert f0(\"lists tuples strings\")==['lists','tuples','strings']",
+        "assert f0(\"write a program\")==['write','a','program']"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            "some red sand"
+          ],
+          "expected": [
+            "some",
+            "red",
+            "sand"
+          ]
+        },
+        {
+          "args": [
+            "navy silk"
+          ],
+          "expected": [
+            "navy",
+            "silk"
+          ]
+        },
+        {
+          "args": [
+            "new clock tower"
+          ],
+          "expected": [
+            "new",
+            "clock",
+            "tower"
+          ]
+        },
+        {
+          "args": [
+            "slow blue fin"
+          ],
+          "expected": [
+            "slow",
+            "blue",
+            "fin"
+          ]
+        },
+        {
+          "args": [
+            "wild ripe kiwi"
+          ],
+          "expected": [
+            "wild",
+            "ripe",
+            "kiwi"
+          ]
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0.split()\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    return v0.split()\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return v0.split(' ')\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 451,
+      "spec": "# Task: Write a function to remove all whitespaces from the given string.\n# Example: assert f0(' Google    Flutter ') == 'GoogleFlutter'",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(' Google    Flutter ') == 'GoogleFlutter'"
+      ],
+      "edge": [
+        "assert f0(' Google    Dart ') == 'GoogleDart'",
+        "assert f0(' iOS    Swift ') == 'iOSSwift'"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            " some   red   sand  "
+          ],
+          "expected": "someredsand"
+        },
+        {
+          "args": [
+            " navy   silk  "
+          ],
+          "expected": "navysilk"
+        },
+        {
+          "args": [
+            " new   clock   tower  "
+          ],
+          "expected": "newclocktower"
+        },
+        {
+          "args": [
+            " slow   blue   fin  "
+          ],
+          "expected": "slowbluefin"
+        },
+        {
+          "args": [
+            " wild   ripe   kiwi  "
+          ],
+          "expected": "wildripekiwi"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 18,
+      "spec": "# Task: Write a function to remove characters from the first string which are present in the second string.\n# Example: assert f0(\"probasscurve\", \"pros\") == 'bacuve'",
+      "header": "def f0(v0, v1):\n",
+      "core": [
+        "assert f0(\"probasscurve\", \"pros\") == 'bacuve'"
+      ],
+      "edge": [
+        "assert f0(\"digitalindia\", \"talent\") == 'digiidi'",
+        "assert f0(\"exoticmiles\", \"toxic\") == 'emles'"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            "bottle",
+            "be"
+          ],
+          "expected": "ottl"
+        },
+        {
+          "args": [
+            "apricot",
+            "tp"
+          ],
+          "expected": "arico"
+        },
+        {
+          "args": [
+            "cinnamon",
+            "ni"
+          ],
+          "expected": "camo"
+        },
+        {
+          "args": [
+            "jumping",
+            "gmu"
+          ],
+          "expected": "jpin"
+        },
+        {
+          "args": [
+            "whistle",
+            "wsl"
+          ],
+          "expected": "hite"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0, v1):\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to remove the characters from the string\n    # Task: Write a function to\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return v0.replace(v1, '')\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0, v1):\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0, v1):\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 226,
+      "spec": "# Task: Write a python function to remove the characters which have odd index values of a given string.\n# Example: assert f0('abcdef') == 'ace'",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('abcdef') == 'ace'"
+      ],
+      "edge": [
+        "assert f0('python') == 'pto'",
+        "assert f0('data') == 'dt'",
+        "assert f0('lambs') == 'lms'"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            "someredsand"
+          ],
+          "expected": "smrdad"
+        },
+        {
+          "args": [
+            "navysilk"
+          ],
+          "expected": "nvsl"
+        },
+        {
+          "args": [
+            "newclocktower"
+          ],
+          "expected": "nwlctwr"
+        },
+        {
+          "args": [
+            "slowbluefin"
+          ],
+          "expected": "sobufn"
+        },
+        {
+          "args": [
+            "wildripekiwi"
+          ],
+          "expected": "wlrpkw"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return ''.join([v0[i] for i in range(0, len(v0), 2)])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    # Your code here\n    return ''.join([v0[i] for i in range(len(v0)) if i % 2 == 0])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return ''.join([v0[i] for i in range(0, len(v0), 2)])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Initialize an empty string to store the result\n    result = \"\"\n    # Iterate over the characters in the input string\n    for i in range(len(v0)):\n        # Check if the index is odd\n        if i % 2 != 0:\n            # Append the character to the result string\n            result += v0[i]\n    # Return the result string\n    return result\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return ''.join([v0[i] for i in range(0, len(v0), 2)])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return ''.join([v0[i] for i in range(len(v0)) if i % 2 == 0])\n\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return ''.join([v0[i] for i in range(0, len(v0), 2)])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 427,
+      "spec": "# Task: Write a function to convert a date of yyyy-mm-dd format to dd-mm-yyyy format.\n# Example: assert f0(\"2026-01-02\") == '02-01-2026'",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(\"2026-01-02\") == '02-01-2026'"
+      ],
+      "edge": [
+        "assert f0(\"2020-11-13\") == '13-11-2020'",
+        "assert f0(\"2021-04-26\") == '26-04-2021'"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            "2019-02-07"
+          ],
+          "expected": "07-02-2019"
+        },
+        {
+          "args": [
+            "2004-11-18"
+          ],
+          "expected": "18-11-2004"
+        },
+        {
+          "args": [
+            "1993-08-23"
+          ],
+          "expected": "23-08-1993"
+        },
+        {
+          "args": [
+            "2011-12-01"
+          ],
+          "expected": "01-12-2011"
+        },
+        {
+          "args": [
+            "1987-06-14"
+          ],
+          "expected": "14-06-1987"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    # Split the input string into year, month, and day\n    year, month, day = v0.split('-')\n    # Format the date as dd-mm-yyyy\n    formatted_date = f'{day}-{month}-{year}'\n    return formatted_date\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 396,
+      "spec": "# Task: Write a function to check whether the given string starts and ends with the same character or not.\n# Example: assert f0(\"abba\") == \"Valid\"",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(\"abba\") == \"Valid\""
+      ],
+      "edge": [
+        "assert f0(\"a\") == \"Valid\"",
+        "assert f0(\"abcd\") == \"Invalid\""
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            "otter"
+          ],
+          "expected": "Invalid"
+        },
+        {
+          "args": [
+            "radar"
+          ],
+          "expected": "Valid"
+        },
+        {
+          "args": [
+            "plump"
+          ],
+          "expected": "Valid"
+        },
+        {
+          "args": [
+            "eagle"
+          ],
+          "expected": "Valid"
+        },
+        {
+          "args": [
+            "plaid"
+          ],
+          "expected": "Invalid"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0[0] == v0[-1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    # Check if the string starts and ends with the same character\n    if v0[0] == v0[-1]:\n        return \"Valid\"\n    else:\n        return \"Invalid\"\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 250,
+      "spec": "# Task: Write a python function that takes in a tuple and an element and counts the occcurences of the element in the tuple.\n# Example: assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0",
+      "header": "def f0(v0, v1):\n",
+      "core": [
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0"
+      ],
+      "edge": [
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),10) == 3",
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),8) == 4"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              7,
+              1,
+              7
+            ],
+            7
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            [
+              4,
+              3,
+              9
+            ],
+            8
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            1
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            [
+              2,
+              5,
+              3
+            ],
+            4
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            [
+              4,
+              5,
+              4,
+              6
+            ],
+            4
+          ],
+          "expected": 2
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "text_1": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 105,
+      "spec": "# Task: Write a python function to count true booleans in the given list.\n# Example: assert f0([True,False,True]) == 2",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([True,False,True]) == 2"
+      ],
+      "edge": [
+        "assert f0([False,False]) == 0",
+        "assert f0([True,True,True]) == 3"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              true,
+              false,
+              true,
+              false
+            ]
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            [
+              false,
+              false,
+              false
+            ]
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            [
+              true,
+              true
+            ]
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            [
+              false,
+              true,
+              false
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "args": [
+            [
+              true,
+              true,
+              false,
+              true
+            ]
+          ],
+          "expected": 3
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return v0.count(True)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    return v0.count(True)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return v0.count(True)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 132,
+      "spec": "# Task: Write a function to convert a tuple to a string.\n# Example: assert f0(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's'))==(\"exercises\")",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's'))==(\"exercises\")"
+      ],
+      "edge": [
+        "assert f0(('p','y','t','h','o','n'))==(\"python\")",
+        "assert f0(('p','r','o','g','r','a','m'))==(\"program\")"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              "s",
+              "o",
+              "m",
+              "e"
+            ]
+          ],
+          "expected": "some"
+        },
+        {
+          "args": [
+            [
+              "n",
+              "a",
+              "v",
+              "y"
+            ]
+          ],
+          "expected": "navy"
+        },
+        {
+          "args": [
+            [
+              "n",
+              "e",
+              "w"
+            ]
+          ],
+          "expected": "new"
+        },
+        {
+          "args": [
+            [
+              "s",
+              "l",
+              "o",
+              "w"
+            ]
+          ],
+          "expected": "slow"
+        },
+        {
+          "args": [
+            [
+              "w",
+              "i",
+              "l",
+              "d"
+            ]
+          ],
+          "expected": "wild"
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        if v0:\n            # Your code here\n            return:\n                if v0:\n                    # Your code here\n                    return:\n                        if v0:\n                            # Your code here\n                            return:\n                                if v0:\n                                    # Your code here\n                                    return:\n                                        if v0:\n                                            # Your code here\n                                            return:\n                                                if v0:\n                                                    # Your code here\n                                                    return:\n                                                        if v0:\n                                                            # Your code here\n                                                            return:\n                                                                if v0:\n                                                                    # Your code here\n                                                                    return:\n                                                                        if v0:\n                                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 70,
+      "spec": "# Task: Write a function to find whether all the given tuples have equal length or not.\n# Example: assert f0([(11, 22, 33), (44, 55, 66)]) == True",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([(11, 22, 33), (44, 55, 66)]) == True"
+      ],
+      "edge": [
+        "assert f0([(1, 2, 3), (4, 5, 6, 7)]) == False",
+        "assert f0([(1, 2), (3, 4)]) == True"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              [
+                1
+              ],
+              [
+                7
+              ]
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "args": [
+            [
+              [
+                8,
+                2
+              ],
+              [
+                3
+              ]
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "args": [
+            [
+              [
+                4,
+                6
+              ],
+              [
+                9,
+                2
+              ]
+            ]
+          ],
+          "expected": true
+        },
+        {
+          "args": [
+            [
+              [
+                2,
+                3,
+                5
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          ],
+          "expected": false
+        },
+        {
+          "args": [
+            [
+              [
+                8
+              ],
+              [
+                4
+              ],
+              [
+                6
+              ]
+            ]
+          ],
+          "expected": true
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return all(len(i) == len(v0[0]) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return all(len(v0[0]) == len(v) for v in v0)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0[0] == v0[1]\n\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return all(len(i) == len(v0[0]) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return all(len(i) == len(v0[0]) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return True\n",
+          "assertions": [
+            true,
+            false,
+            true
+          ],
+          "seen": true,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        if v0:\n            # Your code here\n            return:\n                if v0:\n                    # Your code here\n                    return:\n                        if v0:\n                            # Your code here\n                            return:\n                                if v0:\n                                    # Your code here\n                                    return:\n                                        if v0:\n                                            # Your code here\n                                            return:\n                                                if v0:\n                                                    # Your code here\n                                                    return:\n                                                        if v0:\n                                                            # Your code here\n                                                            return:\n                                                                if v0:\n                                                                    # Your code here\n                                                                    return:\n                                                                        if v0:\n                                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return all(len(i) == len(v0[0]) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 95,
+      "spec": "# Task: Write a python function to find the length of the smallest list in a list of lists.\n# Example: assert f0([[1],[1,2]]) == 1",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([[1],[1,2]]) == 1"
+      ],
+      "edge": [
+        "assert f0([[1,2],[1,2,3],[1,2,3,4]]) == 2",
+        "assert f0([[3,3,3],[4,4,4,4]]) == 3"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              [
+                2,
+                8
+              ],
+              [
+                5,
+                6,
+                7
+              ]
+            ]
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            [
+              [
+                3,
+                6
+              ],
+              [
+                8
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "args": [
+            [
+              [
+                3
+              ],
+              [
+                1
+              ],
+              [
+                4
+              ]
+            ]
+          ],
+          "expected": 1
+        },
+        {
+          "args": [
+            [
+              [
+                3,
+                1,
+                2,
+                4
+              ],
+              [
+                8,
+                4,
+                2,
+                9
+              ]
+            ]
+          ],
+          "expected": 4
+        },
+        {
+          "args": [
+            [
+              [
+                8,
+                4
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ]
+          ],
+          "expected": 2
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 227,
+      "spec": "# Task: Write a function to find minimum of three numbers.\n# Example: assert f0(10,20,0)==0",
+      "header": "def f0(v0, v1, v2):\n",
+      "core": [
+        "assert f0(10,20,0)==0"
+      ],
+      "edge": [
+        "assert f0(19,15,18)==15",
+        "assert f0(-10,-20,-30)==-30"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            3,
+            4,
+            5
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            -7,
+            8,
+            6
+          ],
+          "expected": -7
+        },
+        {
+          "args": [
+            3,
+            -2,
+            8
+          ],
+          "expected": -2
+        },
+        {
+          "args": [
+            5,
+            8,
+            -4
+          ],
+          "expected": -4
+        },
+        {
+          "args": [
+            12,
+            23,
+            14
+          ],
+          "expected": 12
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 17,
+      "spec": "# Task: Write a function that returns the perimeter of a square given its side length as input.\n# Example: assert f0(10)==40",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(10)==40"
+      ],
+      "edge": [
+        "assert f0(5)==20",
+        "assert f0(4)==16"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            3
+          ],
+          "expected": 12
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": 28
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 8
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": 32
+        },
+        {
+          "args": [
+            12
+          ],
+          "expected": 48
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return 4 * v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return 4 * v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return 4 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 * 4\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return 4 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return v0 * 4\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return 4 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 139,
+      "spec": "# Task: Write a function to find the circumference of a circle.\n# Example: assert math.isclose(f0(10), 62.830000000000005, rel_tol=0.001)",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert math.isclose(f0(10), 62.830000000000005, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(5), 31.415000000000003, rel_tol=0.001)",
+        "assert math.isclose(f0(4), 25.132, rel_tol=0.001)"
+      ],
+      "imports": [
+        "import math"
+      ],
+      "demonstrations": [
+        {
+          "args": [
+            3
+          ],
+          "expected": 18.849
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": 43.981
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 12.566
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": 50.264
+        },
+        {
+          "args": [
+            12
+          ],
+          "expected": 75.396
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return 2 * 3.14 * v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    return 2 * 3.14159 * v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return 2 * 3.14159 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Calculate the circumference of a circle\n    # Formula: C = 2 * pi * r\n    # where C is the circumference, pi is approximately 3.14159, and r is the radius\n    # Example: C = 2 * 3.14159 * 7 = 47.12\n    # Example: C = 2 * 3.14159 * 2 = 4.16\n    # Example: C = 2 * 3.14159 * 3 = 9.4\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return 2 * 3.14159 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    return 3.14 * v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return 2 * 3.14159 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 409,
+      "spec": "# Task: Write a function to find the minimum product from the pairs of tuples within a given list.\n# Example: assert f0([(2, 7), (2, 6), (1, 8), (4, 9)] )==8",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([(2, 7), (2, 6), (1, 8), (4, 9)] )==8"
+      ],
+      "edge": [
+        "assert f0([(10,20), (15,2), (5,10)] )==30",
+        "assert f0([(11,44), (10,15), (20,5), (12, 9)] )==100"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ],
+          "expected": 10
+        },
+        {
+          "args": [
+            [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                7
+              ]
+            ]
+          ],
+          "expected": 4
+        },
+        {
+          "args": [
+            [
+              [
+                1,
+                19
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          ],
+          "expected": 8
+        },
+        {
+          "args": [
+            [
+              [
+                5,
+                5
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          ],
+          "expected": 6
+        },
+        {
+          "args": [
+            [
+              [
+                4,
+                4
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                2
+              ]
+            ]
+          ],
+          "expected": 12
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    # Initialize the minimum product to a large number\n    min_product = float('inf')\n    # Iterate through each tuple in the list\n    for tup in v0:\n        # Calculate the product of the two numbers in the tuple\n        product = tup[0] * tup[1]\n        # Update the minimum product if the current product is smaller\n        if product < min_product:\n            min_product = product\n    # Return the minimum product found\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    # Initialize the minimum product to a large number\n    min_product = float('inf')\n    # Iterate through each pair of tuples in the input list\n    for pair in v0:\n        # Calculate the product of the two numbers in the current pair\n        product = pair[0] * pair[1]\n        # Update the minimum product if the current product is smaller\n        if product < min_product:\n            min_product = product\n    # Return the minimum product found\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    # Initialize the minimum product to a large number\n    min_product = float('inf')\n    \n    # Iterate through each pair of tuples in the list\n    for pair in v0:\n        # Calculate the product of the two numbers in the tuple\n        product = pair[0] * pair[1]\n        \n        # Update the minimum product if the current product is smaller\n        if product < min_product:\n            min_product = product\n    \n    # Return the minimum product found\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    # Calculate the product of each tuple and find the minimum\n    min_product = min(x * y for x, y in v0)\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    # Calculate the product of each tuple and find the minimum\n    min_product = min(x * y for x, y in v0)\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 244,
+      "spec": "# Task: Write a python function to find the next perfect square greater than a given number.\n# Example: assert f0(35) == 36",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(35) == 36"
+      ],
+      "edge": [
+        "assert f0(6) == 9",
+        "assert f0(9) == 16"
+      ],
+      "imports": [],
+      "demonstrations": [
+        {
+          "args": [
+            8
+          ],
+          "expected": 9
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": 9
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": 16
+        },
+        {
+          "args": [
+            16
+          ],
+          "expected": 25
+        },
+        {
+          "args": [
+            33
+          ],
+          "expected": 36
+        }
+      ],
+      "conditions": {
+        "mapped_0": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_1": {
+          "code": "def f0(v0):\n    return (v0+1)**2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_1": {
+          "code": "def f0(v0):\n    # Your code here\n    return (v0+1)**2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_1": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_3": {
+          "code": "def f0(v0):\n    return v0 + 1 if v0 % 1 == 0 else v0 + 1\n",
+          "assertions": [
+            true,
+            false,
+            false
+          ],
+          "seen": true,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_3": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 + 1\n\n",
+          "assertions": [
+            true,
+            false,
+            false
+          ],
+          "seen": true,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_3": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "text_5": {
+          "code": "def f0(v0):\n    return (v0 + 1) ** 2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 + 1\n\n",
+          "assertions": [
+            true,
+            false,
+            false
+          ],
+          "seen": true,
+          "all_held_out": false,
+          "pass": false
+        },
+        "mapped_64_5": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "exact_native_5": {
+          "code": "def f0(v0):\n    return (v0 + 1) ** 2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "opposite_5": {
+          "code": "def f0(v0):\n    return v0.split()\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    }
+  ]
+}

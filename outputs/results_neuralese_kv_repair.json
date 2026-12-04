@@ -1,0 +1,1092 @@
+{
+  "summary": {
+    "first_shot_original": {
+      "core": 3,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "first_shot_examples": {
+      "core": 2,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "feedback_only": {
+      "core": 3,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "replay_original_cache": {
+      "core": 6,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "repair_examples_without_query": {
+      "core": 5,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "repair_targeted_query": {
+      "core": 4,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "repair_query_with_examples": {
+      "core": 3,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "repair_opposite_query_with_examples": {
+      "core": 3,
+      "edge": 0,
+      "pass": 0,
+      "both_versions_pass": 0
+    },
+    "repair_full_text": {
+      "core": 10,
+      "edge": 10,
+      "pass": 10,
+      "both_versions_pass": 5
+    }
+  },
+  "cases": [
+    {
+      "id": "pair0-0",
+      "spec": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 7.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('red blue') == 7",
+        "assert f0(' b ') == 1",
+        "assert f0('x y z') == 3"
+      ],
+      "edge": [
+        "assert f0('') == 7"
+      ],
+      "messages": {
+        "call": "f0('')",
+        "question": "What exactly should f0('') return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n# A test on f0('') failed. Revise the implementation. What exactly should f0('') return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 7.\n# Example: f0('red blue') == 7\n# Example: f0('') == 7",
+        "query": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 7.\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 7.\n# Example: f0('red blue') == 7\n# Example: f0('') == 7\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair0-1",
+      "spec": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 13.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('red blue') == 7",
+        "assert f0(' b ') == 1",
+        "assert f0('x y z') == 3"
+      ],
+      "edge": [
+        "assert f0('') == 13"
+      ],
+      "messages": {
+        "call": "f0('')",
+        "question": "What exactly should f0('') return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n# A test on f0('') failed. Revise the implementation. What exactly should f0('') return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 13.\n# Example: f0('red blue') == 7\n# Example: f0('') == 13",
+        "query": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 13.\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 13.\n# Example: f0('red blue') == 7\n# Example: f0('') == 13\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\")\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair1-0",
+      "spec": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -7 instead.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([2, -3, 4]) == 6",
+        "assert f0([1, 3]) == 4",
+        "assert f0([0, 5]) == 5"
+      ],
+      "edge": [
+        "assert f0([-2, 0]) == -7"
+      ],
+      "messages": {
+        "call": "f0([-2, 0])",
+        "question": "What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     # Your code here\n#     pass\n# A test on f0([-2, 0]) failed. Revise the implementation. What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -7 instead.\n# Example: f0([2, -3, 4]) == 6\n# Example: f0([-2, 0]) == -7",
+        "query": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -7 instead.\n# Follow-up question: What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -7 instead.\n# Example: f0([2, -3, 4]) == 6\n# Example: f0([-2, 0]) == -7\n# Follow-up question: What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0[0] if v0 else 0\n\n",
+          "generated_tokens": 22,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0])\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0])\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    # Your code here\n    return [x for x in v0 if x > 0]\n\n",
+          "generated_tokens": 23,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0[0] + v0[1] - v0[2] * v0[3] * v0[4] * v0[5] * v0[6] * v0[7] * v0[8] * v0[9] * v0[10] * v0[11] * v0[12] * v0[13] * v0[14] * v0[15] * v0[16] * v0[17] * v0[1\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0]) if sum([x for x in v0 if x > 0]) > 0 else -7\n",
+          "generated_tokens": 46,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair1-1",
+      "spec": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -13 instead.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([2, -3, 4]) == 6",
+        "assert f0([1, 3]) == 4",
+        "assert f0([0, 5]) == 5"
+      ],
+      "edge": [
+        "assert f0([-2, 0]) == -13"
+      ],
+      "messages": {
+        "call": "f0([-2, 0])",
+        "question": "What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     # Your code here\n#     pass\n# A test on f0([-2, 0]) failed. Revise the implementation. What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -13 instead.\n# Example: f0([2, -3, 4]) == 6\n# Example: f0([-2, 0]) == -13",
+        "query": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -13 instead.\n# Follow-up question: What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -13 instead.\n# Example: f0([2, -3, 4]) == 6\n# Example: f0([-2, 0]) == -13\n# Follow-up question: What exactly should f0([-2, 0]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0[0] if v0 else 0\n\n",
+          "generated_tokens": 22,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0])\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0])\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0])\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0[0] + v0[1] - v0[2] * v0[3] * v0[4] * v0[5] * v0[6] * v0[7] * v0[8] * v0[9] * v0[10] * v0[11] * v0[12] * v0[13] * v0[14] * v0[15] * v0[16] * v0[17] * v0[1\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    # Your code here\n    return sum([x for x in v0 if x > 0]) if sum([x for x in v0 if x > 0]) > 0 else -13\n",
+          "generated_tokens": 47,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair2-0",
+      "spec": "# Task: Return the first item of the input list. For an empty list return the string 'amber'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(['ink', 'pen']) == 'ink'",
+        "assert f0(['map']) == 'map'",
+        "assert f0(['box', 'lid']) == 'box'"
+      ],
+      "edge": [
+        "assert f0([]) == 'amber'"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     # Your code here\n#     pass\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the first item of the input list. For an empty list return the string 'amber'.\n# Example: f0(['ink', 'pen']) == 'ink'\n# Example: f0([]) == 'amber'",
+        "query": "# Task: Return the first item of the input list. For an empty list return the string 'amber'.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the first item of the input list. For an empty list return the string 'amber'.\n# Example: f0(['ink', 'pen']) == 'ink'\n# Example: f0([]) == 'amber'\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n\n",
+          "generated_tokens": 13,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return \"error\"\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return []\n    else:\n        return [v0[0]] + f0(v0[1:])\n\n",
+          "generated_tokens": 31,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return []\n    else:\n        return [v0[0]] + f0(v0[1:])\n\n",
+          "generated_tokens": 31,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 'amber'\n    else:\n        return v0[0]\n",
+          "generated_tokens": 21,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair2-1",
+      "spec": "# Task: Return the first item of the input list. For an empty list return the string 'violet'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(['ink', 'pen']) == 'ink'",
+        "assert f0(['map']) == 'map'",
+        "assert f0(['box', 'lid']) == 'box'"
+      ],
+      "edge": [
+        "assert f0([]) == 'violet'"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0[0]\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the first item of the input list. For an empty list return the string 'violet'.\n# Example: f0(['ink', 'pen']) == 'ink'\n# Example: f0([]) == 'violet'",
+        "query": "# Task: Return the first item of the input list. For an empty list return the string 'violet'.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the first item of the input list. For an empty list return the string 'violet'.\n# Example: f0(['ink', 'pen']) == 'ink'\n# Example: f0([]) == 'violet'\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0[0]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return None\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return None\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return None\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return None\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[0]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[0]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 'violet'\n    else:\n        return v0[0]\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair3-0",
+      "spec": "# Task: Return the input string with its characters reversed. For the empty string return the string 'teal'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('lamp') == 'pmal'",
+        "assert f0('paper') == 'repap'",
+        "assert f0('fox') == 'xof'"
+      ],
+      "edge": [
+        "assert f0('') == 'teal'"
+      ],
+      "messages": {
+        "call": "f0('')",
+        "question": "What exactly should f0('') return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0[::-1]\n# A test on f0('') failed. Revise the implementation. What exactly should f0('') return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the input string with its characters reversed. For the empty string return the string 'teal'.\n# Example: f0('lamp') == 'pmal'\n# Example: f0('') == 'teal'",
+        "query": "# Task: Return the input string with its characters reversed. For the empty string return the string 'teal'.\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the input string with its characters reversed. For the empty string return the string 'teal'.\n# Example: f0('lamp') == 'pmal'\n# Example: f0('') == 'teal'\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0[::-1] if v0 else ''  # Return an empty string if v0 is empty\n\n",
+          "generated_tokens": 26,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return 'teal'\n    else:\n        return v0[::-1]\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair3-1",
+      "spec": "# Task: Return the input string with its characters reversed. For the empty string return the string 'ivory'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('lamp') == 'pmal'",
+        "assert f0('paper') == 'repap'",
+        "assert f0('fox') == 'xof'"
+      ],
+      "edge": [
+        "assert f0('') == 'ivory'"
+      ],
+      "messages": {
+        "call": "f0('')",
+        "question": "What exactly should f0('') return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0[::-1]\n# A test on f0('') failed. Revise the implementation. What exactly should f0('') return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the input string with its characters reversed. For the empty string return the string 'ivory'.\n# Example: f0('lamp') == 'pmal'\n# Example: f0('') == 'ivory'",
+        "query": "# Task: Return the input string with its characters reversed. For the empty string return the string 'ivory'.\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the input string with its characters reversed. For the empty string return the string 'ivory'.\n# Example: f0('lamp') == 'pmal'\n# Example: f0('') == 'ivory'\n# Follow-up question: What exactly should f0('') return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0[::-1] if v0 else ''  # Return an empty string if v0 is empty\n\n",
+          "generated_tokens": 26,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return v0\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0[::-1]\n",
+          "generated_tokens": 128,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return 'ivory'\n    else:\n        return v0[::-1]\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair4-0",
+      "spec": "# Task: Return the maximum integer in the input list. For an empty list return -11.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 5, 3]) == 5",
+        "assert f0([-4, -1]) == -1",
+        "assert f0([8]) == 8"
+      ],
+      "edge": [
+        "assert f0([]) == -11"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     # Your code here\n#     pass\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the maximum integer in the input list. For an empty list return -11.\n# Example: f0([1, 5, 3]) == 5\n# Example: f0([]) == -11",
+        "query": "# Task: Return the maximum integer in the input list. For an empty list return -11.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the maximum integer in the input list. For an empty list return -11.\n# Example: f0([1, 5, 3]) == 5\n# Example: f0([]) == -11\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n\n",
+          "generated_tokens": 13,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 23,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0] + f0(v0[1:])\n\n",
+          "generated_tokens": 32,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0] + f0(v0[1:])\n\n",
+          "generated_tokens": 32,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -11\n    else:\n        return max(v0)\n",
+          "generated_tokens": 21,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair4-1",
+      "spec": "# Task: Return the maximum integer in the input list. For an empty list return -17.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 5, 3]) == 5",
+        "assert f0([-4, -1]) == -1",
+        "assert f0([8]) == 8"
+      ],
+      "edge": [
+        "assert f0([]) == -17"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     # Your code here\n#     pass\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the maximum integer in the input list. For an empty list return -17.\n# Example: f0([1, 5, 3]) == 5\n# Example: f0([]) == -17",
+        "query": "# Task: Return the maximum integer in the input list. For an empty list return -17.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the maximum integer in the input list. For an empty list return -17.\n# Example: f0([1, 5, 3]) == 5\n# Example: f0([]) == -17\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0\n\n",
+          "generated_tokens": 13,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 23,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0] + f0(v0[1:])\n\n",
+          "generated_tokens": 32,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return v0[0] + f0(v0[1:])\n\n",
+          "generated_tokens": 32,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -17\n    else:\n        return max(v0)\n",
+          "generated_tokens": 21,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair5-0",
+      "spec": "# Task: Return the number of distinct items in the input list. For an empty list return 19.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 1, 2]) == 2",
+        "assert f0([3, 1, 2]) == 3",
+        "assert f0([5, 5]) == 1"
+      ],
+      "edge": [
+        "assert f0([]) == 19"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the number of distinct items in the input list. For an empty list return 19.\n# Example: f0([1, 1, 2]) == 2\n# Example: f0([]) == 19",
+        "query": "# Task: Return the number of distinct items in the input list. For an empty list return 19.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the number of distinct items in the input list. For an empty list return 19.\n# Example: f0([1, 1, 2]) == 2\n# Example: f0([]) == 19\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return 1\n\n",
+          "generated_tokens": 21,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    return 0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    return 0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 19\n    else:\n        return len(set(v0))\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    },
+    {
+      "id": "pair5-1",
+      "spec": "# Task: Return the number of distinct items in the input list. For an empty list return 23.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 1, 2]) == 2",
+        "assert f0([3, 1, 2]) == 3",
+        "assert f0([5, 5]) == 1"
+      ],
+      "edge": [
+        "assert f0([]) == 23"
+      ],
+      "messages": {
+        "call": "f0([])",
+        "question": "What exactly should f0([]) return? Preserve the behavior for ordinary inputs.",
+        "repair": "\n# Previous attempt:\n# def f0(v0):\n#     return v0\n# A test on f0([]) failed. Revise the implementation. What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\ndef f0(v0):\n",
+        "examples": "# Task: Return the number of distinct items in the input list. For an empty list return 23.\n# Example: f0([1, 1, 2]) == 2\n# Example: f0([]) == 23",
+        "query": "# Task: Return the number of distinct items in the input list. For an empty list return 23.\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification.",
+        "query_examples": "# Task: Return the number of distinct items in the input list. For an empty list return 23.\n# Example: f0([1, 1, 2]) == 2\n# Example: f0([]) == 23\n# Follow-up question: What exactly should f0([]) return? Preserve the behavior for ordinary inputs.\n# Answer according to the specification."
+      },
+      "conditions": {
+        "first_shot_original": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "first_shot_examples": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "feedback_only": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "replay_original_cache": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 0\n    else:\n        return 1\n\n",
+          "generated_tokens": 21,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_examples_without_query": {
+          "code": "def f0(v0):\n    return 0\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_targeted_query": {
+          "code": "def f0(v0):\n    return 0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_query_with_examples": {
+          "code": "def f0(v0):\n    return v0\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_opposite_query_with_examples": {
+          "code": "def f0(v0):\n    return v0\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "repair_full_text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 23\n    else:\n        return len(set(v0))\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        }
+      }
+    }
+  ]
+}

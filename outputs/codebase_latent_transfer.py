@@ -77,8 +77,8 @@ def build_code(row, *, long=False, blank=False, excerpt=None):
 
 
 class Worker:
-    def __init__(self, root, name):
-        self.lm, _ = load(str(root / name))
+    def __init__(self, root, name, *, lazy=False):
+        self.lm, _ = load(str(root / name), lazy=lazy)
         self.t = AutoTokenizer.from_pretrained(root / name)
         self.dec = self.lm.model
         self.hybrid = self.lm.model_type == "qwen3_5"

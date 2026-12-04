@@ -64,6 +64,56 @@ python outputs/retrieved_full_text_check.py
 
 The audit reads the saved multiple-choice results and runs the direct-name and fact-only full-text controls. The [technical report](outputs/activation_transfer_efficiency_report.md#pilot-on-two-file-code-questions) links the code and prose scripts and per-case artifacts. The [Jacobian-space report](outputs/jspace_replication_report.md#run-order) has its own setup and run order.
 
+### MBPP cache-budget sweep
+
+The [MBPP report](outputs/neuralese_kv_pilot_report.md) includes the published comparison and saved programs. The sweep uses the same 64 sanitized MBPP tasks for all recipients, with five demonstrations and a 128-token greedy continuation. The scorer uses the Apple Command Line Tools Python inside a macOS sandbox. Install PyArrow 26.0.1 and Pillow in the environment and put the MLX packages and Transformers 5.24.1 on `PYTHONPATH` as in the code pilots. The five snapshots and sweep intermediates take roughly 13 GiB combined, in addition to the Python environment.
+
+Clone the [Neuralese Swarms repository](https://github.com/Ayan-Bandyopadhyay/neuralese-swarms) to `work/neuralese-swarms` and check out `66fbbd6e629ba5e341664d3b6f7a9a6f9a109590`. The harness reads the pinned upstream signature extraction and function-body cleanup routines. From [sanitized MBPP at the pinned revision](https://huggingface.co/datasets/google-research-datasets/mbpp/tree/4bb6404fdc6cacfda99d4ac4205087b89d32030c/sanitized), save the train and test Parquet files as `work/neuralese_kv/train.parquet` and `work/neuralese_kv/test.parquet`.
+
+| Checkpoint on Hugging Face | Revision | Local path |
+|---|---|---|
+| mlx-community/Qwen2.5-Coder-0.5B-Instruct-4bit | `6b16732e5af5cd9bd600186ad59fa618867ef7a4` | `work/codebase_transfer/0.5B` |
+| mlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit | `b3252a2f97102b1fb1571fec2c9b27219a8536be` | `work/codebase_transfer/1.5B` |
+| mlx-community/Qwen2.5-Coder-3B-Instruct-4bit | `3dd939c621c08e5753d5b89f35a2642cd83b98ca` | `work/qwen25_coder_3b_4bit` |
+| mlx-community/Qwen3-4B-Instruct-2507-4bit | `50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b` | `work/qwen3_4b_2507_4bit` |
+| mlx-community/Qwen2.5-Coder-7B-Instruct-3bit | `a5ed5c3fb82a68cfd1682b910ac8a492249bbe3e` | `work/qwen25_coder_7b_3bit` |
+
+With the checkpoints and data installed, prepare the shared donor captures. These commands assume the MLX dependencies are on `PYTHONPATH` and the chosen Python environment is active.
+
+```sh
+export PYTHONPATH="outputs:${PYTHONPATH:-}"
+export MBPP_CODER_7B_DIRECTORY=work/qwen25_coder_7b_3bit
+python outputs/neuralese_kv_pilot.py --stage source --checkpoint-dir work/neuralese_kv
+python outputs/neuralese_mbpp_examples64.py --stage prepare --checkpoint-dir work/neuralese_kv
+python outputs/neuralese_mbpp_examples64.py --stage source --checkpoint-dir work/neuralese_kv
+```
+
+Run the capture, alignment, and evaluation stages sequentially with the memory guard. The 7B uses its original pooled map so the sweep can vary only the slot count. Generate that map first with the `capture` and `fit` stages of `neuralese_mbpp_qwen25_7b_kv.py`. Archived 64-slot predictions are reused for the 1.5B and 7B checkpoints where the prompt and model are identical.
+
+```sh
+python - <<'PY'
+from pathlib import Path
+import run_published_qwen_pair as guard
+
+root = Path("work/neuralese_kv")
+
+def run(script, stages, rss):
+    guard.WORKER = Path("outputs", script).resolve()
+    for stage in stages:
+        error = guard.run_stage(stage, root, 60, bounded_prefix=True, rss_limit_mib=rss)
+        if error:
+            raise SystemExit(error)
+
+run("neuralese_mbpp_qwen25_7b_kv.py", ("capture", "fit"), 4600)
+for model, rss in (("coder15", 3300), ("coder3", 3800), ("qwen34", 4400), ("coder7", 4600)):
+    styles = ("evaluate",) if model == "coder7" else ("capture", "align", "evaluate")
+    run("neuralese_mbpp_kv_sizes.py", tuple(f"{style}_{model}" for style in styles), rss)
+    run("neuralese_mbpp_kv_sizes.py", (f"audit_{model}",), rss)
+PY
+```
+
+The per-model JSON files report per-task predictions, lengths, and bytes per slot. A stop from the memory guard leaves completed evaluation rows in `work/neuralese_kv` for the next invocation. The 4B model defaults to one task and one continuation at a time after larger batches triggered the guard. The slot sweep uses greedy unit-test pass rates. The sampled experiments are reported with their own attempt counts and task denominators. To regenerate the comparison tables from the saved predictions, run `python scripts/kv_sweep_summary.py`.
+
 ## Inputs and measurements
 
 - **Bulletins** contain six town-to-director records, six route-to-town records, and unrelated notes. A direct lookup asks for a town's director. A join first finds a route's destination and then its director.

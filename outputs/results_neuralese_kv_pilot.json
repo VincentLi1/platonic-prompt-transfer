@@ -1,0 +1,2834 @@
+{
+  "reference_commit": "66fbbd6e629ba5e341664d3b6f7a9a6f9a109590",
+  "slots": 64,
+  "calibration_texts": 192,
+  "models": [
+    "Qwen2.5-Coder-0.5B-Instruct 4-bit MLX",
+    "Qwen2.5-Coder-1.5B-Instruct 4-bit MLX"
+  ],
+  "model_revisions": [
+    "6b16732e5af5cd9bd600186ad59fa618867ef7a4",
+    "b3252a2f97102b1fb1571fec2c9b27219a8536be"
+  ],
+  "dataset_revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "dataset_sha256": {
+    "train": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e",
+    "test": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+  },
+  "summary": {
+    "mbpp": {
+      "text": {
+        "core": 8,
+        "edge": 9,
+        "pass": 8
+      },
+      "no_spec": {
+        "core": 0,
+        "edge": 0,
+        "pass": 0
+      },
+      "native_64": {
+        "core": 5,
+        "edge": 6,
+        "pass": 5
+      },
+      "donor_64": {
+        "core": 0,
+        "edge": 0,
+        "pass": 0
+      },
+      "shuffled_64": {
+        "core": 0,
+        "edge": 0,
+        "pass": 0
+      }
+    },
+    "counterfactual": {
+      "text": {
+        "core": 11,
+        "edge": 11,
+        "pass": 11
+      },
+      "no_spec": {
+        "core": 0,
+        "edge": 0,
+        "pass": 0
+      },
+      "native_64": {
+        "core": 10,
+        "edge": 10,
+        "pass": 10
+      },
+      "donor_64": {
+        "core": 3,
+        "edge": 0,
+        "pass": 0
+      },
+      "opposite_64": {
+        "core": 3,
+        "edge": 0,
+        "pass": 0
+      }
+    },
+    "retrieval": {
+      "full_native": 15,
+      "native_64": 12,
+      "donor_64": 8,
+      "shuffled_64": 4
+    }
+  },
+  "generation": [
+    {
+      "id": 455,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to check whether the given month number contains 31 days or not.\n# Example: assert f0(5)==True",
+      "core": [
+        "assert f0(5)==True"
+      ],
+      "edge": [
+        "assert f0(2)==False",
+        "assert f0(6)==False"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": {
+        "same_top_token": true,
+        "mean_absolute_logit_error": 0.0038864172529429197
+      },
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0==1 or v0==3 or v0==5 or v0==7 or v0==8 or v0==10 or v0==12:\n        return True\n    else:\n        return False\n",
+          "generated_tokens": 52,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0==1 or v0==3 or v0==5 or v0==7 or v0==8 or v0==10 or v0==12:\n        return True\n    else:\n        return False\n",
+          "generated_tokens": 52,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0 % 2 == 0\n\n",
+          "generated_tokens": 13,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 57,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the largest number that can be formed with the given list of digits.\n# Example: assert f0([1,2,3]) == 321",
+      "core": [
+        "assert f0([1,2,3]) == 321"
+      ],
+      "edge": [
+        "assert f0([4,5,6,1]) == 6541",
+        "assert f0([1,2,3,9]) == 9321"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": {
+        "same_top_token": true,
+        "mean_absolute_logit_error": 0.004513601306825876
+      },
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 230,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in a string and character, replaces blank spaces in the string with the character, and returns the string.\n# Example: assert f0(\"hello people\",'@')==(\"hello@people\")",
+      "core": [
+        "assert f0(\"hello people\",'@')==(\"hello@people\")"
+      ],
+      "edge": [
+        "assert f0(\"python program language\",'$')==(\"python$program$language\")",
+        "assert f0(\"blank space\",\"-\")==(\"blank-space\")"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return v0.replace(\" \", v1)\n",
+          "generated_tokens": 10,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return v0.replace(' ', v1)\n",
+          "generated_tokens": 19,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0, v1):\n    return v0.replace(v1, '')\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0, v1):\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to a list of numbers.\n    # Task: Write a function to convert a list of numbers to\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 117,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert all possible convertible elements in a list of lists to floats.\n# Example: assert f0( [(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")] ) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]",
+      "core": [
+        "assert f0( [(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")] ) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]"
+      ],
+      "edge": [
+        "assert f0( [(\"4\", \"4\"), (\"2\", \"27\"), (\"4.12\", \"9\"), (\"7\", \"11\")] ) == [(4.0, 4.0), (2.0, 27.0), (4.12, 9.0), (7.0, 11.0)]",
+        "assert f0( [(\"6\", \"78\"), (\"5\", \"26.45\"), (\"1.33\", \"4\"), (\"82\", \"13\")] ) == [(6.0, 78.0), (5.0, 26.45), (1.33, 4.0), (82.0, 13.0)]"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [(float(x), float(y)) for x, y in v0]\n",
+          "generated_tokens": 17,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return [float(i) for i in v0]\n\n",
+          "generated_tokens": 14,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 18,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to remove characters from the first string which are present in the second string.\n# Example: assert f0(\"probasscurve\", \"pros\") == 'bacuve'",
+      "core": [
+        "assert f0(\"probasscurve\", \"pros\") == 'bacuve'"
+      ],
+      "edge": [
+        "assert f0(\"digitalindia\", \"talent\") == 'digiidi'",
+        "assert f0(\"exoticmiles\", \"toxic\") == 'emles'"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "generated_tokens": 18,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "generated_tokens": 18,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0, v1):\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find the maximum of the list of numbers.\n    # Task: Write a function to find\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 140,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to flatten the list of lists into a single set of numbers.\n# Example: assert set(f0([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])",
+      "core": [
+        "assert set(f0([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])"
+      ],
+      "edge": [
+        "assert set(f0([(1, 2, 3), (4, 2, 3), (7, 8)])) == set([1, 2, 3, 4, 7, 8])",
+        "assert set(f0([(7, 8, 9), (10, 11, 12), (10, 11)])) == set([7, 8, 9, 10, 11, 12])"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return set([item for sublist in v0 for item in sublist])\n",
+          "generated_tokens": 15,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 453,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the sum of even factors of a number.\n# Example: assert f0(18) == 26",
+      "core": [
+        "assert f0(18) == 26"
+      ],
+      "edge": [
+        "assert f0(30) == 48",
+        "assert f0(6) == 8"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": {
+        "same_top_token": true,
+        "mean_absolute_logit_error": 0.0033309871796518564
+      },
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 399,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to perform the mathematical bitwise xor operation across the given tuples.\n# Example: assert f0((10, 4, 6, 9), (5, 2, 3, 3)) == (15, 6, 5, 10)",
+      "core": [
+        "assert f0((10, 4, 6, 9), (5, 2, 3, 3)) == (15, 6, 5, 10)"
+      ],
+      "edge": [
+        "assert f0((11, 5, 7, 10), (6, 3, 4, 4)) == (13, 6, 3, 14)",
+        "assert f0((12, 6, 8, 11), (7, 4, 5, 6)) == (11, 2, 13, 13)"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    # Initialize an empty list to store the result\n    result = []\n    # Iterate over the elements of both tuples simultaneously\n    for a, b in zip(v0, v1):\n        # Perform bitwise xor operation and append the result to the list\n        result.append(a ^ b)\n    # Return the list containing the results of the bitwise xor operations\n    return result\n\n",
+          "generated_tokens": 80,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Use the zip function to iterate over both tuples simultaneously\n    # Perform bitwise xor operation on each pair of elements\n    # Convert the result to a tuple and return it\n    return tuple(a ^ b for a, b in zip(v0, v1))\n",
+          "generated_tokens": 55,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 98,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to multiply all the numbers in a list and divide with the length of the list.\n# Example: assert math.isclose(f0((8, 2, 3, -1, 7)), -67.2, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0((8, 2, 3, -1, 7)), -67.2, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0((-10,-20,-30)), -2000.0, rel_tol=0.001)",
+        "assert math.isclose(f0((19,15,18)), 1710.0, rel_tol=0.001)"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum(v0) / len(v0) * v0[0]\n",
+          "generated_tokens": 17,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 104,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to sort each sublist of strings in a given list of lists.\n# Example: assert f0(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]",
+      "core": [
+        "assert f0(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]"
+      ],
+      "edge": [
+        "assert f0(([\" red \",\"green\" ],[\"blue \",\" black\"],[\" orange\",\"brown\"]))==[[' red ', 'green'], [' black', 'blue '], [' orange', 'brown']]",
+        "assert f0(([\"zilver\",\"gold\"], [\"magnesium\",\"aluminium\"], [\"steel\", \"bronze\"]))==[['gold', 'zilver'],['aluminium', 'magnesium'], ['bronze', 'steel']]"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [sorted(sublist) for sublist in v0]\n",
+          "generated_tokens": 13,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return sorted(v0, key=lambda x: x)\n",
+          "generated_tokens": 12,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 265,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in a list and an integer n and splits a list for every nth element, returning a list of the resulting lists.\n# Example: assert f0(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]",
+      "core": [
+        "assert f0(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]"
+      ],
+      "edge": [
+        "assert f0([1,2,3,4,5,6,7,8,9,10,11,12,13,14],3)==[[1,4,7,10,13], [2,5,8,11,14], [3,6,9,12]]",
+        "assert f0(['python','java','C','C++','DBMS','SQL'],2)==[['python', 'C', 'DBMS'], ['java', 'C++', 'SQL']]"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    pass\n",
+          "generated_tokens": 2,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0, v1):\n    return v0 == v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 16,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.\n# Example: assert f0(\"aab_cbbbc\")==(True)",
+      "core": [
+        "assert f0(\"aab_cbbbc\")==(True)"
+      ],
+      "edge": [
+        "assert f0(\"aab_Abbbc\")==(False)",
+        "assert f0(\"Aaab_abbbc\")==(False)"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.count('_') == 0 and v0.islower() and v0.isalpha() and v0.replace('_', '').isalpha()\n",
+          "generated_tokens": 31,
+          "core": false,
+          "edge": true,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0.count('_') == 0 and v0.islower() and v0.replace('_', '').isalpha()\n",
+          "generated_tokens": 25,
+          "core": false,
+          "edge": true,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 450,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to extract specified size of strings from a given list of string values.\n# Example: assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']",
+      "core": [
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']"
+      ],
+      "edge": [
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,6)==['Python']",
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,9)==['exercises']"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return v0[v1:]\n",
+          "generated_tokens": 7,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "generated_tokens": 10,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 82,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to find the volume of a sphere.\n# Example: assert math.isclose(f0(10), 4188.790204786391, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0(10), 4188.790204786391, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(25), 65449.84694978735, rel_tol=0.001)",
+        "assert math.isclose(f0(20), 33510.32163829113, rel_tol=0.001)"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return 4/3 * 3.14 * v0**3\n\n",
+          "generated_tokens": 20,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return 4/3 * v0**3\n\n",
+          "generated_tokens": 20,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 311,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to set the left most unset bit.\n# Example: assert f0(10) == 14",
+      "core": [
+        "assert f0(10) == 14"
+      ],
+      "edge": [
+        "assert f0(12) == 14",
+        "assert f0(15) == 15"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": {
+        "same_top_token": true,
+        "mean_absolute_logit_error": 0.0029975352808833122
+      },
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 | (v0 + 1)\n",
+          "generated_tokens": 18,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 | (v0 + 1)\n",
+          "generated_tokens": 18,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 436,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to return the negative numbers in a list.\n# Example: assert f0([-1,4,5,-6]) == [-1,-6]",
+      "core": [
+        "assert f0([-1,4,5,-6]) == [-1,-6]"
+      ],
+      "edge": [
+        "assert f0([-1,-2,3,4]) == [-1,-2]",
+        "assert f0([-7,-6,8,9]) == [-7,-6]"
+      ],
+      "suite": "mbpp",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "generated_tokens": 15,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "generated_tokens": 15,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "shuffled_64": {
+          "code": "def f0(v0):\n    return v0 % 2 == 0\n\n",
+          "generated_tokens": 13,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair0-0",
+      "spec": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 7.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('red blue') == 7",
+        "assert f0(' b ') == 1",
+        "assert f0('x y z') == 3"
+      ],
+      "edge": [
+        "assert f0('') == 7"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return len(v0.replace(\" \", \"\")) if v0 else 7\n\n",
+          "generated_tokens": 19,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return len(v0.replace(\" \", \"\")) if v0 else 7\n\n",
+          "generated_tokens": 19,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair0-1",
+      "spec": "# Task: Return the number of characters in the input string after removing all spaces. For the empty string return 13.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('red blue') == 7",
+        "assert f0(' b ') == 1",
+        "assert f0('x y z') == 3"
+      ],
+      "edge": [
+        "assert f0('') == 13"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return len(v0.replace(\" \", \"\")) if v0 else 13\n\n",
+          "generated_tokens": 20,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return len(v0.replace(\" \", \"\")) if v0 else 13\n\n",
+          "generated_tokens": 20,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0.replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").replace(\" \", \"\").\n",
+          "generated_tokens": 128,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair1-0",
+      "spec": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -7 instead.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([2, -3, 4]) == 6",
+        "assert f0([1, 3]) == 4",
+        "assert f0([0, 5]) == 5"
+      ],
+      "edge": [
+        "assert f0([-2, 0]) == -7"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    return -7 if not any(i > 0 for i in v0) else sum(i for i in v0 if i > 0)\n\n",
+          "generated_tokens": 39,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair1-1",
+      "spec": "# Task: Sum the positive integers in the input list. If there are no positive integers, return -13 instead.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([2, -3, 4]) == 6",
+        "assert f0([1, 3]) == 4",
+        "assert f0([0, 5]) == 5"
+      ],
+      "edge": [
+        "assert f0([-2, 0]) == -13"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair2-0",
+      "spec": "# Task: Return the first item of the input list. For an empty list return the string 'amber'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(['ink', 'pen']) == 'ink'",
+        "assert f0(['map']) == 'map'",
+        "assert f0(['box', 'lid']) == 'box'"
+      ],
+      "edge": [
+        "assert f0([]) == 'amber'"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 'amber'\n    else:\n        return v0[0]\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 'amber'\n    else:\n        return v0[0]\n",
+          "generated_tokens": 21,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0[0]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair2-1",
+      "spec": "# Task: Return the first item of the input list. For an empty list return the string 'violet'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0(['ink', 'pen']) == 'ink'",
+        "assert f0(['map']) == 'map'",
+        "assert f0(['box', 'lid']) == 'box'"
+      ],
+      "edge": [
+        "assert f0([]) == 'violet'"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0[0] if v0 else 'violet'\n\n",
+          "generated_tokens": 17,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 'violet'\n    else:\n        return v0[0]\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0[0]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair3-0",
+      "spec": "# Task: Return the input string with its characters reversed. For the empty string return the string 'teal'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('lamp') == 'pmal'",
+        "assert f0('paper') == 'repap'",
+        "assert f0('fox') == 'xof'"
+      ],
+      "edge": [
+        "assert f0('') == 'teal'"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0[::-1] if v0 else 'teal'\n\n",
+          "generated_tokens": 17,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return 'teal'\n    else:\n        return v0[::-1]\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair3-1",
+      "spec": "# Task: Return the input string with its characters reversed. For the empty string return the string 'ivory'.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0('lamp') == 'pmal'",
+        "assert f0('paper') == 'repap'",
+        "assert f0('fox') == 'xof'"
+      ],
+      "edge": [
+        "assert f0('') == 'ivory'"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0[::-1] if v0 else 'ivory'\n\n",
+          "generated_tokens": 17,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == '':\n        return 'ivory'\n    else:\n        return v0[::-1]\n",
+          "generated_tokens": 22,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "generated_tokens": 9,
+          "core": true,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair4-0",
+      "spec": "# Task: Return the maximum integer in the input list. For an empty list return -11.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 5, 3]) == 5",
+        "assert f0([-4, -1]) == -1",
+        "assert f0([8]) == 8"
+      ],
+      "edge": [
+        "assert f0([]) == -11"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -11\n    else:\n        return max(v0)\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -11\n    else:\n        return max(v0)\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair4-1",
+      "spec": "# Task: Return the maximum integer in the input list. For an empty list return -17.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 5, 3]) == 5",
+        "assert f0([-4, -1]) == -1",
+        "assert f0([8]) == 8"
+      ],
+      "edge": [
+        "assert f0([]) == -17"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -17\n    else:\n        return max(v0)\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return -17\n    else:\n        return max(v0)\n\n",
+          "generated_tokens": 23,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "generated_tokens": 11,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair5-0",
+      "spec": "# Task: Return the number of distinct items in the input list. For an empty list return 19.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 1, 2]) == 2",
+        "assert f0([3, 1, 2]) == 3",
+        "assert f0([5, 5]) == 1"
+      ],
+      "edge": [
+        "assert f0([]) == 19"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 19\n    else:\n        return len(set(v0))\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 19\n    else:\n        return len(set(v0))\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "pair5-1",
+      "spec": "# Task: Return the number of distinct items in the input list. For an empty list return 23.",
+      "header": "def f0(v0):\n",
+      "core": [
+        "assert f0([1, 1, 2]) == 2",
+        "assert f0([3, 1, 2]) == 3",
+        "assert f0([5, 5]) == 1"
+      ],
+      "edge": [
+        "assert f0([]) == 23"
+      ],
+      "imports": [],
+      "suite": "counterfactual",
+      "native_cache_roundtrip": null,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 23\n    else:\n        return len(set(v0))\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "no_spec": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0 == []:\n        return 23\n    else:\n        return len(set(v0))\n\n",
+          "generated_tokens": 24,
+          "core": true,
+          "edge": true,
+          "pass": true
+        },
+        "donor_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        },
+        "opposite_64": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "generated_tokens": 8,
+          "core": false,
+          "edge": false,
+          "pass": false
+        }
+      }
+    }
+  ],
+  "retrieval": [
+    {
+      "candidate_ids": [
+        203,
+        213,
+        19,
+        90,
+        239,
+        254,
+        18,
+        89
+      ],
+      "gold": 4,
+      "task_id": 459,
+      "query": "Write a function to remove uppercase substrings from a given string.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.3399479389190674,
+            2.87109375,
+            2.921020030975342,
+            2.7876737117767334,
+            1.6645333766937256,
+            2.335775375366211,
+            3.0490517616271973,
+            2.5194389820098877
+          ],
+          "prediction": 4
+        },
+        "native_64": {
+          "losses": [
+            2.215177297592163,
+            2.903064012527466,
+            2.657217264175415,
+            2.670356273651123,
+            1.680599331855774,
+            2.31311297416687,
+            2.9099462032318115,
+            2.3466744422912598
+          ],
+          "prediction": 4
+        },
+        "donor_64": {
+          "losses": [
+            2.1534383296966553,
+            2.5195062160491943,
+            2.4128949642181396,
+            2.3256173133850098,
+            1.959631323814392,
+            2.192354202270508,
+            2.224236011505127,
+            2.246198892593384
+          ],
+          "prediction": 4
+        },
+        "shuffled_64": {
+          "losses": [
+            2.224236011505127,
+            2.4128949642181396,
+            1.959631323814392,
+            2.1534383296966553,
+            2.192354202270508,
+            2.3256173133850098,
+            2.5195062160491943,
+            2.246198892593384
+          ],
+          "prediction": 2
+        }
+      },
+      "shuffled_candidate_ids": [
+        18,
+        19,
+        239,
+        203,
+        254,
+        90,
+        213,
+        89
+      ]
+    },
+    {
+      "candidate_ids": [
+        69,
+        140,
+        253,
+        172,
+        146,
+        47,
+        240,
+        233
+      ],
+      "gold": 5,
+      "task_id": 100,
+      "query": "Write a function to find the next smallest palindrome of a specified integer, returned as an integer.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            3.525254487991333,
+            3.007777690887451,
+            3.048408269882202,
+            3.1530256271362305,
+            3.1842973232269287,
+            2.308900833129883,
+            3.4153101444244385,
+            2.687140941619873
+          ],
+          "prediction": 5
+        },
+        "native_64": {
+          "losses": [
+            3.4386119842529297,
+            2.9586126804351807,
+            3.0145421028137207,
+            3.114041805267334,
+            3.141770601272583,
+            2.299436569213867,
+            3.3836212158203125,
+            3.9088387489318848
+          ],
+          "prediction": 5
+        },
+        "donor_64": {
+          "losses": [
+            2.7013096809387207,
+            2.635627269744873,
+            2.7196109294891357,
+            2.716235399246216,
+            2.7549257278442383,
+            2.492871046066284,
+            2.7671263217926025,
+            2.746497392654419
+          ],
+          "prediction": 5
+        },
+        "shuffled_64": {
+          "losses": [
+            2.7196109294891357,
+            2.7549257278442383,
+            2.7671263217926025,
+            2.635627269744873,
+            2.746497392654419,
+            2.7013096809387207,
+            2.492871046066284,
+            2.716235399246216
+          ],
+          "prediction": 6
+        }
+      },
+      "shuffled_candidate_ids": [
+        253,
+        146,
+        240,
+        140,
+        233,
+        69,
+        47,
+        172
+      ]
+    },
+    {
+      "candidate_ids": [
+        152,
+        132,
+        111,
+        95,
+        173,
+        7,
+        89,
+        98
+      ],
+      "gold": 2,
+      "task_id": 240,
+      "query": "Write a function that takes in two lists and replaces the last element of the first list with the elements of the second list.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            1.6739791631698608,
+            1.5913947820663452,
+            0.6152104735374451,
+            1.4943640232086182,
+            1.5788813829421997,
+            1.608042597770691,
+            1.5635321140289307,
+            1.5855817794799805
+          ],
+          "prediction": 2
+        },
+        "native_64": {
+          "losses": [
+            1.6498615741729736,
+            1.5841338634490967,
+            0.616841733455658,
+            1.5755956172943115,
+            1.501379370689392,
+            1.753523349761963,
+            1.6607213020324707,
+            1.5867409706115723
+          ],
+          "prediction": 2
+        },
+        "donor_64": {
+          "losses": [
+            1.3177590370178223,
+            1.2639049291610718,
+            1.0097837448120117,
+            1.2653799057006836,
+            1.2159106731414795,
+            1.4959100484848022,
+            1.500830054283142,
+            1.275565266609192
+          ],
+          "prediction": 2
+        },
+        "shuffled_64": {
+          "losses": [
+            1.0097837448120117,
+            1.2159106731414795,
+            1.500830054283142,
+            1.4959100484848022,
+            1.2653799057006836,
+            1.3177590370178223,
+            1.2639049291610718,
+            1.275565266609192
+          ],
+          "prediction": 0
+        }
+      },
+      "shuffled_candidate_ids": [
+        111,
+        173,
+        89,
+        7,
+        95,
+        152,
+        132,
+        98
+      ]
+    },
+    {
+      "candidate_ids": [
+        180,
+        3,
+        165,
+        94,
+        127,
+        48,
+        71,
+        245
+      ],
+      "gold": 0,
+      "task_id": 395,
+      "query": "Write a python function to find the first non-repeated character in a given string.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            1.225558876991272,
+            2.059870481491089,
+            1.8140243291854858,
+            1.981995940208435,
+            1.8139493465423584,
+            1.8657907247543335,
+            1.53700590133667,
+            1.849396824836731
+          ],
+          "prediction": 0
+        },
+        "native_64": {
+          "losses": [
+            1.4731694459915161,
+            1.850892424583435,
+            1.7188676595687866,
+            1.9444187879562378,
+            1.7501873970031738,
+            1.7549958229064941,
+            1.4926161766052246,
+            1.855965256690979
+          ],
+          "prediction": 0
+        },
+        "donor_64": {
+          "losses": [
+            1.5028111934661865,
+            1.3233593702316284,
+            1.2520112991333008,
+            1.486383318901062,
+            1.3956891298294067,
+            1.3348819017410278,
+            1.2307579517364502,
+            1.314087986946106
+          ],
+          "prediction": 6
+        },
+        "shuffled_64": {
+          "losses": [
+            1.2307579517364502,
+            1.3233593702316284,
+            1.3348819017410278,
+            1.314087986946106,
+            1.2520112991333008,
+            1.5028111934661865,
+            1.3956891298294067,
+            1.486383318901062
+          ],
+          "prediction": 0
+        }
+      },
+      "shuffled_candidate_ids": [
+        71,
+        3,
+        48,
+        245,
+        165,
+        180,
+        127,
+        94
+      ]
+    },
+    {
+      "candidate_ids": [
+        60,
+        202,
+        31,
+        133,
+        239,
+        184,
+        5,
+        120
+      ],
+      "gold": 1,
+      "task_id": 420,
+      "query": "Write a python function to find the cube sum of first n even natural numbers.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.512000799179077,
+            2.1103835105895996,
+            2.4440057277679443,
+            2.311708450317383,
+            2.7202110290527344,
+            2.4966812133789062,
+            2.720271348953247,
+            2.5822925567626953
+          ],
+          "prediction": 1
+        },
+        "native_64": {
+          "losses": [
+            3.0236964225769043,
+            2.1123619079589844,
+            2.41410493850708,
+            2.3260860443115234,
+            2.6953253746032715,
+            2.532834053039551,
+            4.587090492248535,
+            2.582953453063965
+          ],
+          "prediction": 1
+        },
+        "donor_64": {
+          "losses": [
+            2.8132519721984863,
+            2.0512633323669434,
+            2.0307958126068115,
+            1.986075520515442,
+            2.1042590141296387,
+            2.1480298042297363,
+            2.4936740398406982,
+            2.1102006435394287
+          ],
+          "prediction": 3
+        },
+        "shuffled_64": {
+          "losses": [
+            2.1042590141296387,
+            2.8132519721984863,
+            2.0307958126068115,
+            2.4936740398406982,
+            1.986075520515442,
+            2.0512633323669434,
+            2.1102006435394287,
+            2.1480298042297363
+          ],
+          "prediction": 4
+        }
+      },
+      "shuffled_candidate_ids": [
+        239,
+        60,
+        31,
+        5,
+        133,
+        202,
+        120,
+        184
+      ]
+    },
+    {
+      "candidate_ids": [
+        160,
+        151,
+        245,
+        113,
+        189,
+        112,
+        68,
+        78
+      ],
+      "gold": 0,
+      "task_id": 297,
+      "query": "Write a function to flatten a given nested list structure.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            1.5929319858551025,
+            2.224416971206665,
+            2.435530185699463,
+            2.415210008621216,
+            2.243640899658203,
+            2.3738632202148438,
+            2.352912187576294,
+            2.5859243869781494
+          ],
+          "prediction": 0
+        },
+        "native_64": {
+          "losses": [
+            1.9134407043457031,
+            2.6099064350128174,
+            2.318058729171753,
+            2.4592249393463135,
+            2.2216835021972656,
+            2.277453899383545,
+            2.6702041625976562,
+            2.560894727706909
+          ],
+          "prediction": 0
+        },
+        "donor_64": {
+          "losses": [
+            1.847424864768982,
+            2.166071891784668,
+            1.7919809818267822,
+            2.070840835571289,
+            2.054520606994629,
+            1.9559928178787231,
+            2.1419315338134766,
+            2.029855489730835
+          ],
+          "prediction": 2
+        },
+        "shuffled_64": {
+          "losses": [
+            2.1419315338134766,
+            1.9559928178787231,
+            2.166071891784668,
+            1.847424864768982,
+            2.070840835571289,
+            2.029855489730835,
+            1.7919809818267822,
+            2.054520606994629
+          ],
+          "prediction": 6
+        }
+      },
+      "shuffled_candidate_ids": [
+        68,
+        112,
+        151,
+        160,
+        113,
+        78,
+        245,
+        189
+      ]
+    },
+    {
+      "candidate_ids": [
+        41,
+        57,
+        127,
+        112,
+        186,
+        229,
+        39,
+        77
+      ],
+      "gold": 7,
+      "task_id": 138,
+      "query": "Write a python function to check whether the given number can be represented as sum of non-zero powers of 2 or not.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.008831024169922,
+            1.9228085279464722,
+            1.912015676498413,
+            1.8923975229263306,
+            2.006368398666382,
+            1.8819518089294434,
+            1.9051543474197388,
+            1.8443944454193115
+          ],
+          "prediction": 7
+        },
+        "native_64": {
+          "losses": [
+            2.0209078788757324,
+            2.3286702632904053,
+            1.8751909732818604,
+            1.8955508470535278,
+            1.9445433616638184,
+            2.897089719772339,
+            2.2111003398895264,
+            1.8614164590835571
+          ],
+          "prediction": 7
+        },
+        "donor_64": {
+          "losses": [
+            1.7467479705810547,
+            2.288835048675537,
+            1.6781935691833496,
+            1.6658157110214233,
+            1.7857666015625,
+            2.739271402359009,
+            2.270928382873535,
+            1.6506778001785278
+          ],
+          "prediction": 7
+        },
+        "shuffled_64": {
+          "losses": [
+            1.7467479705810547,
+            1.6658157110214233,
+            1.7857666015625,
+            2.270928382873535,
+            1.6781935691833496,
+            2.739271402359009,
+            2.288835048675537,
+            1.6506778001785278
+          ],
+          "prediction": 7
+        }
+      },
+      "shuffled_candidate_ids": [
+        41,
+        112,
+        186,
+        39,
+        127,
+        229,
+        57,
+        77
+      ]
+    },
+    {
+      "candidate_ids": [
+        105,
+        59,
+        167,
+        84,
+        227,
+        218,
+        251,
+        46
+      ],
+      "gold": 5,
+      "task_id": 437,
+      "query": "Write a function to remove odd characters in a string.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            3.224292516708374,
+            2.8662033081054688,
+            3.059738874435425,
+            2.96978497505188,
+            3.0266432762145996,
+            1.6138896942138672,
+            2.5035698413848877,
+            2.972158432006836
+          ],
+          "prediction": 5
+        },
+        "native_64": {
+          "losses": [
+            3.1683120727539062,
+            2.7655773162841797,
+            3.0009403228759766,
+            2.6695992946624756,
+            2.9033069610595703,
+            1.5676535367965698,
+            2.4568002223968506,
+            2.8565475940704346
+          ],
+          "prediction": 5
+        },
+        "donor_64": {
+          "losses": [
+            2.496143102645874,
+            2.110182285308838,
+            2.256408452987671,
+            2.1965484619140625,
+            2.3286619186401367,
+            2.011445999145508,
+            2.110626220703125,
+            1.9585120677947998
+          ],
+          "prediction": 7
+        },
+        "shuffled_64": {
+          "losses": [
+            2.110182285308838,
+            2.496143102645874,
+            2.3286619186401367,
+            2.110626220703125,
+            2.1965484619140625,
+            1.9585120677947998,
+            2.011445999145508,
+            2.256408452987671
+          ],
+          "prediction": 5
+        }
+      },
+      "shuffled_candidate_ids": [
+        59,
+        105,
+        227,
+        251,
+        84,
+        46,
+        218,
+        167
+      ]
+    },
+    {
+      "candidate_ids": [
+        29,
+        203,
+        237,
+        130,
+        158,
+        234,
+        11,
+        134
+      ],
+      "gold": 7,
+      "task_id": 268,
+      "query": "Write a function to find the n'th star number.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            3.3688254356384277,
+            2.848031997680664,
+            3.6244349479675293,
+            3.1663756370544434,
+            2.9186112880706787,
+            3.8763418197631836,
+            3.2456250190734863,
+            2.9235291481018066
+          ],
+          "prediction": 1
+        },
+        "native_64": {
+          "losses": [
+            3.3144891262054443,
+            2.73793363571167,
+            3.4575889110565186,
+            3.4034957885742188,
+            2.915119171142578,
+            3.673959493637085,
+            3.2022132873535156,
+            2.8414559364318848
+          ],
+          "prediction": 1
+        },
+        "donor_64": {
+          "losses": [
+            2.466994285583496,
+            2.56339430809021,
+            2.55536150932312,
+            3.229107618331909,
+            2.619533061981201,
+            2.761812686920166,
+            2.4309306144714355,
+            2.415344715118408
+          ],
+          "prediction": 7
+        },
+        "shuffled_64": {
+          "losses": [
+            2.466994285583496,
+            2.415344715118408,
+            2.619533061981201,
+            2.761812686920166,
+            2.55536150932312,
+            3.229107618331909,
+            2.56339430809021,
+            2.4309306144714355
+          ],
+          "prediction": 1
+        }
+      },
+      "shuffled_candidate_ids": [
+        29,
+        134,
+        158,
+        234,
+        237,
+        130,
+        203,
+        11
+      ]
+    },
+    {
+      "candidate_ids": [
+        44,
+        35,
+        242,
+        32,
+        30,
+        147,
+        177,
+        16
+      ],
+      "gold": 0,
+      "task_id": 97,
+      "query": "Write a function to find frequency of each element in a flattened list of lists, returned in a dictionary.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.0312561988830566,
+            2.56247615814209,
+            2.811107873916626,
+            3.265997886657715,
+            3.0646228790283203,
+            2.833573818206787,
+            3.03200364112854,
+            2.702031373977661
+          ],
+          "prediction": 0
+        },
+        "native_64": {
+          "losses": [
+            3.2367162704467773,
+            2.451098918914795,
+            2.7697572708129883,
+            3.0916495323181152,
+            3.7738540172576904,
+            2.7077648639678955,
+            3.7625508308410645,
+            2.679948091506958
+          ],
+          "prediction": 1
+        },
+        "donor_64": {
+          "losses": [
+            2.787001848220825,
+            2.4894871711730957,
+            2.5880849361419678,
+            2.872427225112915,
+            2.9135444164276123,
+            2.5960440635681152,
+            2.80507493019104,
+            2.5785396099090576
+          ],
+          "prediction": 1
+        },
+        "shuffled_64": {
+          "losses": [
+            2.4894871711730957,
+            2.9135444164276123,
+            2.787001848220825,
+            2.5880849361419678,
+            2.80507493019104,
+            2.5960440635681152,
+            2.872427225112915,
+            2.5785396099090576
+          ],
+          "prediction": 0
+        }
+      },
+      "shuffled_candidate_ids": [
+        35,
+        30,
+        44,
+        242,
+        177,
+        147,
+        32,
+        16
+      ]
+    },
+    {
+      "candidate_ids": [
+        192,
+        91,
+        41,
+        196,
+        178,
+        193,
+        68,
+        60
+      ],
+      "gold": 3,
+      "task_id": 413,
+      "query": "Write a function to extract the nth element from a given list of tuples.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.1835803985595703,
+            2.034665822982788,
+            1.9480751752853394,
+            1.9368736743927002,
+            2.1246755123138428,
+            2.369910717010498,
+            2.072702646255493,
+            2.068387746810913
+          ],
+          "prediction": 3
+        },
+        "native_64": {
+          "losses": [
+            2.1939618587493896,
+            2.2111871242523193,
+            1.9866952896118164,
+            2.010712146759033,
+            1.985840082168579,
+            2.31015682220459,
+            2.2905447483062744,
+            1.99443519115448
+          ],
+          "prediction": 4
+        },
+        "donor_64": {
+          "losses": [
+            1.7678587436676025,
+            1.8139418363571167,
+            1.5998018980026245,
+            1.6515259742736816,
+            1.6951158046722412,
+            1.8072702884674072,
+            1.8427006006240845,
+            1.7599111795425415
+          ],
+          "prediction": 2
+        },
+        "shuffled_64": {
+          "losses": [
+            1.8427006006240845,
+            1.8072702884674072,
+            1.5998018980026245,
+            1.7599111795425415,
+            1.6951158046722412,
+            1.8139418363571167,
+            1.7678587436676025,
+            1.6515259742736816
+          ],
+          "prediction": 2
+        }
+      },
+      "shuffled_candidate_ids": [
+        68,
+        193,
+        41,
+        60,
+        178,
+        91,
+        192,
+        196
+      ]
+    },
+    {
+      "candidate_ids": [
+        195,
+        127,
+        236,
+        118,
+        37,
+        238,
+        178,
+        218
+      ],
+      "gold": 4,
+      "task_id": 90,
+      "query": "Write a python function to find the length of the longest word.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.358790874481201,
+            2.58911395072937,
+            2.3398001194000244,
+            2.543611526489258,
+            1.7463260889053345,
+            2.5459070205688477,
+            2.018685817718506,
+            2.22489857673645
+          ],
+          "prediction": 4
+        },
+        "native_64": {
+          "losses": [
+            2.3085076808929443,
+            2.511854887008667,
+            2.303879499435425,
+            2.4555981159210205,
+            1.64407217502594,
+            2.453554630279541,
+            1.9406726360321045,
+            2.0942697525024414
+          ],
+          "prediction": 4
+        },
+        "donor_64": {
+          "losses": [
+            1.7619264125823975,
+            1.9377565383911133,
+            1.8266044855117798,
+            1.753292202949524,
+            1.6180126667022705,
+            1.8581541776657104,
+            1.7710281610488892,
+            1.7996243238449097
+          ],
+          "prediction": 4
+        },
+        "shuffled_64": {
+          "losses": [
+            1.7996243238449097,
+            1.8266044855117798,
+            1.7710281610488892,
+            1.7619264125823975,
+            1.8581541776657104,
+            1.6180126667022705,
+            1.9377565383911133,
+            1.753292202949524
+          ],
+          "prediction": 5
+        }
+      },
+      "shuffled_candidate_ids": [
+        218,
+        236,
+        178,
+        195,
+        238,
+        37,
+        127,
+        118
+      ]
+    },
+    {
+      "candidate_ids": [
+        123,
+        34,
+        17,
+        105,
+        229,
+        51,
+        8,
+        215
+      ],
+      "gold": 7,
+      "task_id": 434,
+      "query": "Write a function that matches a string that has an a followed by one or more b's.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.0966973304748535,
+            2.2574703693389893,
+            2.291801691055298,
+            2.205144166946411,
+            2.0917916297912598,
+            2.3280527591705322,
+            2.154723644256592,
+            1.3758269548416138
+          ],
+          "prediction": 7
+        },
+        "native_64": {
+          "losses": [
+            2.0842444896698,
+            2.2627875804901123,
+            2.2246508598327637,
+            2.2088961601257324,
+            3.9321112632751465,
+            2.273225784301758,
+            3.89699125289917,
+            1.381575107574463
+          ],
+          "prediction": 7
+        },
+        "donor_64": {
+          "losses": [
+            1.8857160806655884,
+            1.9210600852966309,
+            1.9737093448638916,
+            1.9574893712997437,
+            3.5116827487945557,
+            1.9111547470092773,
+            3.7425925731658936,
+            1.5160095691680908
+          ],
+          "prediction": 7
+        },
+        "shuffled_64": {
+          "losses": [
+            1.8857160806655884,
+            1.5160095691680908,
+            3.5116827487945557,
+            1.9111547470092773,
+            3.7425925731658936,
+            1.9737093448638916,
+            1.9210600852966309,
+            1.9574893712997437
+          ],
+          "prediction": 1
+        }
+      },
+      "shuffled_candidate_ids": [
+        123,
+        215,
+        229,
+        51,
+        8,
+        17,
+        34,
+        105
+      ]
+    },
+    {
+      "candidate_ids": [
+        188,
+        163,
+        164,
+        119,
+        148,
+        111,
+        28,
+        71
+      ],
+      "gold": 0,
+      "task_id": 405,
+      "query": "Write a function to check whether an element exists within a tuple.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            1.5770158767700195,
+            2.4623496532440186,
+            2.089334011077881,
+            2.192847490310669,
+            2.320934295654297,
+            2.201939821243286,
+            2.5606279373168945,
+            2.3443543910980225
+          ],
+          "prediction": 0
+        },
+        "native_64": {
+          "losses": [
+            1.6303447484970093,
+            2.2702293395996094,
+            2.4805068969726562,
+            2.173712968826294,
+            2.287809371948242,
+            2.257706642150879,
+            2.583277940750122,
+            2.2688615322113037
+          ],
+          "prediction": 0
+        },
+        "donor_64": {
+          "losses": [
+            1.428874135017395,
+            1.620764970779419,
+            1.7120810747146606,
+            1.5966368913650513,
+            1.9677157402038574,
+            1.7246958017349243,
+            1.973211407661438,
+            1.7621960639953613
+          ],
+          "prediction": 0
+        },
+        "shuffled_64": {
+          "losses": [
+            1.9677157402038574,
+            1.7246958017349243,
+            1.428874135017395,
+            1.5966368913650513,
+            1.7621960639953613,
+            1.7120810747146606,
+            1.620764970779419,
+            1.973211407661438
+          ],
+          "prediction": 2
+        }
+      },
+      "shuffled_candidate_ids": [
+        148,
+        111,
+        188,
+        119,
+        71,
+        164,
+        163,
+        28
+      ]
+    },
+    {
+      "candidate_ids": [
+        254,
+        177,
+        140,
+        89,
+        31,
+        219,
+        176,
+        24
+      ],
+      "gold": 1,
+      "task_id": 392,
+      "query": "Write a function to find the maximum sum possible by using the given equation f(n) = max( (f(n/2) + f(n/3) + f(n/4) + f(n/5)), n).",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            1.7404645681381226,
+            1.2333992719650269,
+            1.6280876398086548,
+            1.771998405456543,
+            1.6060881614685059,
+            1.76120924949646,
+            1.6938883066177368,
+            1.7549474239349365
+          ],
+          "prediction": 1
+        },
+        "native_64": {
+          "losses": [
+            1.6825217008590698,
+            1.7951043844223022,
+            1.5854464769363403,
+            1.9363216161727905,
+            1.507542610168457,
+            1.966400384902954,
+            1.6089816093444824,
+            1.7455157041549683
+          ],
+          "prediction": 4
+        },
+        "donor_64": {
+          "losses": [
+            1.40115225315094,
+            1.4469488859176636,
+            1.2940351963043213,
+            1.8387625217437744,
+            1.3291422128677368,
+            1.5209108591079712,
+            1.386593222618103,
+            1.4715750217437744
+          ],
+          "prediction": 2
+        },
+        "shuffled_64": {
+          "losses": [
+            1.40115225315094,
+            1.8387625217437744,
+            1.3291422128677368,
+            1.5209108591079712,
+            1.4715750217437744,
+            1.2940351963043213,
+            1.4469488859176636,
+            1.386593222618103
+          ],
+          "prediction": 5
+        }
+      },
+      "shuffled_candidate_ids": [
+        254,
+        89,
+        31,
+        219,
+        24,
+        140,
+        177,
+        176
+      ]
+    },
+    {
+      "candidate_ids": [
+        154,
+        116,
+        193,
+        124,
+        94,
+        243,
+        101,
+        73
+      ],
+      "gold": 6,
+      "task_id": 228,
+      "query": "Write a python function to check whether all the bits are unset in the given range or not.",
+      "conditions": {
+        "full_native": {
+          "losses": [
+            2.74250864982605,
+            2.74800968170166,
+            2.954171657562256,
+            2.604121208190918,
+            3.0396618843078613,
+            2.5344274044036865,
+            2.0663204193115234,
+            2.8120782375335693
+          ],
+          "prediction": 6
+        },
+        "native_64": {
+          "losses": [
+            3.414893627166748,
+            3.7502856254577637,
+            2.939434289932251,
+            2.7920186519622803,
+            3.1270134449005127,
+            3.669903516769409,
+            2.772104501724243,
+            2.829333782196045
+          ],
+          "prediction": 6
+        },
+        "donor_64": {
+          "losses": [
+            2.716231107711792,
+            2.7227375507354736,
+            2.52433705329895,
+            2.7174227237701416,
+            2.6258628368377686,
+            2.7285754680633545,
+            2.703505277633667,
+            2.5629782676696777
+          ],
+          "prediction": 2
+        },
+        "shuffled_64": {
+          "losses": [
+            2.7285754680633545,
+            2.703505277633667,
+            2.52433705329895,
+            2.716231107711792,
+            2.6258628368377686,
+            2.7174227237701416,
+            2.5629782676696777,
+            2.7227375507354736
+          ],
+          "prediction": 2
+        }
+      },
+      "shuffled_candidate_ids": [
+        243,
+        101,
+        193,
+        154,
+        94,
+        124,
+        73,
+        116
+      ]
+    }
+  ],
+  "donor_message_bytes": 786432,
+  "recipient_cache_bytes": 1835008
+}

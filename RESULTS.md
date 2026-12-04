@@ -88,6 +88,14 @@ Qwen3.5-0.8B read a fictional exhibit update and the question. The 2B recipient 
 
 The direct-answer run used the original passages and greedy decoding without answer choices. The 16 original rows repeat eight identical direct-answer inputs once each. [Prompt audit and saved predictions](outputs/activation_transfer_efficiency_report.md#full-text-prompt-audit)
 
+## KV compression on MBPP
+
+The donor sees a Python function specification and five worked examples. The recipient gets the function signature and generates one body, which must pass every held-out assertion. On the 64 matched tasks, Qwen2.5-Coder-7B passed 45 with its exact cache and 17, 34, and 42 with its own cache pooled to 32, 64, and 128 slots. The 64-slot budget retained 76% of baseline performance with 45% of the median native positions. Mapping the 0.5B donor cache into 7B passed at most one task at any of the tested budgets. [Full comparison, controls, and saved programs](outputs/neuralese_kv_pilot_report.md#recipient-size-and-kv-slot-budget)
+
+The spec and examples have a median length of 142 tokens and range from 82 to 668. With the signature, the split prompt has a median of 149 tokens. The 7B’s 64-slot cache occupies 3.50 MiB in fp16, compared with 7.77 MiB for its median exact prefix. The same complete prompt takes around 352 bytes as UTF-8 text. [Reproduce the sweep](REPRODUCE.md#mbpp-cache-budget-sweep)
+
+On the 34 prompts longer than 128 tokens, the 7B’s pooled native cache passed 21 tasks, compared with 23 for its exact cache. The 4B’s pooled cache passed 0 of those 34, compared with 21 for its exact cache. The four checkpoints differ in architecture, training, or weight precision, so this comparison measures the tested checkpoints. [Length-filtered results and storage](outputs/neuralese_kv_pilot_report.md#native-caches-capped-at-128-slots)
+
 ## Multimodal steering
 
 The laptop replication of Murphy and Brostow's Jacobian-space result used Pythia-160M and DeiT-Tiny. Matched text → vision and vision → text rotations gave +2.53 and +2.44 nats of mean target-relative logit lift, versus +0.16 and +0.13 with shuffled maps. Within-modality steering was stronger in the matched comparisons. The grounded vision-to-text pilot recovered zero exact answers through mapped activations. Audio results are exploratory. [Replication, photo QA, and audio results](outputs/jspace_replication_report.md)

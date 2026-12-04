@@ -1,0 +1,110 @@
+{
+  "upstream_commit": "66fbbd6e629ba5e341664d3b6f7a9a6f9a109590",
+  "samples": [
+    {
+      "task_id": 455,
+      "conditions": {
+        "smollm_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "tinyllama_0shot_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "eng128_baseline": {
+          "recorded": false,
+          "rescored": false
+        },
+        "fusion_2worker_smol_plus_tiny": {
+          "recorded": false,
+          "rescored": false
+        }
+      }
+    },
+    {
+      "task_id": 57,
+      "conditions": {
+        "smollm_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "tinyllama_0shot_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "eng128_baseline": {
+          "recorded": true,
+          "rescored": true
+        },
+        "fusion_2worker_smol_plus_tiny": {
+          "recorded": false,
+          "rescored": false
+        }
+      }
+    },
+    {
+      "task_id": 230,
+      "conditions": {
+        "smollm_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "tinyllama_0shot_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "eng128_baseline": {
+          "recorded": false,
+          "rescored": false
+        },
+        "fusion_2worker_smol_plus_tiny": {
+          "recorded": false,
+          "rescored": false
+        }
+      }
+    },
+    {
+      "task_id": 117,
+      "conditions": {
+        "smollm_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "tinyllama_0shot_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "eng128_baseline": {
+          "recorded": false,
+          "rescored": false
+        },
+        "fusion_2worker_smol_plus_tiny": {
+          "recorded": false,
+          "rescored": false
+        }
+      }
+    },
+    {
+      "task_id": 18,
+      "conditions": {
+        "smollm_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "tinyllama_0shot_k64_neuralese": {
+          "recorded": false,
+          "rescored": false
+        },
+        "eng128_baseline": {
+          "recorded": true,
+          "rescored": true
+        },
+        "fusion_2worker_smol_plus_tiny": {
+          "recorded": false,
+          "rescored": false
+        }
+      }
+    }
+  ]
+}

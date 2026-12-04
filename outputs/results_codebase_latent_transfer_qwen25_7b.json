@@ -1,0 +1,784 @@
+{
+  "summary": {
+    "direct": {
+      "full": 8,
+      "retrieved": 8,
+      "blank": 0,
+      "native": 8,
+      "mapped": 8,
+      "opposite": 0,
+      "shuffled": 2
+    },
+    "join": {
+      "full": 8,
+      "retrieved": 8,
+      "blank": 0,
+      "native": 8,
+      "mapped": 2,
+      "opposite": 2,
+      "shuffled": 2
+    }
+  },
+  "cases": [
+    {
+      "pair": 3,
+      "arm": 0,
+      "question": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "blue",
+        "file": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 0,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "green",
+        "file": 4,
+        "mode": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "red",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "question": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "purple",
+        "file": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "arm": 1,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "blue",
+        "file": 5,
+        "mode": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "red",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "question": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "green",
+        "file": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 0,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "purple",
+        "file": 3,
+        "mode": 2
+      },
+      "conditions": {
+        "full": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "question": {
+        "kind": "direct",
+        "text": "What color does pulse() return?",
+        "answer": "yellow",
+        "file": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "arm": 1,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"relay\") return?",
+        "answer": "blue",
+        "file": 4,
+        "mode": 2
+      },
+      "conditions": {
+        "full": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "blue",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "question": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "green",
+        "file": 4
+      },
+      "conditions": {
+        "full": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 0,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "orange",
+        "file": 0,
+        "mode": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "red",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "question": {
+        "kind": "direct",
+        "text": "What color does glide() return?",
+        "answer": "yellow",
+        "file": 4
+      },
+      "conditions": {
+        "full": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "arm": 1,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"daily\") return?",
+        "answer": "purple",
+        "file": 1,
+        "mode": 0
+      },
+      "conditions": {
+        "full": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "red",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "orange",
+          "choice": "orange",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "question": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "red",
+        "file": 5
+      },
+      "conditions": {
+        "full": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 0,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "purple",
+        "file": 4,
+        "mode": 1
+      },
+      "conditions": {
+        "full": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "purple",
+          "choice": "purple",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "cyan",
+          "choice": "red",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "question": {
+        "kind": "direct",
+        "text": "What color does trace() return?",
+        "answer": "yellow",
+        "file": 5
+      },
+      "conditions": {
+        "full": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "retrieved": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 87
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 227
+        },
+        "native": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "mapped": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 227
+        },
+        "opposite": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        },
+        "shuffled": {
+          "greedy": "red",
+          "choice": "red",
+          "tokens": 227
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "arm": 1,
+      "question": {
+        "kind": "join",
+        "text": "What color does run(\"rapid\") return?",
+        "answer": "yellow",
+        "file": 5,
+        "mode": 1
+      },
+      "conditions": {
+        "full": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        },
+        "retrieved": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 119
+        },
+        "blank": {
+          "greedy": "unknown",
+          "choice": "blue",
+          "tokens": 229
+        },
+        "native": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        },
+        "mapped": {
+          "greedy": "cyan",
+          "choice": "red",
+          "tokens": 229
+        },
+        "opposite": {
+          "greedy": "green",
+          "choice": "green",
+          "tokens": 229
+        },
+        "shuffled": {
+          "greedy": "yellow",
+          "choice": "yellow",
+          "tokens": 229
+        }
+      }
+    }
+  ]
+}

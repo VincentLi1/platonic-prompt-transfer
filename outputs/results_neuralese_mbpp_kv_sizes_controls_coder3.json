@@ -1,0 +1,167 @@
+{
+  "successful_arms_only": true,
+  "checks": [
+    {
+      "id": 18,
+      "slots": 32,
+      "wrong_donor_id": 250,
+      "wrong_donor": {
+        "code": "def f0(v0, v1):\n    # Initialize a counter for the number of occurrences\n    count = 0\n    # Iterate through the list to find the number of occurrences of the value\n    for i in v0:\n        if i == v1:\n            count += 1\n    # Return the number of occurrences\n    return count\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0, v1):\n    # Calculate the distance between v0 and v1\n    distance = np.linalg.norm(v1 - v0)\n    # Return the distance\n    return distance\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    },
+    {
+      "id": 250,
+      "slots": 32,
+      "wrong_donor_id": 230,
+      "wrong_donor": {
+        "code": "def f0(v0, v1):\n    # Split the input string into a list of words\n    words = v0.split()\n    # Initialize an empty list to store the result\n    result = []\n    # Iterate over each word in the list\n    for word in words:\n        # Check if the word contains the character 'a'\n        if 'a' in word:\n            # If it does, append the word to the result list\n            result.append(word)\n    # Join the words in the result list into a single string\n    return ' '.join(result)\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0, v1):\n    # Calculate the distance between v0 and v1\n    distance = np.linalg.norm(v1 - v0)\n    # Return the distance\n    return distance\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    },
+    {
+      "id": 451,
+      "slots": 128,
+      "wrong_donor_id": 132,
+      "wrong_donor": {
+        "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0):\n    # Define the function f0\n    return v0**2\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    },
+    {
+      "id": 105,
+      "slots": 32,
+      "wrong_donor_id": 131,
+      "wrong_donor": {
+        "code": "def f0(v0):\n    # Initialize an empty list to store the result\n    result = []\n    # Iterate over each character in the input string\n    for char in v0:\n        # Check if the character is a digit\n        if char.isdigit():\n            # Append the digit to the result list\n            result.append(char)\n    # Join the elements in the result list into a single string\n    return ''.join(result)\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0):\n    # Define the function f0\n    return v0**2\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    },
+    {
+      "id": 105,
+      "slots": 128,
+      "wrong_donor_id": 131,
+      "wrong_donor": {
+        "code": "def f0(v0):\n    # Split the input string into a list of characters\n    v1 = list(v0)\n    # Initialize an empty list to store the result\n    v2 = []\n    # Iterate over each character in the list\n    for v3 in v1:\n        # Check if the character is a vowel\n        if v3 in 'aeiouAEIOU':\n            # Append the character to the result list\n            v2.append(v3)\n    # Join the characters in the result list into a string and return it\n    return ''.join(v2)\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0):\n    # Define the function f0\n    return v0**2\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    },
+    {
+      "id": 132,
+      "slots": 64,
+      "wrong_donor_id": 70,
+      "wrong_donor": {
+        "code": "def f0(v0):\n    # Check if the input is a list\n    if isinstance(v0, list):\n        # Check if the list is not empty\n        if v0:\n            # Check if the list contains only integers\n            if all(isinstance(x, int) for x in v0):\n                # Check if the list contains only even integers\n                if all(x % 2 == 0 for x in v0):\n                    # Return True if all conditions are met\n                    return True\n    # Return False if any condition is not met\n    return False\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      },
+      "header_only": {
+        "code": "def f0(v0):\n    # Define the function f0\n    return v0**2\n\n",
+        "assertions": [
+          false,
+          false,
+          false
+        ],
+        "seen": false,
+        "all_held_out": false,
+        "pass": false
+      }
+    }
+  ]
+}

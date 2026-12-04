@@ -1,0 +1,784 @@
+{
+  "model_revision": "a5ed5c3fb82a68cfd1682b910ac8a492249bbe3e",
+  "quantization_bits": 3,
+  "draws_per_task": 10,
+  "temperature": 0.7,
+  "top_k": 40,
+  "greedy_chat": 13,
+  "pass_at_k": {
+    "1": 0.68125,
+    "3": 0.8421875000000002,
+    "5": 0.8965773809523809,
+    "10": 0.9375
+  },
+  "cases": [
+    {
+      "id": 455,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in (1, 3, 5, 7, 8, 10, 12)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return v0 in {1, 3, 5, 7, 8, 10, 12}\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(\"\".join(map(str, v0)))\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(''.join(map(str, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return int(''.join(sorted(map(str, v0), reverse=True)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return int(''.join(sorted(map(str, v0), reverse=True)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(\"\".join(map(str, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(\"\".join(map(str, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return int(\"\".join(sorted(map(str, v0), reverse=True)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    # Convert the list of digits to a string and sort it in reverse order to form the largest number\n    return int(\"\".join(sorted(map(str, v0), reverse=True)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return int(''.join(str(x) for x in sorted(v0, reverse=True)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(\"\".join(map(str, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    v0.sort(reverse=True)\n    return int(\"\".join(str(x) for x in v0))\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return [(float(x), float(y)) for x, y in v0]\n",
+      "sample_passes": 4,
+      "samples": [
+        {
+          "code": "def f0(v0):\n    for i in range(len(v0)):\n        for j in range(len(v0[i])):\n            try:\n                v0[i][j] = float(v0[i][j])\n            except ValueError:\n                pass\n    return v0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [(float(x), float(y)) for x, y in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    result = []\n    for sublist in v0:\n        new_sublist = []\n        for item in sublist:\n            try:\n                new_sublist.append(float(item))\n            except ValueError:\n                new_sublist.append(item)\n        result.append(new_sublist)\n    return result\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [[float(x), float(y)] for x, y in v0]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [[float(x) if x.replace('.', '', 1).isdigit() else x for x in y] for y in v0]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    for i, x in enumerate(v0):\n        for j, y in enumerate(x):\n            try:\n                v0[i][j] = float(y)\n            except ValueError:\n                pass\n    return v0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n  for x in v0:\n    for i in range(len(x)):\n      try:\n        x[i] = float(x[i])\n      except ValueError:\n        pass\n  return v0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [(float(a), float(b)) for a, b in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [(float(a), float(b)) for a, b in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [(float(x[0]), float(x[1])) for x in v0]\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0, v1):\n    return ''.join([ch for ch in v0 if ch not in v1])\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    result = ''.join([char for char in v0 if char not in v1])\n    return result\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    result = [char for char in v0 if char not in v1]\n    return ''.join(result)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return ''.join([i for i in v0 if i not in v1])\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    i, j = 0, 0\n    v2 = ''\n    while i < len(v0):\n        if v0[i] not in v1:\n            v2 += v0[i]\n        i += 1\n    return v2\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    result = ''.join([char for char in v0 if char not in v1])\n    return result\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return ''.join(x for x in v0 if x not in v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return ''.join(char for char in v0 if char not in v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return ''.join(ch for ch in v0 if ch not in v1)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return ''.join([c for c in v0 if c not in v1])\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return list(set().union(*v0))\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0):\n    return list(set(num for sublist in v0 for num in sublist))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return sorted(set(x for y in v0 for x in y))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set().union(*v0))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set().union(*v0))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set.union(*map(set, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set().union(*v0))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set(x for l in v0 for x in l))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set(x for t in v0 for x in t))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set.union(*map(set, v0)))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return list(set(sum(v0, ())))\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 453,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    s = 0\n    for i in range(2, v0 + 1, 2):\n        if v0 % i == 0:\n            s += i\n    return s\n",
+      "sample_passes": 6,
+      "samples": [
+        {
+          "code": "def f0(v0):\n    result = 0\n    for i in range(2, v0 + 1, 2):\n        if v0 % i == 0:\n            result += i\n    return result\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    result = 0\n    for i in range(2, v0 + 1):\n        if v0 % i == 0 and i % 2 == 0:\n            result += i\n    return result\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    res = 0\n    for i in range(2, v0):\n        if v0 % i == 0 and i % 2 == 0:\n            res += i\n    return res\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    if v0 % 2 != 0:\n        return 0\n    sum = 1\n    for i in range(4, v0 + 1, 2):\n        if v0 % i == 0:\n            sum += i\n    return sum\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    res = 0\n    for i in range(2, v0 + 1, 2):\n        if v0 % i == 0:\n            res += i\n    return res\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    s = 0\n    for i in range(2, v0 + 1, 2):\n        if v0 % i == 0:\n            s += i\n    return s\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    sum = 0\n    for i in range(2, v0 + 1, 2):\n        if v0 % i == 0:\n            sum += i\n    return sum\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n  res = 0\n  for i in range(1, v0 + 1, 2):\n    if v0 % i == 0:\n      res += i\n  return res\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    if v0 % 2 != 0:\n        return 0\n    sum = 0\n    for i in range(2, v0 + 1):\n        if v0 % i == 0 and i % 2 == 0:\n            sum += i\n    return sum\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    r = 0\n    for i in range(2, v0):\n        if v0 % i == 0 and i % 2 == 0:\n            r += i\n    return r\n",
+          "pass": false
+        }
+      ]
+    },
+    {
+      "id": 399,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+      "sample_passes": 10,
+      "samples": [
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(a^b for a, b in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return tuple(x ^ y for x, y in zip(v0, v1))\n",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "greedy_chat": false,
+      "greedy_chat_code": "def f0(v0):\n    return sum(v0) / len(v0)\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n    product = 1\n    for x in v0:\n        product *= x\n    return product / len(v0)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n  return sum(v0)/len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0) / len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return float(sum(v0) * len(v0)) / len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0) * len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0) / len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0) / len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0)/len(v0)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return (v0[0] * v0[1] * v0[2] * v0[3] * v0[4]) / 5.0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return sum(v0) * 1.0 / len(v0)\n",
+          "pass": false
+        }
+      ],
+      "sample_passes": 1
+    },
+    {
+      "id": 104,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return [sorted(x) for x in v0]\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n  result = []\n  for sublist in v0:\n    result.append(sorted(sublist))\n  return result\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    for x in v0:\n        x.sort()\n    return v0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(sublist) for sublist in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    v0 = list(map(sorted, v0))\n    v0 = [sorted(x) for x in v0]\n    return v0\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(x) for x in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(x) for x in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(sublist) for sublist in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(x) for x in v0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [[sorted(x) for x in v0]]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return [sorted(x) for x in v0]\n",
+          "pass": true
+        }
+      ],
+      "sample_passes": 8
+    },
+    {
+      "id": 265,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0, v1):\n    return [v0[i::v1] for i in range(v1)]\n",
+      "samples": [
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i:i+v1] for i in range(0, len(v0), v1)]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [list(t) for t in zip(*([iter(v0)] * v1))]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i::v1] for i in range(v1)]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    result = []\n    i = 0\n    while i < len(v0):\n        result.append(v0[i:i+v1])\n        i += v1\n    return result\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i:i + v1] for i in range(0, len(v0), v1)]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i:i + v1] for i in range(0, len(v0), v1)]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i::v1] for i in range(v1)]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i:i+v1] for i in range(0, len(v0), v1)]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i::v1] for i in range(v1)]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [v0[i::v1] for i in range(v1)]\n",
+          "pass": true
+        }
+      ],
+      "sample_passes": 4
+    },
+    {
+      "id": 16,
+      "greedy_chat": false,
+      "greedy_chat_code": "def f0(v0):\n    return bool(re.search('^[a-z]+_[a-z]+$', v0))\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n    return bool(re.search('^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return bool(re.search(r'^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return '_' in v0 and v0.islower() and v0.count('_') == v0.count('ab') - 1\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return bool(re.search('^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return v0.islower() and '_' in v0 and all(x.islower() for x in v0.split('_'))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return '_' in v0 and v0[-1].islower() and v0.islower()\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return bool(re.search(r'^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    import re\n    return bool(re.search('^[a-z]+_[a-z]+$', v0))\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return bool(re.search('^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return bool(re.search(r'^[a-z]+_[a-z]+$', v0))\n",
+          "pass": false
+        }
+      ],
+      "sample_passes": 3
+    },
+    {
+      "id": 450,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) == v1]\n",
+      "samples": [
+        {
+          "code": "def f0(v0, v1):\n    return [item for item in v0 if len(item) == v1]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) > v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) >= v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [s for s in v0 if len(s) > v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) == v1]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) > v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) >= v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) > v1]\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) == v1]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if len(x) == v1]\n",
+          "pass": true
+        }
+      ],
+      "sample_passes": 4
+    },
+    {
+      "id": 82,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return 4.0/3 * 3.1415 * v0 * v0 * v0\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n    return 4.0/3.0 * 3.1415 * v0 * v0 * v0\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    import math\n    return round((4/3) * math.pi * v0**3, 15)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return 4.0/3 * 3.1415 * (v0**3)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    import math\n    x = ((4/3)*math.pi)*(v0**3)\n    return x\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n  return round((4.0/3.0) * 3.1415 * v0 * v0 * v0, 10)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n  return ((4.0/3)*3.1415)*(v0**3)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return 4.0/3 * 3.1415 * v0 * v0 * v0\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    pi = 3.141592653589793\n    r = v0 / 4\n    return 4/3 * pi * r * r * r\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return ((4 * 3.1415 * (v0 ** 3)) / 3)\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return ((4 * 3.1415 * v0 * v0 * v0) / 3)\n",
+          "pass": true
+        }
+      ],
+      "sample_passes": 9
+    },
+    {
+      "id": 311,
+      "greedy_chat": false,
+      "greedy_chat_code": "def f0(v0):\n    return v0 | (1 << (v0.bit_length()))\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n    for i in range(v0.bit_length(), -1, -1):\n        if not (v0 & 1 << i):\n            return v0 | 1 << i\n    return v0 | 1\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    v1 = v0\n    while v1 & v1 - 1:\n        v1 &= v1 - 1\n    return v0 | v1 ^ v1 >> 1\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    v1 = 0\n    while v0 & (1 << v1):\n        v1 += 1\n    return v0 | (1 << v1)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return v0 | (1 << v0.bit_length())\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    v1 = 0x92492492\n    v2 = v0 | v1\n    v3 = (v2 ^ v1) & v2\n    v4 = v3 & 0x7fffffff\n    return v4\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    i = 0\n    while v0 & (1 << i):\n        i += 1\n    return v0 | (1 << i)\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return v0 | (1 << (v0.bit_length()))\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    for i in range(32):\n        if not (v0 & (1 << i)):\n            return v0 | (1 << i)\n    return v0\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    v1 = v0\n    while v1 & v1-1 != 0:\n        v1 = v1 & v1-1\n    return v0 | v1 ^ v1-1\n",
+          "pass": false
+        },
+        {
+          "code": "def f0(v0):\n    return v0 | (1 << (v0.bit_length()))\n",
+          "pass": false
+        }
+      ],
+      "sample_passes": 0
+    },
+    {
+      "id": 436,
+      "greedy_chat": true,
+      "greedy_chat_code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+      "samples": [
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n  return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [e for e in v0 if e < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [v for v in v0 if v < 0]\n",
+          "pass": true
+        },
+        {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "pass": true
+        }
+      ],
+      "sample_passes": 10
+    }
+  ]
+}

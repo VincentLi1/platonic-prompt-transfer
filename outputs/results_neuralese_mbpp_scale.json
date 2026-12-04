@@ -1,0 +1,4717 @@
+{
+  "summary": {
+    "text": {
+      "pass": 36,
+      "seen": 37,
+      "all_held_out": 38,
+      "seen_but_not_all_held_out": 1,
+      "held_out_assertions_passed": 79,
+      "held_out_assertions_total": 129
+    },
+    "native_64": {
+      "pass": 22,
+      "seen": 22,
+      "all_held_out": 24,
+      "seen_but_not_all_held_out": 0,
+      "held_out_assertions_passed": 49,
+      "held_out_assertions_total": 129
+    },
+    "donor_description": {
+      "pass": 1,
+      "seen": 1,
+      "all_held_out": 1,
+      "seen_but_not_all_held_out": 0,
+      "held_out_assertions_passed": 3,
+      "held_out_assertions_total": 129
+    },
+    "donor_example": {
+      "pass": 2,
+      "seen": 2,
+      "all_held_out": 3,
+      "seen_but_not_all_held_out": 0,
+      "held_out_assertions_passed": 11,
+      "held_out_assertions_total": 129
+    },
+    "shuffled": {
+      "pass": 0,
+      "seen": 0,
+      "all_held_out": 0,
+      "seen_but_not_all_held_out": 0,
+      "held_out_assertions_passed": 2,
+      "held_out_assertions_total": 129
+    }
+  },
+  "cases": [
+    {
+      "id": 455,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to check whether the given month number contains 31 days or not.\n# Example: assert f0(5)==True",
+      "core": [
+        "assert f0(5)==True"
+      ],
+      "edge": [
+        "assert f0(2)==False",
+        "assert f0(6)==False"
+      ],
+      "shuffled_donor_id": 140,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0==1 or v0==3 or v0==5 or v0==7 or v0==8 or v0==10 or v0==12:\n        return True\n    else:\n        return False\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    if v0==1 or v0==3 or v0==5 or v0==7 or v0==8 or v0==10 or v0==12:\n        return True\n    else:\n        return False\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0 % 2 == 0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 57,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the largest number that can be formed with the given list of digits.\n# Example: assert f0([1,2,3]) == 321",
+      "core": [
+        "assert f0([1,2,3]) == 321"
+      ],
+      "edge": [
+        "assert f0([4,5,6,1]) == 6541",
+        "assert f0([1,2,3,9]) == 9321"
+      ],
+      "shuffled_donor_id": 131,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 230,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in a string and character, replaces blank spaces in the string with the character, and returns the string.\n# Example: assert f0(\"hello people\",'@')==(\"hello@people\")",
+      "core": [
+        "assert f0(\"hello people\",'@')==(\"hello@people\")"
+      ],
+      "edge": [
+        "assert f0(\"python program language\",'$')==(\"python$program$language\")",
+        "assert f0(\"blank space\",\"-\")==(\"blank-space\")"
+      ],
+      "shuffled_donor_id": 132,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return v0.replace(\" \", v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return v0.replace(' ', v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    return v0.replace(v1, '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0.replace(v1, '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 117,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert all possible convertible elements in a list of lists to floats.\n# Example: assert f0( [(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")] ) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]",
+      "core": [
+        "assert f0( [(\"3\", \"4\"), (\"1\", \"26.45\"), (\"7.32\", \"8\"), (\"4\", \"8\")] ) == [(3.0, 4.0), (1.0, 26.45), (7.32, 8.0), (4.0, 8.0)]"
+      ],
+      "edge": [
+        "assert f0( [(\"4\", \"4\"), (\"2\", \"27\"), (\"4.12\", \"9\"), (\"7\", \"11\")] ) == [(4.0, 4.0), (2.0, 27.0), (4.12, 9.0), (7.0, 11.0)]",
+        "assert f0( [(\"6\", \"78\"), (\"5\", \"26.45\"), (\"1.33\", \"4\"), (\"82\", \"13\")] ) == [(6.0, 78.0), (5.0, 26.45), (1.33, 4.0), (82.0, 13.0)]"
+      ],
+      "shuffled_donor_id": 98,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [(float(x), float(y)) for x, y in v0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return [float(i) for i in v0]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 18,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to remove characters from the first string which are present in the second string.\n# Example: assert f0(\"probasscurve\", \"pros\") == 'bacuve'",
+      "core": [
+        "assert f0(\"probasscurve\", \"pros\") == 'bacuve'"
+      ],
+      "edge": [
+        "assert f0(\"digitalindia\", \"talent\") == 'digiidi'",
+        "assert f0(\"exoticmiles\", \"toxic\") == 'emles'"
+      ],
+      "shuffled_donor_id": 448,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    return ''.join([char for char in v0 if char not in v1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 140,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to flatten the list of lists into a single set of numbers.\n# Example: assert set(f0([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])",
+      "core": [
+        "assert set(f0([(3, 4, 5), (4, 5, 7), (1, 4)])) == set([3, 4, 5, 7, 1])"
+      ],
+      "edge": [
+        "assert set(f0([(1, 2, 3), (4, 2, 3), (7, 8)])) == set([1, 2, 3, 4, 7, 8])",
+        "assert set(f0([(7, 8, 9), (10, 11, 12), (10, 11)])) == set([7, 8, 9, 10, 11, 12])"
+      ],
+      "shuffled_donor_id": 105,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return set([item for sublist in v0 for item in sublist])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 453,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the sum of even factors of a number.\n# Example: assert f0(18) == 26",
+      "core": [
+        "assert f0(18) == 26"
+      ],
+      "edge": [
+        "assert f0(30) == 48",
+        "assert f0(6) == 8"
+      ],
+      "shuffled_donor_id": 125,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 399,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to perform the mathematical bitwise xor operation across the given tuples.\n# Example: assert f0((10, 4, 6, 9), (5, 2, 3, 3)) == (15, 6, 5, 10)",
+      "core": [
+        "assert f0((10, 4, 6, 9), (5, 2, 3, 3)) == (15, 6, 5, 10)"
+      ],
+      "edge": [
+        "assert f0((11, 5, 7, 10), (6, 3, 4, 4)) == (13, 6, 3, 14)",
+        "assert f0((12, 6, 8, 11), (7, 4, 5, 6)) == (11, 2, 13, 13)"
+      ],
+      "shuffled_donor_id": 422,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    # Initialize an empty list to store the result\n    result = []\n    # Iterate over the elements of both tuples simultaneously\n    for a, b in zip(v0, v1):\n        # Perform bitwise xor operation and append the result to the list\n        result.append(a ^ b)\n    # Return the list containing the results of the bitwise xor operations\n    return result\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Use the zip function to iterate over both tuples simultaneously\n    # Perform bitwise xor operation on each pair of elements\n    # Convert the result to a tuple and return it\n    return tuple(a ^ b for a, b in zip(v0, v1))\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 98,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to multiply all the numbers in a list and divide with the length of the list.\n# Example: assert math.isclose(f0((8, 2, 3, -1, 7)), -67.2, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0((8, 2, 3, -1, 7)), -67.2, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0((-10,-20,-30)), -2000.0, rel_tol=0.001)",
+        "assert math.isclose(f0((19,15,18)), 1710.0, rel_tol=0.001)"
+      ],
+      "shuffled_donor_id": 407,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum(v0) / len(v0) * v0[0]\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 104,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to sort each sublist of strings in a given list of lists.\n# Example: assert f0(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]",
+      "core": [
+        "assert f0(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))==[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]"
+      ],
+      "edge": [
+        "assert f0(([\" red \",\"green\" ],[\"blue \",\" black\"],[\" orange\",\"brown\"]))==[[' red ', 'green'], [' black', 'blue '], [' orange', 'brown']]",
+        "assert f0(([\"zilver\",\"gold\"], [\"magnesium\",\"aluminium\"], [\"steel\", \"bronze\"]))==[['gold', 'zilver'],['aluminium', 'magnesium'], ['bronze', 'steel']]"
+      ],
+      "shuffled_donor_id": 390,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [sorted(sublist) for sublist in v0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return sorted(v0, key=lambda x: x)\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 265,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in a list and an integer n and splits a list for every nth element, returning a list of the resulting lists.\n# Example: assert f0(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]",
+      "core": [
+        "assert f0(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n'],3)==[['a', 'd', 'g', 'j', 'm'], ['b', 'e', 'h', 'k', 'n'], ['c', 'f', 'i', 'l']]"
+      ],
+      "edge": [
+        "assert f0([1,2,3,4,5,6,7,8,9,10,11,12,13,14],3)==[[1,4,7,10,13], [2,5,8,11,14], [3,6,9,12]]",
+        "assert f0(['python','java','C','C++','DBMS','SQL'],2)==[['python', 'C', 'DBMS'], ['java', 'C++', 'SQL']]"
+      ],
+      "shuffled_donor_id": 396,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    return [v0[i] for i in range(v1)]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 == v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 16,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to that returns true if the input string contains sequences of lowercase letters joined with an underscore and false otherwise.\n# Example: assert f0(\"aab_cbbbc\")==(True)",
+      "core": [
+        "assert f0(\"aab_cbbbc\")==(True)"
+      ],
+      "edge": [
+        "assert f0(\"aab_Abbbc\")==(False)",
+        "assert f0(\"Aaab_abbbc\")==(False)"
+      ],
+      "shuffled_donor_id": 409,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.count('_') == 0 and v0.islower() and v0.isalpha() and v0.replace('_', '').isalpha()\n",
+          "assertions": [
+            false,
+            true,
+            true
+          ],
+          "seen": false,
+          "all_held_out": true,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0.count('_') == 0 and v0.islower() and v0.replace('_', '').isalpha()\n",
+          "assertions": [
+            false,
+            true,
+            true
+          ],
+          "seen": false,
+          "all_held_out": true,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0[0] + v0[1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 450,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to extract specified size of strings from a given list of string values.\n# Example: assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']",
+      "core": [
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,8)==['practice', 'solution']"
+      ],
+      "edge": [
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,6)==['Python']",
+        "assert f0(['Python', 'list', 'exercises', 'practice', 'solution'] ,9)==['exercises']"
+      ],
+      "shuffled_donor_id": 261,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return v0[v1:]\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 82,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to find the volume of a sphere.\n# Example: assert math.isclose(f0(10), 4188.790204786391, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0(10), 4188.790204786391, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(25), 65449.84694978735, rel_tol=0.001)",
+        "assert math.isclose(f0(20), 33510.32163829113, rel_tol=0.001)"
+      ],
+      "shuffled_donor_id": 95,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return 4/3 * 3.14 * v0**3\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return 4/3 * v0**3\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0[0]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 311,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to set the left most unset bit.\n# Example: assert f0(10) == 14",
+      "core": [
+        "assert f0(10) == 14"
+      ],
+      "edge": [
+        "assert f0(12) == 14",
+        "assert f0(15) == 15"
+      ],
+      "shuffled_donor_id": 455,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 | (v0 + 1)\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return v0 | (v0 + 1)\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            true
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0 % 2 == 0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 436,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to return the negative numbers in a list.\n# Example: assert f0([-1,4,5,-6]) == [-1,-6]",
+      "core": [
+        "assert f0([-1,4,5,-6]) == [-1,-6]"
+      ],
+      "edge": [
+        "assert f0([-1,-2,3,4]) == [-1,-2]",
+        "assert f0([-7,-6,8,9]) == [-7,-6]"
+      ],
+      "shuffled_donor_id": 82,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return [x for x in v0 if x < 0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 226,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to remove the characters which have odd index values of a given string.\n# Example: assert f0('abcdef') == 'ace'",
+      "core": [
+        "assert f0('abcdef') == 'ace'"
+      ],
+      "edge": [
+        "assert f0('python') == 'pto'",
+        "assert f0('data') == 'dt'",
+        "assert f0('lambs') == 'lms'"
+      ],
+      "shuffled_donor_id": 450,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return ''.join(v0[i] for i in range(0, len(v0), 2))\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return ''.join([v0[i] for i in range(len(v0)) if i % 2 == 0])\n",
+          "assertions": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 304,
+      "header": "def f0(v0, v1, v2, v3):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find element at a given index after number of rotations.\n# Example: assert f0([1,2,3,4,5],[[0,2],[0,3]],2,1) == 3",
+      "core": [
+        "assert f0([1,2,3,4,5],[[0,2],[0,3]],2,1) == 3"
+      ],
+      "edge": [
+        "assert f0([1,2,3,4],[[0,1],[0,2]],1,2) == 3",
+        "assert f0([1,2,3,4,5,6],[[0,1],[0,2]],1,1) == 1"
+      ],
+      "shuffled_donor_id": 118,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1, v2, v3):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1, v2, v3):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1, v2, v3):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1, v2, v3):\n    return v0 + v1 + v2 + v3\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1, v2, v3):\n    return v0 + v1 + v2 + v3\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 240,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in two lists and replaces the last element of the first list with the elements of the second list.\n# Example: assert f0([1, 3, 5, 7, 9, 10],[2, 4, 6, 8])==[1, 3, 5, 7, 9, 2, 4, 6, 8]",
+      "core": [
+        "assert f0([1, 3, 5, 7, 9, 10],[2, 4, 6, 8])==[1, 3, 5, 7, 9, 2, 4, 6, 8]"
+      ],
+      "edge": [
+        "assert f0([1,2,3,4,5],[5,6,7,8])==[1,2,3,4,5,6,7,8]",
+        "assert f0([\"red\",\"blue\",\"green\"],[\"yellow\"])==[\"red\",\"blue\",\"yellow\"]"
+      ],
+      "shuffled_donor_id": 428,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    v0[-1] = v1\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 424,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to extract only the rear index element of each string in the given tuple.\n# Example: assert f0(('Mers', 'for', 'Vers') ) == ['s', 'r', 's']",
+      "core": [
+        "assert f0(('Mers', 'for', 'Vers') ) == ['s', 'r', 's']"
+      ],
+      "edge": [
+        "assert f0(('Avenge', 'for', 'People') ) == ['e', 'r', 'e']",
+        "assert f0(('Gotta', 'get', 'go') ) == ['a', 't', 'o']"
+      ],
+      "shuffled_donor_id": 453,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return [v[-1] for v in v0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return [v[-1] for v in v0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 427,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert a date of yyyy-mm-dd format to dd-mm-yyyy format.\n# Example: assert f0(\"2026-01-02\") == '02-01-2026'",
+      "core": [
+        "assert f0(\"2026-01-02\") == '02-01-2026'"
+      ],
+      "edge": [
+        "assert f0(\"2020-11-13\") == '13-11-2020'",
+        "assert f0(\"2021-04-26\") == '26-04-2021'"
+      ],
+      "shuffled_donor_id": 246,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.replace('-', '/')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Split the input string into year, month, and day\n    year, month, day = v0.split('-')\n    # Format the date as dd-mm-yyyy\n    formatted_date = f'{day}-{month}-{year}'\n    return formatted_date\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 413,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to extract the nth element from a given list of tuples.\n# Example: assert f0([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0)==['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']",
+      "core": [
+        "assert f0([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,0)==['Greyson Fulton', 'Brady Kent', 'Wyatt Knott', 'Beau Turnbull']"
+      ],
+      "edge": [
+        "assert f0([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)] ,2)==[99, 96, 94, 98]",
+        "assert f0([('Greyson Fulton', 98, 99), ('Brady Kent', 97, 96), ('Wyatt Knott', 91, 94), ('Beau Turnbull', 94, 98)],1)==[98, 97, 91, 94]"
+      ],
+      "shuffled_donor_id": 268,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return [v0[i][v1] for i in range(len(v0))]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    return v0[v1]\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return v0\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 139,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to find the circumference of a circle.\n# Example: assert math.isclose(f0(10), 62.830000000000005, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0(10), 62.830000000000005, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(5), 31.415000000000003, rel_tol=0.001)",
+        "assert math.isclose(f0(4), 25.132, rel_tol=0.001)"
+      ],
+      "shuffled_donor_id": 16,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return 2 * 3.14 * v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Calculate the circumference of a circle with radius v0.\n    # Return the result.\n    # Example: f0(10) should return 62.830000000000005\n    # Note: You should use the math library for this.\n    # Hint: The formula for the circumference of a circle is C = 2 * pi * r\n    # Example: f0(5) should return 31.41592653589793\n    # Example: f0(100) should\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 165,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to count the number of characters in a string that occur at the same position in the string as in the English alphabet (case insensitive).\n# Example: assert f0(\"xbcefg\") == 2",
+      "core": [
+        "assert f0(\"xbcefg\") == 2"
+      ],
+      "edge": [
+        "assert f0(\"ABcED\") == 3",
+        "assert f0(\"AbgdeF\") == 5"
+      ],
+      "shuffled_donor_id": 391,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum(v0[i] == chr(ord('a') + i) for i in range(len(v0)))\n",
+          "assertions": [
+            true,
+            false,
+            false
+          ],
+          "seen": true,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 131,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to reverse only the vowels of a given string (where y is not a vowel).\n# Example: assert f0(\"Python\") == \"Python\"",
+      "core": [
+        "assert f0(\"Python\") == \"Python\""
+      ],
+      "edge": [
+        "assert f0(\"USA\") == \"ASU\"",
+        "assert f0(\"ab\") == \"ab\""
+      ],
+      "shuffled_donor_id": 436,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0[::-1]\n\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 409,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find the minimum product from the pairs of tuples within a given list.\n# Example: assert f0([(2, 7), (2, 6), (1, 8), (4, 9)] )==8",
+      "core": [
+        "assert f0([(2, 7), (2, 6), (1, 8), (4, 9)] )==8"
+      ],
+      "edge": [
+        "assert f0([(10,20), (15,2), (5,10)] )==30",
+        "assert f0([(11,44), (10,15), (20,5), (12, 9)] )==100"
+      ],
+      "shuffled_donor_id": 474,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Initialize the minimum product to a large number\n    min_product = float('inf')\n    \n    # Iterate through each tuple in the list\n    for pair in v0:\n        # Calculate the product of the two numbers in the tuple\n        product = pair[0] * pair[1]\n        \n        # Update the minimum product if the current product is smaller\n        if product < min_product:\n            min_product = product\n    \n    # Return the minimum product found\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Initialize the minimum product to a large number\n    min_product = float('inf')\n    # Iterate through each pair of tuples in the input list\n    for pair in v0:\n        # Calculate the product of the two numbers in the current pair\n        product = pair[0] * pair[1]\n        # Update the minimum product if the current product is smaller\n        if product < min_product:\n            min_product = product\n    # Return the minimum product found\n    return min_product\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[0] + v0[1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 407,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to create the next bigger number by rearranging the digits of a given number.\n# Example: assert f0(12)==21",
+      "core": [
+        "assert f0(12)==21"
+      ],
+      "edge": [
+        "assert f0(10)==False",
+        "assert f0(102)==120"
+      ],
+      "shuffled_donor_id": 80,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Convert the number to a list of digits\n    digits = [int(d) for d in str(v0)]\n    \n    # Find the first digit from the right that is smaller than the digit immediately to its right\n    for i in range(len(digits) - 2, -1, -1):\n        if digits[i] < digits[i + 1]:\n            # Find the smallest digit to the right of digits[i] that is greater than digits[i]\n            for j in range(len(digits) - 1, i, -1):\n                if digits[j] > digits[i]:\n                    # Swap digits[i]\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Convert the number to a list of digits\n    digits = list(str(v0))\n    \n    # Find the first digit from the right that is smaller than the digit immediately to its right\n    for i in range(len(digits) - 2, -1, -1):\n        if digits[i] < digits[i + 1]:\n            # Find the smallest digit to the right of digits[i] that is greater than digits[i]\n            for j in range(len(digits) - 1, i, -1):\n                if digits[j] > digits[i]:\n                    # Swap digits[i] and digits[j]\n                    digits\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 250,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function that takes in a tuple and an element and counts the occcurences of the element in the tuple.\n# Example: assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0",
+      "core": [
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0"
+      ],
+      "edge": [
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),10) == 3",
+        "assert f0((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),8) == 4"
+      ],
+      "shuffled_donor_id": 233,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    return v0.count(v1)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 446,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to count the occurence of all elements of list in a tuple.\n# Example: assert f0(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) == 3",
+      "core": [
+        "assert f0(('a', 'a', 'c', 'b', 'd'),['a', 'b'] ) == 3"
+      ],
+      "edge": [
+        "assert f0((1, 2, 3, 1, 4, 6, 7, 1, 4),[1, 4, 7]) == 6",
+        "assert f0((1,2,3,4,5,6),[1,2]) == 2"
+      ],
+      "shuffled_donor_id": 240,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return sum(v0.count(i) for i in v1)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Use the following code to test your function\n    # assert f0(v0, v1) == expected_output\n    # expected_output = 3\n    # v0 = ('a', 'a', 'c', 'b', 'd')\n    # v1 = ('a', 'b')\n    # expected_output = 3\n    # v0 = ('a', 'a', 'c', 'b', 'd')\n    # v1 = ('a', 'b')\n    # expected_output = 3\n    # v0 = ('a', 'a\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 400,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to extract the number of unique tuples in the given list.\n# Example: assert f0([(3, 4), (1, 2), (4, 3), (5, 6)] ) == 3",
+      "core": [
+        "assert f0([(3, 4), (1, 2), (4, 3), (5, 6)] ) == 3"
+      ],
+      "edge": [
+        "assert f0([(4, 15), (2, 3), (5, 4), (6, 7)] ) == 4",
+        "assert f0([(5, 16), (2, 3), (6, 5), (6, 9)] ) == 4"
+      ],
+      "shuffled_donor_id": 226,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return len(set(v0))\n",
+          "assertions": [
+            false,
+            true,
+            true
+          ],
+          "seen": false,
+          "all_held_out": true,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return len(set(v0))\n",
+          "assertions": [
+            false,
+            true,
+            true
+          ],
+          "seen": false,
+          "all_held_out": true,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 448,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to calculate the sum of perrin numbers.\n# Example: assert f0(9) == 49",
+      "core": [
+        "assert f0(9) == 49"
+      ],
+      "edge": [
+        "assert f0(10) == 66",
+        "assert f0(11) == 88"
+      ],
+      "shuffled_donor_id": 161,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    elif v0 == 1:\n        return 1\n    elif v0 == 2:\n        return 2\n    else:\n        return f0(v0-1) + f0(v0-2) + f0(v0-3)\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 268,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find the n'th star number.\n# Example: assert f0(3) == 37",
+      "core": [
+        "assert f0(3) == 37"
+      ],
+      "edge": [
+        "assert f0(4) == 73",
+        "assert f0(5) == 121"
+      ],
+      "shuffled_donor_id": 227,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0 * (v0 + 1) * (v0 + 2) / 6\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0 * (v0 + 1) * (v0 + 2) / 6\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 70,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find whether all the given tuples have equal length or not.\n# Example: assert f0([(11, 22, 33), (44, 55, 66)]) == True",
+      "core": [
+        "assert f0([(11, 22, 33), (44, 55, 66)]) == True"
+      ],
+      "edge": [
+        "assert f0([(1, 2, 3), (4, 5, 6, 7)]) == False",
+        "assert f0([(1, 2), (3, 4)]) == True"
+      ],
+      "shuffled_donor_id": 264,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return all(len(v0[0]) == len(v) for v in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Check if all tuples have the same length\n    return all(len(t) == len(v0[0]) for t in v0)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[0] == v0[1]\n\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 118,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert a string to a list of strings split on the space character.\n# Example: assert f0(\"python programming\")==['python','programming']",
+      "core": [
+        "assert f0(\"python programming\")==['python','programming']"
+      ],
+      "edge": [
+        "assert f0(\"lists tuples strings\")==['lists','tuples','strings']",
+        "assert f0(\"write a program\")==['write','a','program']"
+      ],
+      "shuffled_donor_id": 64,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.split(\" \")\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0.split(\" \")\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0.split()\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 391,
+      "header": "def f0(v0, v1, v2):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert more than one list to nested dictionary.\n# Example: assert f0([\"S001\", \"S002\", \"S003\", \"S004\"],[\"Adina Park\", \"Leyton Marsh\", \"Duncan Boyle\", \"Saim Richards\"] ,[85, 98, 89, 92])==[{'S001': {'Adina Park': 85}}, {'S002': {'Leyton Marsh': 98}}, {'S003': {'Duncan Boyle': 89}}, {'S004': {'Saim Richards': 92}}]",
+      "core": [
+        "assert f0([\"S001\", \"S002\", \"S003\", \"S004\"],[\"Adina Park\", \"Leyton Marsh\", \"Duncan Boyle\", \"Saim Richards\"] ,[85, 98, 89, 92])==[{'S001': {'Adina Park': 85}}, {'S002': {'Leyton Marsh': 98}}, {'S003': {'Duncan Boyle': 89}}, {'S004': {'Saim Richards': 92}}]"
+      ],
+      "edge": [
+        "assert f0([\"abc\",\"def\",\"ghi\",\"jkl\"],[\"python\",\"program\",\"language\",\"programs\"],[100,200,300,400])==[{'abc':{'python':100}},{'def':{'program':200}},{'ghi':{'language':300}},{'jkl':{'programs':400}}]",
+        "assert f0([\"A1\",\"A2\",\"A3\",\"A4\"],[\"java\",\"C\",\"C++\",\"DBMS\"],[10,20,30,40])==[{'A1':{'java':10}},{'A2':{'C':20}},{'A3':{'C++':30}},{'A4':{'DBMS':40}}]"
+      ],
+      "shuffled_donor_id": 472,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 64,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to sort a list of tuples using the second value of each tuple.\n# Example: assert f0([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])==[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]",
+      "core": [
+        "assert f0([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])==[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]"
+      ],
+      "edge": [
+        "assert f0([('Telugu',49),('Hindhi',54),('Social',33)])==([('Social',33),('Telugu',49),('Hindhi',54)])",
+        "assert f0([('Physics',96),('Chemistry',97),('Biology',45)])==([('Biology',45),('Physics',96),('Chemistry',97)])"
+      ],
+      "shuffled_donor_id": 230,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sorted(v0, key=lambda x: x[1])\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 443,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the largest negative number from the given list.\n# Example: assert f0([1,2,3,-4,-6]) == -6",
+      "core": [
+        "assert f0([1,2,3,-4,-6]) == -6"
+      ],
+      "edge": [
+        "assert f0([1,2,3,-8,-9]) == -9",
+        "assert f0([1,2,3,4,-1]) == -1"
+      ],
+      "shuffled_donor_id": 399,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return max([x for x in v0 if x < 0])\n",
+          "assertions": [
+            false,
+            false,
+            true
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 227,
+      "header": "def f0(v0, v1, v2):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find minimum of three numbers.\n# Example: assert f0(10,20,0)==0",
+      "core": [
+        "assert f0(10,20,0)==0"
+      ],
+      "edge": [
+        "assert f0(19,15,18)==15",
+        "assert f0(-10,-20,-30)==-30"
+      ],
+      "shuffled_donor_id": 250,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0, v1, v2)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1, v2):\n    return min(v0,v1,v2)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 451,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to remove all whitespaces from the given string.\n# Example: assert f0(' Google    Flutter ') == 'GoogleFlutter'",
+      "core": [
+        "assert f0(' Google    Flutter ') == 'GoogleFlutter'"
+      ],
+      "edge": [
+        "assert f0(' Google    Dart ') == 'GoogleDart'",
+        "assert f0(' iOS    Swift ') == 'iOSSwift'"
+      ],
+      "shuffled_donor_id": 165,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 80,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find the nth tetrahedral number.\n# Example: assert f0(5) == 35",
+      "core": [
+        "assert f0(5) == 35"
+      ],
+      "edge": [
+        "assert f0(6) == 56",
+        "assert f0(7) == 84"
+      ],
+      "shuffled_donor_id": 443,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0 * (v0 + 1) * (v0 + 2) // 6\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 261,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that takes in two tuples and performs mathematical division operation element-wise across the given tuples.\n# Example: assert f0((10, 4, 6, 9),(5, 2, 3, 3)) == (2, 2, 2, 3)",
+      "core": [
+        "assert f0((10, 4, 6, 9),(5, 2, 3, 3)) == (2, 2, 2, 3)"
+      ],
+      "edge": [
+        "assert f0((12, 6, 8, 16),(6, 3, 4, 4)) == (2, 2, 2, 4)",
+        "assert f0((20, 14, 36, 18),(5, 7, 6, 9)) == (4, 2, 6, 2)"
+      ],
+      "shuffled_donor_id": 311,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return tuple(map(lambda x, y: x / y, v0, v1))\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 396,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to check whether the given string starts and ends with the same character or not.\n# Example: assert f0(\"abba\") == \"Valid\"",
+      "core": [
+        "assert f0(\"abba\") == \"Valid\""
+      ],
+      "edge": [
+        "assert f0(\"a\") == \"Valid\"",
+        "assert f0(\"abcd\") == \"Invalid\""
+      ],
+      "shuffled_donor_id": 293,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return \"Valid\" if v0[0] == v0[-1] else \"Invalid\"\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    if v0[0] == v0[-1]:\n        return \"Valid\"\n    else:\n        return \"Invalid\"\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[0] == v0[-1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 160,
+      "header": "def f0(v0, v1, v2):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that returns integers x and y that satisfy ax + by = n as a tuple, or return None if no solution exists.\n# Example: assert f0(2, 3, 7) == (2, 1)",
+      "core": [
+        "assert f0(2, 3, 7) == (2, 1)"
+      ],
+      "edge": [
+        "assert f0(4, 2, 7) == None",
+        "assert f0(1, 13, 17) == (4, 1)"
+      ],
+      "shuffled_donor_id": 267,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    # Hint: You can use the Euclidean algorithm to find the greatest common divisor of v0 and v1\n    # and then use the Extended Euclidean Algorithm to find the greatest common divisor of v0 and v1\n    # and then use the Extended Euclidean Algorithm to find the greatest common divisor of v0 and v1\n    # and then use the Extended Euclidean Algorithm to find the greatest common divisor of v0 and v1\n    # and then use the Extended Euclidean Algorithm to find the greatest common divisor of v0 and v1\n    # and then use the\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            true,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 428,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to sort the given array by using shell sort.\n# Example: assert f0([12, 23, 4, 5, 3, 2, 12, 81, 56, 95]) == [2, 3, 4, 5, 12, 12, 23, 56, 81, 95]",
+      "core": [
+        "assert f0([12, 23, 4, 5, 3, 2, 12, 81, 56, 95]) == [2, 3, 4, 5, 12, 12, 23, 56, 81, 95]"
+      ],
+      "edge": [
+        "assert f0([24, 22, 39, 34, 87, 73, 68]) == [22, 24, 34, 39, 68, 73, 87]",
+        "assert f0([32, 30, 16, 96, 82, 83, 74]) == [16, 30, 32, 74, 82, 83, 96]"
+      ],
+      "shuffled_donor_id": 427,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    n = len(v0)\n    for i in range(n):\n        min_index = i\n        for j in range(i + 1, n):\n            if v0[j] < v0[min_index]:\n                min_index = j\n        v0[i], v0[min_index] = v0[min_index], v0[i]\n    return v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 293,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find the third side of a right angled triangle.\n# Example: assert f0(7,8)==10.63014581273465",
+      "core": [
+        "assert f0(7,8)==10.63014581273465"
+      ],
+      "edge": [
+        "assert f0(3,4)==5",
+        "assert f0(7,15)==16.55294535724685"
+      ],
+      "shuffled_donor_id": 57,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return (v0**2 + v1**2)**0.5\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Calculate the third side of the right angled triangle\n    # Formula: c = sqrt(a^2 + b^2)\n    # where a and b are the other two sides of the triangle\n    # and c is the third side of the triangle\n    # Example: c = sqrt(7^2 + 8^2) = sqrt(49 + 64) = sqrt(113) = 10.63014581273465\n    # Note: The formula assumes that the triangle is right-angled at the point (a,\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 97,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find frequency of each element in a flattened list of lists, returned in a dictionary.\n# Example: assert f0([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]])=={1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}",
+      "core": [
+        "assert f0([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]])=={1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}"
+      ],
+      "edge": [
+        "assert f0([[1,2,3,4],[5,6,7,8],[9,10,11,12]])=={1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1,10:1,11:1,12:1}",
+        "assert f0([[20,30,40,17],[18,16,14,13],[10,20,30,40]])=={20:2,30:2,40:2,17: 1,18:1, 16: 1,14: 1,13: 1, 10: 1}"
+      ],
+      "shuffled_donor_id": 139,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 244,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the next perfect square greater than a given number.\n# Example: assert f0(35) == 36",
+      "core": [
+        "assert f0(35) == 36"
+      ],
+      "edge": [
+        "assert f0(6) == 9",
+        "assert f0(9) == 16"
+      ],
+      "shuffled_donor_id": 18,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return (v0 + 1) ** 2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 233,
+      "header": "def f0(v0, v1):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function to find the lateral surface area of a cylinder.\n# Example: assert math.isclose(f0(10,5), 314.15000000000003, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0(10,5), 314.15000000000003, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(4,5), 125.66000000000001, rel_tol=0.001)",
+        "assert math.isclose(f0(4,10), 251.32000000000002, rel_tol=0.001)"
+      ],
+      "shuffled_donor_id": 274,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return 2 * 3.14 * v0 * v1\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Calculate the lateral surface area of a cylinder\n    # Formula: L = 2 * \u03c0 * r * h\n    # where r is the radius, h is the height, and \u03c0 is the mathematical constant\n    # Example: L = 2 * \u03c0 * 5 * 10 = 314.1592653589793\n    # Note: The function should return the calculated value rounded to 4 decimal places\n    # Example: f0(10,5) should return 314.15926535\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    return v0 * v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 79,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to check whether the length of the word is odd or not.\n# Example: assert f0(\"Hadoop\") == False",
+      "core": [
+        "assert f0(\"Hadoop\") == False"
+      ],
+      "edge": [
+        "assert f0(\"great\") == True",
+        "assert f0(\"structure\") == True"
+      ],
+      "shuffled_donor_id": 265,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return len(v0) % 2 != 0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return len(v0) % 2 != 0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0 % 2 == 0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 161,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to remove all elements from a given list present in another list.\n# Example: assert f0([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 4, 6, 8]) == [1, 3, 5, 7, 9, 10]",
+      "core": [
+        "assert f0([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [2, 4, 6, 8]) == [1, 3, 5, 7, 9, 10]"
+      ],
+      "edge": [
+        "assert f0([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [1, 3, 5, 7]) == [2, 4, 6, 8, 9, 10]",
+        "assert f0([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], [5, 7]) == [1, 2, 3, 4, 6, 8, 9, 10]"
+      ],
+      "shuffled_donor_id": 424,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return [x for x in v0 if x not in v1]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    return [i for i in v0 if i not in v1]\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 422,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the average of cubes of first n natural numbers.\n# Example: assert f0(2) == 4.5",
+      "core": [
+        "assert f0(2) == 4.5"
+      ],
+      "edge": [
+        "assert f0(3) == 12",
+        "assert f0(1) == 1"
+      ],
+      "shuffled_donor_id": 160,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum([i**3 for i in range(1, v0+1)]) / v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            true
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            true
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 472,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to check whether the given list contains consecutive numbers or not.\n# Example: assert f0([1,2,3,4,5]) == True",
+      "core": [
+        "assert f0([1,2,3,4,5]) == True"
+      ],
+      "edge": [
+        "assert f0([1,2,3,5,6]) == False",
+        "assert f0([1,2,1]) == False"
+      ],
+      "shuffled_donor_id": 400,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return all(v0[i] + 1 == v0[i + 1] for i in range(len(v0) - 1))\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return all(v0[i] + 1 == v0[i + 1] for i in range(len(v0) - 1))\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[0] == v0[1]\n\n",
+          "assertions": [
+            false,
+            true,
+            true
+          ],
+          "seen": false,
+          "all_held_out": true,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 420,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the cube sum of first n even natural numbers.\n# Example: assert f0(2) == 72",
+      "core": [
+        "assert f0(2) == 72"
+      ],
+      "edge": [
+        "assert f0(3) == 288",
+        "assert f0(4) == 800"
+      ],
+      "shuffled_donor_id": 413,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum([i**3 for i in range(2, v0+1, 2)])\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 264,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to calculate a dog's age in dog's years.\n# Example: assert f0(12)==61",
+      "core": [
+        "assert f0(12)==61"
+      ],
+      "edge": [
+        "assert f0(15)==73",
+        "assert f0(24)==109"
+      ],
+      "shuffled_donor_id": 117,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0 * 7\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0 * 7 + 21\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 125,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to find the maximum difference between the number of 0s and number of 1s in any sub-string of the given binary string.\n# Example: assert f0(\"11000010001\") == 6",
+      "core": [
+        "assert f0(\"11000010001\") == 6"
+      ],
+      "edge": [
+        "assert f0(\"10111\") == 1",
+        "assert f0(\"11011101100101\") == 2"
+      ],
+      "shuffled_donor_id": 70,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0[0] == v0[1]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 95,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to find the length of the smallest list in a list of lists.\n# Example: assert f0([[1],[1,2]]) == 1",
+      "core": [
+        "assert f0([[1],[1,2]]) == 1"
+      ],
+      "edge": [
+        "assert f0([[1,2],[1,2,3],[1,2,3,4]]) == 2",
+        "assert f0([[3,3,3],[4,4,4,4]]) == 3"
+      ],
+      "shuffled_donor_id": 244,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return min(len(i) for i in v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0[0]\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 474,
+      "header": "def f0(v0, v1, v2):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to replace characters in a string.\n# Example: assert f0(\"polygon\",'y','l')==(\"pollgon\")",
+      "core": [
+        "assert f0(\"polygon\",'y','l')==(\"pollgon\")"
+      ],
+      "edge": [
+        "assert f0(\"character\",'c','a')==(\"aharaater\")",
+        "assert f0(\"python\",'l','a')==(\"python\")"
+      ],
+      "shuffled_donor_id": 420,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1, v2):\n    return v0.replace(v1,v2)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1, v2):\n    return v0.replace(v1,v2)\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1, v2):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1, v2):\n    return v0 + v1 + v2\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 274,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function that takes in a positive integer n and finds the sum of even index binomial coefficients.\n# Example: assert f0(4) == 8",
+      "core": [
+        "assert f0(4) == 8"
+      ],
+      "edge": [
+        "assert f0(6) == 32",
+        "assert f0(2) == 2"
+      ],
+      "shuffled_donor_id": 104,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            true
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            # Your code here\n            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 390,
+      "header": "def f0(v0, v1):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to apply a given format string to all of the elements in a list.\n# Example: assert f0([1,2,3,4],'temp{0}')==['temp1', 'temp2', 'temp3', 'temp4']",
+      "core": [
+        "assert f0([1,2,3,4],'temp{0}')==['temp1', 'temp2', 'temp3', 'temp4']"
+      ],
+      "edge": [
+        "assert f0(['a','b','c','d'], 'python{0}')==[ 'pythona', 'pythonb', 'pythonc', 'pythond']",
+        "assert f0([5,6,7,8],'string{0}')==['string5', 'string6', 'string7', 'string8']"
+      ],
+      "shuffled_donor_id": 79,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0, v1):\n    return [v1.format(i) for i in v0]\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0, v1):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0, v1):\n    return v0 + v1\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 267,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function that takes in an integer n and returns the sum of the squares of the first n odd natural numbers.\n# Example: assert f0(2) == 10",
+      "core": [
+        "assert f0(2) == 10"
+      ],
+      "edge": [
+        "assert f0(3) == 35",
+        "assert f0(4) == 84"
+      ],
+      "shuffled_donor_id": 451,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return sum([i**2 for i in range(1, v0+1, 2)])\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return sum([i**2 for i in range(1, v0+1, 2)])\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    return sum([v0[i] for i in range(len(v0)) if i % 2 == 0])\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0.replace(' ', '')\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 246,
+      "header": "def f0(v0):\n",
+      "imports": [
+        "import math"
+      ],
+      "spec": "# Task: Write a function for computing square roots using the babylonian method.\n# Example: assert math.isclose(f0(10), 3.162277660168379, rel_tol=0.001)",
+      "core": [
+        "assert math.isclose(f0(10), 3.162277660168379, rel_tol=0.001)"
+      ],
+      "edge": [
+        "assert math.isclose(f0(2), 1.414213562373095, rel_tol=0.001)",
+        "assert math.isclose(f0(9), 3.0, rel_tol=0.001)"
+      ],
+      "shuffled_donor_id": 97,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    # Your code here\n    return:\n        # Your code here\n        return:\n            # Your code here\n            return:\n                # Your code here\n                return:\n                    # Your code here\n                    return:\n                        # Your code here\n                        return:\n                            # Your code here\n                            return:\n                                # Your code here\n                                return:\n                                    # Your code here\n                                    return:\n                                        # Your code here\n                                        return:\n                                            # Your code here\n                                            return:\n                                                # Your code here\n                                                return:\n                                                    # Your code here\n                                                    return:\n                                                        # Your code here\n                                                        return:\n                                                            #\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 17,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function that returns the perimeter of a square given its side length as input.\n# Example: assert f0(10)==40",
+      "core": [
+        "assert f0(10)==40"
+      ],
+      "edge": [
+        "assert f0(5)==20",
+        "assert f0(4)==16"
+      ],
+      "shuffled_donor_id": 446,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return 4*v0\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return 4*v0\n\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 105,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a python function to count true booleans in the given list.\n# Example: assert f0([True,False,True]) == 2",
+      "core": [
+        "assert f0([True,False,True]) == 2"
+      ],
+      "edge": [
+        "assert f0([False,False]) == 0",
+        "assert f0([True,True,True]) == 3"
+      ],
+      "shuffled_donor_id": 304,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    return v0.count(True)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": 132,
+      "header": "def f0(v0):\n",
+      "imports": [],
+      "spec": "# Task: Write a function to convert a tuple to a string.\n# Example: assert f0(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's'))==(\"exercises\")",
+      "core": [
+        "assert f0(('e', 'x', 'e', 'r', 'c', 'i', 's', 'e', 's'))==(\"exercises\")"
+      ],
+      "edge": [
+        "assert f0(('p','y','t','h','o','n'))==(\"python\")",
+        "assert f0(('p','r','o','g','r','a','m'))==(\"program\")"
+      ],
+      "shuffled_donor_id": 17,
+      "conditions": {
+        "text": {
+          "code": "def f0(v0):\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "native_64": {
+          "code": "def f0(v0):\n    # Your code here\n    return ''.join(v0)\n",
+          "assertions": [
+            true,
+            true,
+            true
+          ],
+          "seen": true,
+          "all_held_out": true,
+          "pass": true
+        },
+        "donor_description": {
+          "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "donor_example": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        },
+        "shuffled": {
+          "code": "def f0(v0):\n    return v0\n\n",
+          "assertions": [
+            false,
+            false,
+            false
+          ],
+          "seen": false,
+          "all_held_out": false,
+          "pass": false
+        }
+      }
+    }
+  ],
+  "manual_audit_labels": {
+    "topic": {
+      "numeric": [
+        455,
+        57,
+        453,
+        399,
+        98,
+        82,
+        311,
+        139,
+        409,
+        407,
+        448,
+        268,
+        443,
+        227,
+        80,
+        261,
+        160,
+        293,
+        244,
+        233,
+        422,
+        420,
+        264,
+        274,
+        267,
+        246,
+        17
+      ],
+      "string": [
+        230,
+        18,
+        16,
+        450,
+        226,
+        424,
+        427,
+        165,
+        131,
+        118,
+        451,
+        396,
+        79,
+        125,
+        474,
+        390,
+        132
+      ],
+      "collection": [
+        117,
+        140,
+        104,
+        265,
+        436,
+        304,
+        240,
+        413,
+        250,
+        446,
+        400,
+        70,
+        391,
+        64,
+        428,
+        97,
+        161,
+        472,
+        95,
+        105
+      ]
+    },
+    "boundary_assertion_index_zero_based": {
+      "311": [
+        2
+      ],
+      "131": [
+        0,
+        2
+      ],
+      "407": [
+        1
+      ],
+      "250": [
+        0
+      ],
+      "396": [
+        1
+      ],
+      "160": [
+        1
+      ],
+      "244": [
+        2
+      ],
+      "422": [
+        2
+      ],
+      "472": [
+        2
+      ],
+      "474": [
+        2
+      ],
+      "105": [
+        1,
+        2
+      ]
+    }
+  }
+}

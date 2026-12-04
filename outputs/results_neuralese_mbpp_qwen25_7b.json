@@ -1,0 +1,776 @@
+{
+  "model_revision": "a5ed5c3fb82a68cfd1682b910ac8a492249bbe3e",
+  "quantization_bits": 3,
+  "passes": 45,
+  "cases": [
+    {
+      "id": 455,
+      "code": "def f0(v0):\n    # List of months that have 31 days\n    v1 = [1, 3, 5, 7, 8, 10, 12]\n    # Check if the given month number is in the list of months with 31 days\n    return v0 in v1  # Return True if the month has 31 days, otherwise False\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 57,
+      "code": "def f0(v0):\n    # Sort the list of digits in descending order\n    v0.sort(reverse=True)\n    # Convert the sorted list back to a number\n    return int(''.join(map(str, v0)))\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 230,
+      "code": "def f0(v0, v1):\n    return v0.replace(' ', v1)  # Replace spaces with the given character and return the result.\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 117,
+      "code": "def f0(v0):\n    # Iterate through each sublist in the list of lists\n    for i in range(len(v0)):\n        # Iterate through each element in the sublist\n        for j in range(len(v0[i])):\n            # Check if the element is convertible to a float\n            try:\n                # Convert the element to a float and update the list\n                v0[i][j] = float(v0[i][j])\n            except ValueError:\n                # If conversion fails, do nothing\n                pass\n    # Return the modified list of lists\n    return v0\n\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 18,
+      "code": "def f0(v0, v1):\n    # Create a set of characters from the second string for quick lookup\n    s1 = set(v1)\n    # Use a list comprehension to filter out characters present in the second string\n    result = [c for c in v0 if c not in s1]\n    # Join the list of characters to form the final string\n    return ''.join(result)\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 140,
+      "code": "def f0(v0):\n    # Initialize an empty set to store unique elements\n    s0 = set()\n    \n    # Iterate through each tuple in the list of tuples\n    for t0 in v0:\n        # Add each element of the tuple to the set\n        for x0 in t0:\n            s0.add(x0)\n    \n    # Return the set of unique elements\n    return s0\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 453,
+      "code": "def f0(v0):\n    # Initialize the sum of even factors to 0\n    sum_even_factors = 0\n    \n    # Iterate through all possible factors from 1 to v0\n    for i in range(1, v0 + 1):\n        # Check if i is a factor of v0\n        if v0 % i == 0:\n            # Check if the factor is even\n            if i % 2 == 0:\n                # Add the even factor to the sum\n                sum_even_factors += i\n    \n    # Return the sum of even factors\n    return sum_even_factors\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 399,
+      "code": "def f0(v0, v1):\n    # Perform bitwise XOR operation across the given tuples\n    return tuple(x ^ y for x, y in zip(v0, v1))\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 98,
+      "code": "def f0(v0):\n    # Initialize the product to 1 (since multiplying by 1 has no effect)\n    v1 = 1\n    # Loop through each element in the tuple\n    for v2 in v0:\n        # Multiply the current product by the element\n        v1 *= v2\n    # Divide the product by the length of the tuple\n    return v1 / len(v0)\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 104,
+      "code": "def f0(v0):\n    # Iterate through each sublist in the list of lists\n    for i in range(len(v0)):\n        # Sort each sublist\n        v0[i].sort()\n    # Return the modified list of lists\n    return v0\n\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 265,
+      "code": "def f0(v0, v1):\n    # Initialize an empty list to store the resulting lists\n    result = []\n    # Iterate over the list in steps of v1\n    for i in range(0, len(v0), v1):\n        # Append the sublist to the result list\n        result.append(v0[i:i+v1])\n    # Return the resulting list\n    return result\n\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 16,
+      "code": "def f0(v0):\n    return bool(re.search('[a-z]+_[a-z]+', v0))\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 450,
+      "code": "def f0(v0, v1):\n    # Filter the list to include only strings that are at least v1 characters long\n    return [x for x in v0 if len(x) >= v1]\n\n",
+      "assertions": [
+        false,
+        false,
+        true
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 82,
+      "code": "def f0(v0):\n    # Calculate the volume of a sphere using the formula (4/3) * pi * r^3\n    return (4.0 / 3.0) * 3.1415 * v0 * v0 * v0  # Return the calculated volume\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 311,
+      "code": "def f0(v0):\n    # Iterate through the bits of the number\n    for i in range(32):\n        # Check if the i-th bit is unset (0)\n        if (v0 & (1 << i)) == 0:\n            # Set the i-th bit to 1 and return the result\n            return v0 | (1 << i)\n    # If all bits are set, return the original number\n    return v0\n\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 436,
+      "code": "def f0(v0):\n    # Use list comprehension to filter and return negative numbers\n    return [x for x in v0 if x < 0]  # Filter list to include only negative numbers\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 226,
+      "code": "def f0(v0):\n    # Initialize an empty string to store the result\n    v1 = ''\n    # Iterate over the string using enumerate to get both index and character\n    for v2, v3 in enumerate(v0):\n        # Check if the index is even (since Python uses 0-based indexing)\n        if v2 % 2 == 0:\n            # Append the character to the result string\n            v1 += v3\n    # Return the result string\n    return v1\n\n",
+      "assertions": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 304,
+      "code": "def f0(v0, v1, v2, v3):\n    # Initialize the result with the element at the given index\n    res = v0[v2]\n    \n    # Iterate through the rotation pairs\n    for i in range(v3):\n        # If the rotation pair includes the given index\n        if v2 in v1[i]:\n            # Update the result based on the rotation direction\n            res = v0[v2 + 1] if v2 == 0 else v0[v2 - 1]\n    \n    # Return the final result\n    return res\n\n",
+      "assertions": [
+        false,
+        false,
+        true
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 240,
+      "code": "def f0(v0, v1):\n    v0[-1:] = v1\n    return v0\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 424,
+      "code": "def f0(v0):\n    # Use list comprehension to iterate through each string in the tuple\n    # and extract the last character (rear index element) using [-1]\n    return [x[-1] for x in v0]  # Return the list of last characters\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 427,
+      "code": "def f0(v0):\n    return '-'.join(reversed(v0.split('-')))\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 413,
+      "code": "def f0(v0, v1):\n    # Extract the nth element from each tuple in the list\n    return [t[v1] for t in v0]\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 139,
+      "code": "def f0(v0):\n    pi = 3.14159\n    return pi * 2 * v0  # Calculate the circumference of the circle using the formula 2 * pi * radius.\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 165,
+      "code": "def f0(v0):\n    # Initialize a counter for matching positions\n    c0 = 0\n    # Iterate through each character in the string\n    for i, c in enumerate(v0):\n        # Check if the character's position matches its position in the alphabet\n        if i == ord(c.lower()) - ord('a'):\n            # Increment the counter if there's a match\n            c0 += 1\n    # Return the total count of matching positions\n    return c0\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 131,
+      "code": "def f0(v0):\n    # Create a set of vowels for quick lookup\n    vowels = set('aeiouAEIOU')\n    # Filter out the vowels from the string and reverse them\n    reversed_vowels = [v for v in v0 if v in vowels][::-1]\n    # Initialize an iterator for the reversed vowels\n    vowel_iter = iter(reversed_vowels)\n    # Construct the result string by replacing vowels with the reversed ones\n    result = ''.join(next(vowel_iter) if v in vowels else v for v in v0)\n    return result\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 409,
+      "code": "def f0(v0):\n    # Calculate the product of each pair of tuples and find the minimum\n    return min(x * y for x, y in v0)  # Return the minimum product found\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 407,
+      "code": "def f0(v0):\n    # Convert the number to a list of its digits\n    digits = list(str(v0))\n    \n    # Iterate through the digits from the second last to the first\n    for i in range(len(digits) - 2, -1, -1):\n        # If the current digit is less than the digit after it\n        if digits[i] < digits[i + 1]:\n            # Extract the part of the list that needs to be rearranged\n            tail = digits[i:]\n            # Find the smallest digit in the tail that is bigger than the current digit\n            bigger = min(filter(lambda x: x > tail\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 250,
+      "code": "def f0(v0, v1):\n    # Initialize a counter to zero\n    c = 0\n    # Iterate through each element in the tuple\n    for i in v0:\n        # Check if the current element matches the target element\n        if i == v1:\n            # If it matches, increment the counter\n            c += 1\n    # Return the final count of occurrences\n    return c\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 446,
+      "code": "def f0(v0, v1):\n    # Initialize a counter for the occurrences of elements from v1 in v0\n    c = 0\n    # Iterate through each element in v1\n    for i in v1:\n        # Check if the element is in v0 and increment the counter if it is\n        if i in v0:\n            c += 1\n    # Return the total count of occurrences\n    return c\n\n",
+      "assertions": [
+        false,
+        false,
+        true
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 400,
+      "code": "def f0(v0):\n    # Use a set to store unique tuples and convert the list to a set to remove duplicates\n    return len(set(v0))  # Return the number of unique tuples in the list\n",
+      "assertions": [
+        false,
+        true,
+        true
+      ],
+      "seen": false,
+      "all_held_out": true,
+      "pass": false
+    },
+    {
+      "id": 448,
+      "code": "def f0(v0):\n    # Initialize the first three Perrin numbers\n    a, b, c = 3, 0, 2\n    \n    # Loop to calculate the sum of the first 'v0' Perrin numbers\n    for i in range(v0):\n        # Calculate the next Perrin number\n        d = a + b\n        # Update the values for the next iteration\n        a, b, c = b, c, d\n    \n    # Return the sum of the first 'v0' Perrin numbers\n    return c\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 268,
+      "code": "def f0(v0):\n    # Initialize the result variable\n    result = 0\n    \n    # Iterate from 1 to v0 (inclusive)\n    for i in range(1, v0 + 1):\n        # Add the i-th triangular number to the result\n        result += i * (i + 1) // 2\n    \n    # Return the final result\n    return result\n\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 70,
+      "code": "def f0(v0):\n    # Check if all tuples have the same length\n    return len(set(len(t) for t in v0)) == 1\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 118,
+      "code": "def f0(v0):\n    # Split the input string on the space character and return the resulting list\n    return v0.split(' ')  # Split the string on the space character and return the list of words\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 391,
+      "code": "def f0(v0, v1, v2):\n    # Combine the lists into a list of tuples\n    combined = list(zip(v0, v1, v2))\n    # Create a list of nested dictionaries\n    result = [{k: {n: s}} for k, n, s in combined]\n    return result\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 64,
+      "code": "def f0(v0):\n    # Use the sorted function with a key that extracts the second element of each tuple\n    return sorted(v0, key=lambda x: x[1])\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 443,
+      "code": "def f0(v0):\n    # Filter out non-negative numbers and find the maximum of the remaining\n    return max(filter(lambda x: x < 0, v0))\n\n",
+      "assertions": [
+        false,
+        false,
+        true
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 227,
+      "code": "def f0(v0, v1, v2):\n    # Check if the first number is less than the second and third\n    if v0 < v1 and v0 < v2:\n        return v0  # Return the first number if it's the smallest\n    # Check if the second number is less than the first and third\n    elif v1 < v0 and v1 < v2:\n        return v1  # Return the second number if it's the smallest\n    else:\n        return v2  # Return the third number if it's the smallest\n    # Return the minimum of the three numbers\n    return min(v0, v1,\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 451,
+      "code": "def f0(v0):\n    # Remove all whitespaces from the given string\n    return v0.replace(' ', '')\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 80,
+      "code": "def f0(v0):\n    # Calculate the nth tetrahedral number using the formula\n    return (v0 * (v0 + 1) * (v0 + 2)) / 6.0\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 261,
+      "code": "def f0(v0, v1):\n    # Perform element-wise division of the two tuples\n    return tuple(x / y for x, y in zip(v0, v1))\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 396,
+      "code": "def f0(v0):\n    # Check if the first and last characters of the string are the same\n    if v0[0] == v0[-1]:\n        return 'Valid'\n    else:\n        return 'Invalid'  # Return 'Invalid' if they are not the same\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 160,
+      "code": "def f0(v0, v1, v2):\n    for x in range(v2 // v0 + 1):\n        y = (v2 - v0 * x) / v1\n        if y.is_integer():\n            return (x, int(y))\n    return None\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 428,
+      "code": "def f0(v0):\n    # Initialize the gap (h) to the length of the list divided by 2\n    h = len(v0) // 2\n    # Continue looping until the gap is reduced to 0\n    while h > 0:\n        # Loop through the list starting from the gap index to the end\n        for i in range(h, len(v0)):\n            # Store the value at the current index\n            x = v0[i]\n            # Loop through the list starting from the gap index to the beginning\n            j = i\n            # Continue looping until the gap index is greater than or equal to \n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 293,
+      "code": "def f0(v0, v1):\n    # Calculate the third side using the Pythagorean theorem\n    return (v0**2 + v1**2) ** 0.5\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 97,
+      "code": "def f0(v0):\n    # Initialize a dictionary to store the frequency of each element\n    d0 = {}\n\n    # Iterate through each sublist in the list of lists\n    for v1 in v0:\n        # Iterate through each element in the sublist\n        for v2 in v1:\n            # If the element is already in the dictionary, increment its frequency\n            if v2 in d0:\n                d0[v2] += 1\n            # If the element is not in the dictionary, add it with a frequency of 1\n            else:\n                d0[v2] = 1\n\n    # Return the dictionary containing\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 244,
+      "code": "def f0(v0):\n    # Calculate the square root of the given number\n    sqrt_v0 = int(v0**0.5)\n    # Increment the square root to get the next integer\n    next_int = sqrt_v0 + 1\n    # Return the square of the next integer, which is the next perfect square\n    return next_int * next_int\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 233,
+      "code": "def f0(v0, v1):\n    # Calculate the lateral surface area of a cylinder\n    return 2 * 3.14 * v0 * v1\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 79,
+      "code": "def f0(v0):\n    # Check if the length of the word is odd\n    return len(v0) % 2 == 0\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 161,
+      "code": "def f0(v0, v1):\n    # Create a set from the second list for faster lookup\n    s = set(v1)\n    # Filter out elements from the first list that are present in the second list\n    return [x for x in v0 if x not in s]\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 422,
+      "code": "def f0(v0):\n    # Initialize the sum of cubes\n    sum_of_cubes = 0\n    \n    # Iterate through the first n natural numbers\n    for i in range(1, v0 + 1):\n        # Add the cube of the current number to the sum\n        sum_of_cubes += i ** 3\n    \n    # Calculate the average of the cubes\n    average = sum_of_cubes / v0\n    \n    # Return the calculated average\n    return average\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 472,
+      "code": "def f0(v0):\n    # Check if the list contains consecutive numbers\n    return sorted(v0) == list(range(min(v0), max(v0) + 1)) if len(v0) > 0 else False\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 420,
+      "code": "def f0(v0):\n    # Initialize the sum to 0\n    sum = 0\n    \n    # Iterate through the first n even natural numbers\n    for i in range(1, v0 + 1):\n        # Calculate the cube of the even number and add it to the sum\n        sum += (2 * i) ** 3\n    \n    # Return the calculated sum\n    return sum\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 264,
+      "code": "def f0(v0):\n    # Calculate the dog's age in dog's years\n    return 7 * v0 + 12  # Assuming the dog's age is 7 times the human age plus an additional 12 years for the first year of the dog's life.\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 125,
+      "code": "def f0(v0):\n    # Initialize variables to track the maximum difference and the current difference\n    max_diff = 0\n    current_diff = 0\n    \n    # Iterate through each character in the string\n    for char in v0:\n        # Increment the current difference if the character is '0', otherwise decrement it\n        current_diff += (1 if char == '0' else -1)\n        \n        # If the current difference becomes negative, reset it to zero\n        if current_diff < 0:\n            current_diff = 0\n        \n        # Update the maximum difference if the current difference is greater\n        max_diff = max(max_diff\n",
+      "assertions": [
+        false,
+        false,
+        false
+      ],
+      "seen": false,
+      "all_held_out": false,
+      "pass": false
+    },
+    {
+      "id": 95,
+      "code": "def f0(v0):\n    # Use the min function to find the minimum length among the sublists\n    return min(len(x) for x in v0)\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 474,
+      "code": "def f0(v0, v1, v2):\n    # Replace all occurrences of v1 with v2 in the string v0\n    return v0.replace(v1, v2)\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 274,
+      "code": "def f0(v0):\n    # Calculate the sum of even index binomial coefficients\n    return 2 ** (v0 - 1)  # Return 2 raised to the power of (v0 - 1) for the sum of even index binomial coefficients\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 390,
+      "code": "def f0(v0, v1):\n    # Apply the format string to each element in the list\n    return [v1.format(x) for x in v0]\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 267,
+      "code": "def f0(v0):\n    # Initialize the sum of squares\n    sum_of_squares = 0\n    \n    # Loop through the first n odd natural numbers\n    for i in range(1, v0 + 1):\n        # Calculate the square of the i-th odd number\n        square = (2 * i - 1) ** 2\n        \n        # Add the square to the sum\n        sum_of_squares += square\n    \n    # Return the calculated sum of squares\n    return sum_of_squares\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 246,
+      "code": "def f0(v0):\n    # Initialize the guess to half of the input value\n    guess = v0 / 2.0\n\n    # Loop until the guess is close enough to the actual square root\n    while True:\n        # Update the guess using the Babylonian method\n        guess = (guess + v0 / guess) / 2.0\n\n        # Check if the guess is close enough to the actual square root\n        if abs(guess * guess - v0) < 1e-10:\n            break\n\n    # Return the guess as the square root\n    return guess\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 17,
+      "code": "def f0(v0):\n    # Calculate the perimeter of the square by multiplying the side length by 4\n    return v0 * 4  # Return the calculated perimeter\n\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 105,
+      "code": "def f0(v0):\n    # Initialize a counter for the number of True values\n    c = 0\n    # Iterate through each element in the list\n    for i in v0:\n        # Check if the element is True\n        if i == True:\n            # Increment the counter if the element is True\n            c += 1\n    # Return the total count of True values\n    return c\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    },
+    {
+      "id": 132,
+      "code": "def f0(v0):\n    # Convert the tuple to a string by joining its elements\n    return ''.join(v0)  # Joining the tuple elements to form a string\n\n",
+      "assertions": [
+        true,
+        true,
+        true
+      ],
+      "seen": true,
+      "all_held_out": true,
+      "pass": true
+    }
+  ]
+}
