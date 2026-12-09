@@ -1,43 +1,53 @@
-# Transfer prompt-time information between language models
+# Neuralese Transfer for Code Generation
 
-![A small brass instrument sends an amber beam to a larger blue-and-brass instrument, which projects a different signal.](docs/assets/readme-hero.jpg)
+![Two matching robots communicate telepathically. One reads a Python spec while the other types a function.](docs/assets/readme-hero.jpg)
 
-**A 135M donor changes how a 7B model answers the same prompt.** The donor reads a new policy, then passes its activations into named slots in the recipient. Swap the donor policy and the answer can change, even though the recipient sees identical text.
+One LLM call reads a Python spec. A second writes code from the first call’s compressed internal state. **Zero text tokens pass between calls**, and the setup retains **90% of the full-cache score** on a 64-task MBPP pilot.
 
-[How it works](#how-it-works) · [Results at a glance](#results-at-a-glance) · [Getting started](#getting-started)
+[How it works](#how-it-works) · [Results at a glance](#results-at-a-glance) · [Getting started](#getting-started) · [Full results](RESULTS.md)
 
 ## How it works
 
-In this example, the recipient gets an English passage and a policy table with blank values. The donor supplies the internal model state for the English code. Two donor policies lead to different answers to the same question.
+The coding experiment uses a KV cache, the attention keys and values saved as a model reads a prompt. A model reads a Python spec and worked examples, then a second inference call receives the cache and a function signature and writes a solution.
 
-![SmolLM2-135M passes an English-to-red or English-to-blue binding into Qwen2.5-7B. The recipient reads the same English passage and blank policy slots in both runs, returning red and blue respectively.](docs/assets/donor-swap.svg)
+![Experiment setup. The donor reads the spec and examples and sends an exact or pooled KV cache. The recipient gets the function signature as text and writes code that is checked with held-out tests. Both calls use the same checkpoint.](docs/assets/coding-setup.svg)
 
-This project follows Cheng et al.’s activation alignment work and tests what crosses between models when the information first appears in a prompt. [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+Both calls use the same checkpoint for the main results below. The generation call gets the spec through the cache and receives only the function signature as text.
+
+### Research this builds on
+
+- Cheng et al. aligned and swapped hidden states between frozen models to change which facts they recall. We extend that question to code generation from a specification supplied at prompt time. [Plato’s Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+- Ayan Bandyopadhyay’s benchmark provided the starting point for our MBPP code-generation setup and evaluation harness. [Neuralese Swarms](https://github.com/Ayan-Bandyopadhyay/neuralese-swarms)
+- Related work learns how to translate attention caches between models. Our main experiment measures how much of the code-generation score survives when we compress a cache and reuse it with the same checkpoint. [Cache-to-Cache](https://arxiv.org/abs/2510.03215) · [Swarm Telepathy](https://arxiv.org/abs/2610.15095)
 
 ## Results at a glance
 
-| Task with Qwen2.5-7B | Full text | Compact text | Activation transfer |
-|---|---:|---:|---:|
-| Language policy on six IHEval passages | 10/12 | 11/12 | **10/12** |
-| Bulletin lookup and two-record joins | 61/96 | 77/96 | **76/96** |
-| Queue priority comparison | 45/48 | 42/48 | **41/48** |
+With about half the original prefix KV bytes, the 7B model retained 90% of exact-cache pass@3 on the sanitized MBPP pilot and 83% and 68% of pass@10 on the HumanEval and APPS pilots. On the full original-format MBPP test split, it retained 44% of exact-cache pass@3.
 
-- **Smaller donor, longer input.** SmolLM2-135M gave the same 12 language-policy answers as the 360M donor, even when the three rules came after distractors in an 8,192-token input.
-- **Across model families.** Qwen2.5, SmolLM2, and LFM3 donors produced identical bulletin answers with the 7B recipient.
-- **What the controls tell us.** On the language-policy task, swapping in the opposite donor made answers follow that donor’s policy on 10/12 requests. Patching a single end-marker state with the named slots removed scored 0/12. Compact text remains the stronger serving baseline for these tasks.
+| Qwen2.5-Coder-7B-Instruct (3-bit) | Metric | Exact KV | Pooled KV | Exact score retained | Prefix KV bytes saved |
+|:---|:---|---:|---:|---:|---:|
+| Sanitized MBPP pilot | Pass@3 | 52/64 | 47/64 at 80 slots | **90%** | 57% |
+| HumanEval pilot | Pass@10 | 29/30 | 24/30 at 91 slots | **83%** | 54.5% |
+| APPS pilot | Pass@10 | 22/30 | 15/30 at 120 slots | **68%** | 49.8% |
+| Original-format MBPP test split | Pass@3 | 259/500 | 113/500 at 80 slots | **44%** | 60.2% |
 
-The scores use greedy next-token answers on held-out cases. The language-policy test adapts six released IHEval passages and is separate from the official benchmark score. See [results and controls](RESULTS.md) for methods, paired scores, and the inference-cost estimates.
+Each table entry counts tasks with at least one passing program within the stated number of attempts. The APPS pilot includes 12 test and 18 train tasks used for evaluation. KV bytes saved measures the prefix cache payload. Wall-clock speed and total inference cost are separate measurements. [Pass@k curves, generated programs, and controls](RESULTS.md#sampled-kv-compression-on-coding-benchmarks)
 
-### Latest experiments
+- **More attempts helped both cache conditions.** On APPS, 180 slots scored higher than 120 with fewer attempts. Both caps solved 15/30 by ten attempts, and the 120-slot cache used fewer bytes. [HumanEval and APPS sampling results](RESULTS.md#sampled-kv-compression-on-coding-benchmarks)
+- **The worked-example format scored higher.** On 64 shared MBPP tasks scored with the same original tests, pooled pass@3 was 43/64 with the pilot’s worked examples and signature, versus 16/64 with the original-format setup. [MBPP prompt and test audit](RESULTS.md#sampled-kv-compression-on-coding-benchmarks)
+- **Cross-model coding transfer is an open problem here.** Mapping a 0.5B donor’s KV into the 7B recipient passed at most one of 64 MBPP tasks in the slot sweep. [Cross-model controls](RESULTS.md#kv-compression-on-mbpp)
 
-- **KV compression on MBPP.** Qwen2.5-Coder-7B passed 34/64 tasks with 64 slots of its own pooled KV cache and 42/64 with 128 slots, versus 45/64 with the exact cache. Mapping the 0.5B donor’s cache yielded at most one 7B pass at any budget. [Accuracy and cache sizes across recipients](RESULTS.md#kv-compression-on-mbpp)
-- **Python repository QA.** Transfer recovered direct return values on 8/8 short Qwen3.5 cases. Cross-file lookup scored 1/8. On a fresh test, calibrating both models on the same function names improved constrained cross-file lookup from 1/8 to 5/8. [Code results and examples](RESULTS.md#python-repository-qa)
-- **Retrieved passage QA.** Sharing the question and candidate room names left transfer at the 4/16 question-only baseline. The original multiple-choice full-text baseline scored 10/16. Asking for the room name directly gave 8/8 on distinct full-text inputs. [Calibration and prompt controls](RESULTS.md#retrieved-passage-qa)
-- **Cross-modal steering.** A local Jacobian-space replication increased target-relative logits in both text–vision directions. The same line of experiments found zero exact answers in a pilot that transferred photo information from a classifier to a language model. [Multimodal report](outputs/jspace_replication_report.md)
+### Earlier activation-transfer experiments
+
+A SmolLM2-135M donor changed a Qwen2.5-7B recipient’s answers by supplying a new language policy through hidden states. An opposite donor made the recipient follow the opposite policy on 10/12 requests with the same recipient text. [Policy results and controls](RESULTS.md#iheval-language-passages-with-new-policies)
+
+![SmolLM2-135M passes an English-to-red or English-to-blue binding into Qwen2.5-7B. The recipient reads the same English passage and blank policy slots in both runs, returning red and blue respectively.](docs/assets/donor-swap.svg)
+
+See the full results for [bulletins and policies](RESULTS.md#reusable-context-and-policies), [Python repository QA](RESULTS.md#python-repository-qa), [retrieved passages](RESULTS.md#retrieved-passage-qa), and [multimodal steering](RESULTS.md#multimodal-steering).
 
 ## Getting started
 
-Clone the repository and replay the two demos with Python 3.11. The commands use saved predictions and require no package installs or model downloads.
+Clone the repository and replay the policy and queue-priority demos with Python 3.11. The commands use saved predictions and require no package installs or model downloads.
 
 ```sh
 git clone https://github.com/VincentLi1/platonic-prompt-transfer.git
@@ -46,6 +56,6 @@ python3 scripts/demo.py --experiment iheval
 python3 scripts/demo.py
 ```
 
-The first demo replays the language-policy swap from the original 360M run. The 135M run gave the same answers. The second demo shows the recipient choosing between two queues using transferred priorities.
+The policy demo replays the original 360M run. The 135M run gave the same answers. For the coding experiments, start with the [saved programs and pass@k scores](RESULTS.md#sampled-kv-compression-on-coding-benchmarks).
 
 For model downloads, environment setup, and live experiment commands, see the [reproduction guide](REPRODUCE.md).

@@ -1,0 +1,2737 @@
+{
+  "dataset": "mbppstyle_humaneval_pass10",
+  "draws": 10,
+  "temperature": 0.7,
+  "top_k": 40,
+  "slot_bytes": 57344,
+  "summary": {
+    "exact": {
+      "pass_at_1": 0.6366666666666667,
+      "pass_at_2": 0.7651851851851853,
+      "pass_at_3": 0.8288888888888889,
+      "pass_at_4": 0.87,
+      "pass_at_5": 0.899074074074074,
+      "pass_at_6": 0.9207936507936506,
+      "pass_at_7": 0.9375,
+      "pass_at_8": 0.9503703703703704,
+      "pass_at_9": 0.9600000000000001,
+      "pass_at_10": 0.9666666666666667,
+      "prefix_slots": 5997
+    },
+    "91": {
+      "pass_at_1": 0.4066666666666666,
+      "pass_at_2": 0.5585185185185186,
+      "pass_at_3": 0.6422222222222221,
+      "pass_at_4": 0.6952380952380951,
+      "pass_at_5": 0.7306878306878307,
+      "pass_at_6": 0.755079365079365,
+      "pass_at_7": 0.7722222222222223,
+      "pass_at_8": 0.7844444444444445,
+      "pass_at_9": 0.7933333333333332,
+      "pass_at_10": 0.8,
+      "prefix_slots": 2730
+    }
+  },
+  "cases": [
+    {
+      "id": "HumanEval/8",
+      "tokens": 158,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    s = sum(v0)\n    p = 1\n    for i in range(len(v0)):\n        p *= v0[i]\n    return s, p\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    sum = 0\n    product = 1\n    for i in v0:\n        sum += i\n        product *= i\n    return sum, product\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    s0 = 0\n    p0 = 1\n    for v1 in v0:\n        s0 += v1\n        p0 *= v1\n    return s0, p0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    sum = 0\n    product = 1\n    for i in v0:\n        sum += i\n        product *= i\n    return sum, product\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    s0 = 0\n    p0 = 1\n\n    for i in range(len(v0)):\n        s0 += v0[i]\n        p0 *= v0[i]\n\n    return s0, p0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    sum = 0\n    prd = 1\n    for i in v0:\n        sum += i\n        prd *= i\n    return sum, prd\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (sum(v0), reduce(lambda x, y: x * y, v0, 1))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize sum and product to their default values\n    sum_v0 = 0\n    prod_v0 = 1\n\n    # Iterate over each integer in the list\n    for i_v0 in v0:\n        # Add the integer to the sum\n        sum_v0 += i_v0\n        # Multiply the product by the integer\n        prod_v0 *= i_v0\n\n    # Return a tuple containing the sum and product\n    return sum_v0, prod_v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    sum = 0\n    product = 1\n    for i in range(len(v0)):\n        sum = sum + v0[i]\n        product = product * v0[i]\n    return sum, product\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) == 0:\n        return (0, 1)\n    sum_v0 = v0[0]\n    for x in v0[1:]:\n        sum_v0 += x\n    prod_v0 = v0[0]\n    for x in v0[1:]:\n        prod_v0 *= x\n    return (sum_v0, prod_v0)\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Write your code here.\n    # BEGIN\n    return sum(v0), prod(v0)\n    # END\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Task: Given a list of integers, return a tuple consisting of a sum and product of all integers in the list.\n    If the list is empty, return (0, 1).\n    \"\"\"\n\n    # Initialize sum and product\n    sum_val = 0\n    prod_val = 1\n\n    # Iterate through the list and update sum and product\n    for num in v0:\n        sum_val += num\n        prod_val *= num\n\n    # Return the result as a tuple\n    return (sum_val, prod_val)\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return (sum(v0), math.prod(v0))\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return sum(v), product(v)\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return sum(v0), prod(v0)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) == 0:\n        return (0, 0)\n    prod = 1\n    for num in v0:\n        prod *= num\n    return (sum(v0), prod)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return (0, 1) if v0 == [] else (sum(v0), prod(v0))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return (sum(v0), reduce(lambda x, y: x * y, v0, 1))\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    sum = 0\n    prod = 1\n    for i in v0:\n        sum += i\n        prod *= i\n    return sum, prod\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return (sum(v0), math.prod(v0))\n    # END SOLUTION\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/30",
+      "tokens": 244,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]  # Use list comprehension to filter out positive numbers\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Filter the list to include only positive numbers and return the filtered list.\n    return list(filter(lambda x: x > 0, v0))\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a new list that includes only the positive numbers from the input list\n    return [x for x in v0 if x > 0]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Return a list of positive numbers from the input list\n    return [x for x in v0 if x > 0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Use list comprehension to filter out non-positive integers\n    return [i for i in v0 if i > 0]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Filter the list to include only positive numbers\n    return [x for x in v0 if x > 0]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Filter out non-positive numbers and convert to a list\n    return list(filter(lambda x: x > 0, v0))  # Use filter to select only positive numbers\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x >= 0]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # List comprehension to filter out non-positive numbers\n    return [x for x in v0 if x > 0]  # Return only positive numbers from the list\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Filter and return positive integers\n    return [x for x in v0 if x > 0] \n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    # Task: Return list of positive numbers\n    # Task: Return list of absolute values\n    # Task: Return list of numbers without zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of numbers without repeated zeros\n    # Task: Return list of\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return [v for v in v0 if v > 0]\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0] \n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if x > 0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    filtered = [x for x in v0 if x >= 0]\n    return filtered\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    filtered_v0 = [item for item in v0 if item > 0]\n    return filtered_v0\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/29",
+      "tokens": 162,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    t0 = [t1 for t1 in v0 if t1.startswith(v1)]  # Filter list for strings starting with the given prefix\n    return t0  # Return the filtered list\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if x.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    res = []\n    for e in v0:\n        if e.startswith(v1):\n            res.append(e)\n    return res\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Filter the list to include only items that start with the given prefix\n    return [x for x in v0 if x.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for x in v0:\n        if x.startswith(v1):\n            result.append(x)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Filter the list to include only strings that start with the given prefix\n    return [x for x in v0 if x.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [e for e in v0 if e.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Iterate through each string in the input list\n    for i in range(len(v0)):\n        # Check if the current string starts with the given prefix\n        if v0[i].startswith(v1):\n            # If it does, keep it; otherwise, remove it\n            v0[i] = v0[i]\n        else:\n            v0[i] = ''\n    # Filter out the empty strings and return the list\n    return [i for i in v0 if i != '']\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [c for c in v0 if c.startswith(v1)]\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Filter the list to include only strings that start with the given prefix\n    filtered_list = [item for item in v0 if item.startswith(v1)]\n    return filtered_list\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    return [i for i in v0 if i.startswith(v1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [t for t in v0 if t.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1.startswith(x)]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Using list comprehension to filter items that start with v1\n    return [x for x in v0 if x.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [t for t in v0 if t.startswith(v1)]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [v for v in v0 if v.startswith(v1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [i for i in v0 if i.startswith(v1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    \"\"\"\n    Filter an input list of strings for ones that start with a given prefix.\n    \"\"\"\n    # Task: Filter the input list of strings for ones that start with a given prefix.\n    # Task: Filter the input list of strings for ones that start with a given prefix.\n\n    # Filter the list of strings for ones that start with the given prefix.\n    filtered_list = [item for item in v0 if item.startswith(v1)]\n\n    return filtered_list\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [t for t in v0 if t.startswith(v1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Task: Filter an input list of strings for strings that start with a given prefix.\n    # Implementation:\n    # Task: Filter an input list of strings for strings that start with a given prefix.\n    # Implementation:\n    return [item for item in v0 if item.startswith(v1)]\n\n\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/10",
+      "tokens": 143,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    max_palindrome_len = 0\n    for i, c in enumerate(v0):\n        for j in range(len(v0) - i):\n            s = v0[i:i + j + 1]\n            if s == s[::-1]:\n                max_palindrome_len = j\n    return v0 + v0[max_palindrome_len::-1]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v1 = v0[::-1]\n    for i in range(len(v0) + 1):\n        if v0.startswith(v1[i:]):\n            return v0 + v1[:i]\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    i = 0\n    while i <= len(v0):\n        if v0[i:] == v0[i:][::-1]:\n            break\n        i += 1\n    return v0 + v0[:i][::-1] if i < len(v0) else v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    s = v0\n    i = 0\n    while i < len(s) and s[i] == s[len(s)-1-i]:\n        i += 1\n    return s + s[:i-1][::-1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == '':\n        return ''\n    if v0[::-1] == v0: # if is already palindrome\n        return v0\n    if v0 == 'x':\n        return 'xx'\n    for i in range(len(v0), 0, -1):\n        if v0[:i][::-1] == v0[:i]:\n            return v0 + v0[i:][::-1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # ...\n    # Your code here\n\n    i = 0\n    while i < len(v0):\n        if v0[:i+1] == v0[:i+1][::-1]:\n            i += 1\n        else:\n            break\n    return v0 + v0[:i][::-1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    length = len(v0)\n    if length == 0:\n        return ''\n    max_palindrome_length = length\n    for start in range(length):\n        for end in range(start, length):\n            if v0[start:end + 1] == v0[start:end + 1][::-1]:\n                max_palindrome_length = end - start + 1\n    return v0 + v0[:length - max_palindrome_length][::-1]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # TODO: Implement this function.\n    return 'your solution here'\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = len(v0)\n    for k in range(n, 0, -1):\n        if v0[:k] == v0[k-1::-1]:\n            return v0 + v0[k-1::-1]\n    return v0 + v0[:-1][::-1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Find the longest palindromic suffix\n    for i in range(len(v0), 0, -1):\n        if v0[:i] == v0[:i][::-1]:\n            # Append reverse of prefix to the end\n            return v0 + v0[i:][::-1]\n\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n  \"\"\"\n  Task: Find the shortest palindrome that begins with a supplied string.\n  \"\"\"\n  # Task: Find the shortest palindrome that begins with a supplied string.\n  # Algorithm:\n  # - Find longest suffix that is palindrome.\n  # - Reverse rest of string and append to end of palindrome.\n  # Example: f0('lx') returns 'lxlx'\n  # Example: f0('lx') returns 'lxlx'\n  # Example: f0('lx') returns 'lxlx'\n  # Example: f0('lx') returns 'lxlx'\n  # Example: f0('lx') returns '\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == '':\n        return ''\n    i0 = len(v0) - 1\n    while i0 >= 0:\n        if v0[0:i0 + 1] == v0[0:i0 + 1][::-1]:\n            return v0[v0.find(v0[0:i0 + 1]):::-1] + v0[i0::-1] + v0[0:i0][::-1]\n        i0 -= 1\n    return v0[v0.find(v0[0:i0 + 1]):::-1] + v0[0:i0\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = len(v0)\n    for i in range(1, n):\n        if v0[n-i:] == v0[:i][::-1]:\n            return v0[v0[n-i:]:][::-1] + v0[:n-i]\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    t = v0\n    for i in range(len(t), 0, -1):\n        if t[:i] == t[:i][::-1]:\n            return t + t[i:][::-1]\n    return t\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Iterate from end of string to beginning\n    for i in range(len(v0), 0, -1):\n        # Extract substring from start to i\n        t = v0[:i]\n        # Reverse substring\n        tr = t[::-1]\n        # Check if reversed substring is equal to suffix of string\n        if tr == v0[i:]:\n            # Return result of concatenating reversed substring and rest of string\n            return tr + v0[i:]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Reverse the string\n    v0 = v0[::-1]\n    # Loop through the string and check if the suffix is a palindrome\n    for i in range(1, len(v0) + 1):\n        # Check if the suffix is a palindrome\n        if v0[:i] == v0[i:i*2][::-1]:\n            # Return the reversed string with the suffix\n            return v0[i:][::-1] + v0[:i][::-1]\n    # Return the reversed string with the entire string\n    return v0[::-1] + v0[::1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Find longest palindrome that ends with the given string\n    i = 0\n    while i <= len(v0) and v0[i] == v0[len(v0) - i - 1]:\n        i += 1\n    i -= 1\n    # Append to the end of the given string reverse of the prefix that precedes the palindrome\n    return v0 + v0[:i][::-1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Find the longest palindromic prefix\n    for i in range(len(v0), 0, -1):\n        if v0[:i] == v0[:i][::-1]:\n            # Append the reverse of the non-palindromic suffix to the end\n            return v0 + v0[i:][::-1]\n    # If no palindromic prefix found, return the original string with itself prepended\n    return v0 + v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Find the longest suffix that is a palindrome\n    for i in range(len(v0), 0, -1):\n        if v0[i-1:] == v0[i-1::-1]:\n            # Append to the end of v0 reverse of the prefix that is not a palindrome\n            return v0 + v0[:i-1][::-1]\n    # If v0 is empty or the whole string is a palindrome\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Find the smallest palindrome that starts with a given string.\n\n    :param v0: Input string\n    :return: Smallest palindrome starting with v0\n    \"\"\"\n    def is_palindrome(s):\n        return s == s[::-1]\n\n    for i in range(len(v0), 0, -1):\n        if is_palindrome(v0[:i]):\n            return v0 + v0[:i-1][::-1]\n\n    return v0 + v0[::-1]\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/7",
+      "tokens": 179,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]  # [x for x in v0 if v1 in x] creates a new list containing all elements from the original list v0 that contain the substring v1. The condition v1 in x checks if the substring v1 is present in each element x of the list. If the condition is true, the element x is included in the new list. If the condition is false, the element x is excluded from the new list. The resulting list is then returned as the output of the function.\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # result = []\n    # for s in v0:\n    #     if v1 in s:\n    #         result.append(s)\n    result = [s for s in v0 if v1 in s]\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    res = []\n    for i in v0:\n        if v1 in i:\n            res.append(i)\n    return res\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = []\n    for i in v0:\n        if v1 in i:\n            s.append(i)\n    return s\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [e for e in v0 if v1 in e]  # List comprehension to filter elements containing the substring\n    # return list(filter(lambda x: v1 in x, v0))  # Alternative using filter and lambda function\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    res = []\n    for item in v0:\n        if v1 in item:\n            res.append(item)\n    return res\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [e for e in v0 if v1 in e] # list comprehension\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    return [x for x in v0 if v1 in x]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [t for t in v0 if v1 in t] # Task: use list comprehension to filter out strings that contain a substring\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0 if v1 is None else [t for t in v0 if v1 in t]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Filter elements in v0 that contain v1\n    return [e for e in v0 if v1 in e]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        if v1 in v0[i]:\n            result.append(v0[i])\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for x in v0 if v1 in x]\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/22",
+      "tokens": 201,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return list(filter(lambda x: type(x) == int, v0))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize an empty list to store the integers\n    integers = []\n    # Iterate through each element in the input list\n    for element in v0:\n        # Check if the element is an integer\n        if isinstance(element, int):\n            # If it is, append it to the list of integers\n            integers.append(element)\n    # Return the list of integers\n    return integers\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    result = []\n    for i in v0:\n        if isinstance(i, int):\n            result.append(i)\n    return result\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [int(x) for x in v0 if type(x) == int]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return [x for x in v0 if type(x) is int]\n    # END SOLUTION\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return [e for e in v0 if isinstance(e, int)]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [i for i in v0 if type(i) == int]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v for v in v0 if isinstance(v, int)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Filter given list of any python values only for integers\n    \"\"\"\n    # Create a new list to store the integers\n    result = []\n    # Iterate over each element in the list\n    for i in v0:\n        # Check if the current element is an integer\n        if isinstance(i, int):\n            # If it is, append it to the result list\n            result.append(i)\n    # Return the filtered list of integers\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if isinstance(x, int)]\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Filter the list to include only integers\n    filtered_list = [item for item in v0 if isinstance(item, int)]\n    return filtered_list\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if type(x) == int]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    return [item for item in v0 if isinstance(item, int)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [x for x in v0 if isinstance(x, int)]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    # Create a list that includes only integers from the given list\n    filtered_list = [x for x in v0 if isinstance(x, int)]\n    # Return the filtered list\n    return filtered_list\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v for v in v0 if isinstance(v, int)]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [i for i in v0 if type(i) == int]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [i for i in v0 if isinstance(i, int)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Use list comprehension to filter out integers from the given list\n    return [item for item in v0 if isinstance(item, int)]\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/3",
+      "tokens": 218,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    balance = 0\n    for i in v0:\n        balance += i\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    s = 0\n    for i in range(len(v0)):\n        s += v0[i]\n        if s < 0:\n            return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    t0 = 0\n    for v1 in v0:\n        t0 += v1\n        if t0 < 0:\n            return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n    balance = 0\n    for v in v0:\n        balance += v\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    balance = 0\n    for i in v0:\n        balance += i\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    balance = 0\n    for elem in v0:\n        balance += elem\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    balance = 0\n    for x in v0:\n        balance += x\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Start with zero balance\n    balance = 0\n\n    # Iterate through each transaction in the list\n    for transaction in v0:\n        # Update the balance based on the transaction\n        balance += transaction\n\n        # Check if the balance falls below zero\n        if balance < 0:\n            # If balance falls below zero, return True\n            return True\n\n    # If the loop completes without the balance falling below zero, return False\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the balance to zero\n    balance = 0\n    \n    # Iterate through each operation in the list\n    for operation in v0:\n        # Update the balance based on the operation\n        balance += operation\n        \n        # Check if the balance falls below zero\n        if balance < 0:\n            # If it does, return True\n            return True\n    \n    # If the loop completes without the balance falling below zero, return False\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    v1 = 0\n    for v2 in v0:\n        v1 = v1 + v2\n        if v1 < 0:\n            return True\n    return False\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    v0 = [int(x) for x in v0.split()]\n    if len(v0) == 0:\n        return False\n    balance = 0\n    for x in v0:\n        balance += x\n        if balance < 0:\n            return True\n    return False\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Write your code here\n    balance = v0[0]\n    for v in v0[1:]:\n        balance += v\n        if balance < 0:\n            return True\n    return False\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    total = 0\n    for v in v0:\n        total += v\n        if total < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Given a list of transactions (each transaction is either a deposit or a withdrawal), implement a function that takes a list of transactions and returns the smallest balance reached. If the balance goes below zero at any point, return the smallest balance reached, otherwise return the final balance.\n    # Example:\n    # Input: v0 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n    # Output: 55\n    # Explanation: The smallest balance reached is 55.\n    # Input: v0 =\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    assert v0 == [1, -2, 2, -2, 5, -5, 10, -4]\n    assert len(v0) == 8\n    assert v0[0] == 1\n    assert v0[7] == -4\n    assert isinstance(v0, list)\n    assert all(isinstance(x, int) for x in v0)\n    assert v0 == f0([1, -2, 2, -2, 5, -5, 10, -4])\n    assert v0 == f0([1, -2\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    sum = 0\n    for i in v0:\n        sum += i\n        if sum < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    for i in v0:\n        if sum(v0[:i+1]) < 0:\n            return True\n    return False\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    t = 0\n    for d in v0:\n        t += d\n        if t < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    balance = 0\n    for i in v0:\n        balance += i\n        if balance < 0:\n            return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    t0 = 0\n    for x in v0:\n        t0 += x\n        if t0 < 0:\n            return False\n    return True\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/99",
+      "tokens": 242,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # Convert string to float and round it to the nearest integer\n    return round(float(v0)) if float(v0) != 0 else 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = float(v0)\n    if n > 0:\n        return int(n + 0.5)\n    else:\n        return int(n - 0.5)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the string to a float\n    v1 = float(v0)\n    # Round the float to the nearest integer, away from zero\n    v2 = round(v1)\n    return v2\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    return round(float(v0)) if float(v0) % 2 != 0 else int(v0) if v0.endswith('.0') else round(float(v0) + 1/2)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the input value to a float and round it to the nearest integer\n    return round(float(v0))\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return round(float(v0)) if float(v0) % 2 != 0 else round(float(v0), 0) if float(v0) % 2 == 0 else round(float(v0)) + 1 if float(v0) > 0 else round(float(v0)) - 1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the string to a floating-point number\n    float_num = float(v0)\n    # Round the number to the nearest integer away from zero\n    if float_num > 0:\n        rounded_num = int(float_num + 0.5)\n    else:\n        rounded_num = int(float_num - 0.5)\n    # Return the rounded integer\n    return rounded_num\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the string to a float\n    float_v0 = float(v0)\n    \n    # Use the built-in round function to round the float to the nearest integer\n    rounded_int = round(float_v0)\n    \n    return rounded_int\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return round(float(v0)) if float(v0) % 2 != 0.5 else int(float(v0) + 0.5 * (float(v0) > 0))\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n    # You can use the round() function to round to the nearest integer\n    # and then convert the result to an integer using int()\n    # If the number is exactly halfway between two integers, round away from zero\n    # This can be achieved by adding 0.5 before rounding\n    # Note that the round() function rounds to the nearest even number by default\n    # So, we need to add 0.5 before rounding to ensure rounding away from zero\n    return int(round(float(v0) + 0.5))\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Convert the input string to a float\n    v0 = float(v0)\n    # Round the float to the nearest integer\n    v0 = round(v0)\n    return v0\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return int(v0) if int(v0) == v0 else int(v0) + 1 if v0 > 0 else int(v0) - 1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # rounding towards nearest integer\n    return round(float(v0))\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Implement the function here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n   \n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return round(float(v0))\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the string to a float\n    v0 = float(v0)\n    # Round the float to the nearest integer\n    # If the float is exactly halfway between two integers, round it away from zero\n    # This is achieved by using the built-in round function\n    return round(v0)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    split = v0.split(\".\")\n    if len(split) == 2:\n        if split[1] == \"0\":\n            return int(split[0])\n        else:\n            return round(int(split[0]) + 0.5)\n    else:\n        return int(v0)\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    # Task: Convert the given input to an integer by rounding according to the rules specified.\n    # If the number is exactly halfway between two integers, round according to the rule that the result is the integer that is the furthest from zero.\n    # The conversion of the input to an integer should follow these rules:\n    # If the number is exactly halfway between two integers, round according to the rule that the result is the integer that is the furthest from zero.\n    # The conversion of the input to an integer should follow these rules:\n    # For example:\n    # Input: 1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return round(float(v0)) if round(float(v0)) != 0 else int(float(v0)) + 1 if float(v0) > 0 else int(float(v0)) - 1\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/65",
+      "tokens": 136,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    shift = v1 % len(s) if v1 >= len(s) else v1\n    return s[-shift:] + s[:-shift] if shift else s[::-1]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1 >= len(str(v0)):\n        v0 = str(v0)[::-1]\n        v1 -= len(str(v0))\n    else:\n        return str(v0)[-v1:] + str(v0)[:len(str(v0)) - v1]\n    return None\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    shift = v1 % len(str(v0))\n    if shift == 0:\n        return str(v0)[::-1]\n    else:\n        return str(v0)[-shift:] + str(v0)[:-shift]\n\n\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    if v1 > len(str(v0)):\n        return str(v0)[::-1]\n    else:\n        return str(v0)[-v1:] + str(v0)[:-v1]\n\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    if v1 > len(str(v0)):\n        return str(v0)[::-1]\n    else:\n        return str(v0)[-v1:] + str(v0)[:-v1]\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    digits = str(v0)\n    shift = v1 % len(digits)  # To handle cases where shift is greater than the number of digits\n    if shift == 0:  # If shift is zero, return the digits in reverse order\n        return digits[::-1]\n    else:\n        # Perform the circular shift by slicing and concatenating\n        return digits[-shift:] + digits[:-shift]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    shift = v1 % len(str(v0))\n    if shift == 0:\n        return str(v0)[::-1]\n    return str(v0)[-shift:] + str(v0)[:-shift]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    s = str(v0)\n    shift = v1 % len(s)\n    if shift == 0:\n        return s[::-1] if v1 != 0 else s\n    return s[-shift:] + s[:-shift]\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    digits = str(v0)\n    if len(digits) <= v1 % len(digits):\n        return digits[::-1]\n    v1 = v1 % len(digits)\n    return digits[-v1:] + digits[:-v1]\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    shift = v1 % len(s)\n    if shift == 0:\n        return s[::-1] if v1 != 0 else s\n    return s[-shift:] + s[:-shift] if shift != 0 else s\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    return str(v0)[v1:] + str(v0)[:v1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    if v1 >= len(s):\n        return s[::-1]\n    else:\n        return s[v1:] + s[:v1]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return str(v0)[-v1 % len(str(v0)]:]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    if v1 > len(s):\n        return s[::-1]\n    else:\n        return s[-v1:] + s[:-v1]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    n = len(s)\n    if n == v1:\n        return s\n    if v1 > n:\n        return s[::-1]\n    else:\n        return s[-v1:] + s[:-v1]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN TASK\n    # Convert the input variables to the required types\n    v0 = int(v0)\n    v1 = int(v1)\n    # Perform the task\n    # Shift the digits of v0 by v1 steps to the right\n    # If the number of steps is greater than the number of digits, reverse the digits\n    # Convert the result to a string and return it\n    # END TASK\n    # BEGIN SOLUTION\n    digits = str(v0)\n    if v1 > len(digits):\n        result = digits[::-1]\n    else:\n        result = digits[-v1:]\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    num = str(v0)\n    length = len(num)\n    shift = v1 % length\n    if shift == 0:\n        return num\n    shifted_num = num[shift:] + num[:shift]\n    return shifted_num\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    s = str(v0)\n    # Shift right by v1\n    s = s[-v1:] + s[:-v1]\n    return s\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    if v1 > 10000:\n        return v0\n    s = str(v0)\n    if v1 >= len(s):\n        return s[::-1]\n    s = s[-v1:] + s[:-v1]\n    return s\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0, v1\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/12",
+      "tokens": 161,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    if v0:\n        return max(v0, key=len)\n    else:\n        return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    max_len = 0\n    result = None\n    for s in v0:\n        if len(s) > max_len:\n            max_len = len(s)\n            result = s\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    max_length = max(len(s) for s in v0)\n    for s in v0:\n        if len(s) == max_length:\n            return s\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    longest = max(v0, key=len)\n    return longest\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    return max(v0, key=len)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return max(v0, default=None, key=len) if v0 else None\n    # return max(v0 or [''], key=len)[0] if v0 else None\n    # if v0:\n    #     return max([len(x) for x in v0])\n    # return None\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n\n    longest = v0[0]\n    for s in v0[1:]:\n        if len(s) > len(longest):\n            longest = s\n\n    return longest\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    else:\n        return max(v0, key=len)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Return None if the input list is empty\n    if len(v0) == 0:\n        return None\n\n    # Initialize the longest string with the first element of the list\n    longest = v0[0]\n\n    # Iterate through the list starting from the second element\n    for i in range(1, len(v0)):\n        # If the current string's length is greater than the longest string's length\n        if len(v0[i]) > len(longest):\n            # Update the longest string\n            longest = v0[i]\n\n    # Return the longest string\n    return longest\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n\n    max_length = 0\n    longest_string = None\n\n    for s in v0:\n        if len(s) > max_length:\n            max_length = len(s)\n            longest_string = s\n\n    return longest_string\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    if v0:\n        max_len = max([len(x) for x in v0])\n        max_len_elements = [x for x in v0 if len(x) == max_len]\n        return max_len_elements[0] if len(max_len_elements) == 1 else max_len_elements[0]\n    else:\n        return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) == 0:\n        return None\n    if len(v0) == 1:\n        return v0[0]\n    longest = v0[0]\n    for word in v0:\n        if len(word) > len(longest):\n            longest = word\n    return longest\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return max(v0) if v0 else None\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    max_length = max(len(x) for x in v0)\n    return [x for x in v0 if len(x) == max_length][0]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0:\n        longest = max(v0, key=len)\n        return longest\n    else:\n        return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0:\n        return max(v0, key=len)\n    return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # TODO\n    try:\n        if v0 == []:\n            return None\n        else:\n            return max(v0, key=len)\n    except Exception:\n        return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n   if v0:\n      return max(v0, key=len)\n   return None\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return None\n    max_len = max(len(s) for s in v0)\n    max_strings = [s for s in v0 if len(s) == max_len]\n    return max_strings[0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (lambda items: items[0] if items else None)([(lambda item: item)(t) for t in v0 if (lambda t: t == (lambda t: t))(t)] if (lambda t: t == (lambda t: t))(t) for t in v0]) if (lambda t: t == (lambda t: t))(t) for t in v0])) if (lambda t: t == (lambda t: t))(t) for t in v0])) if (lambda t: t == (lambda t: t))(t) for t in v0])) if\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/57",
+      "tokens": 132,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return v0 == sorted(v0) or v0 == sorted(v0, reverse=True)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Check if the list is either monotonically increasing or decreasing\n    return (v0 == sorted(v0)) or (v0 == sorted(v0, reverse=True))\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (all([v0[i] <= v0[i - 1] for i in range(1, len(v0))]) or all([v0[i] >= v0[i - 1] for i in range(1, len(v0))]))\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the list to a set to remove duplicates\n    v1 = set(v0)\n    # If the set has less than 2 elements, it's trivially monotonically increasing or decreasing\n    if len(v1) < 2:\n        return True\n    # Determine if the list is increasing or decreasing\n    incr = all(x < y for x, y in zip(v0, v0[1:]))\n    decr = all(x > y for x, y in zip(v0, v0[1:]))\n    # Return True if the list is either monotonically increasing or decreasing\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Return True if the elements of the list are monotonically increasing or decreasing.\n    \"\"\"\n    return v0 == sorted(v0) or v0 == sorted(v0, reverse=True)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Check if the list is either non-decreasing or non-increasing\n    return (all(v0[i] <= v0[i + 1] for i in range(len(v0) - 1)) or\n            all(v0[i] >= v0[i + 1] for i in range(len(v0) - 1)))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return False\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    flag0 = 0\n    for i in range(1, len(v0)):\n        if v0[i] > v0[i - 1]:\n            if flag0 == -1:\n                return False\n            flag0 = 1\n        elif v0[i] < v0[i - 1]:\n            if flag0 == 1:\n                return False\n            flag0 = -1\n    return True\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return False\n    t = (v0[i] > v0[i - 1] for i in range(1, len(v0)))\n    return all(x == t[0] for x in t)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = len(v0)\n    if n <= 1:\n        return True\n\n    # Check if the list is monotonically increasing or decreasing\n    for i in range(1, n):\n        if (v0[i] > v0[i - 1] and v0[i - 1] > v0[i - 2]) or (v0[i] < v0[i - 1] and v0[i - 1] < v0[i - 2]):\n            return True\n\n    return False\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Check if the list is empty\n    if not v0:\n        return True\n    \n    # Check if the list has only one element\n    if len(v0) == 1:\n        return True\n    \n    # Check if the list is monotonically increasing or decreasing\n    is_increasing = all(x <= y for x, y in zip(v0, v0[1:]))\n    is_decreasing = all(x >= y for x, y in zip(v0, v0[1:]))\n    \n    return is_increasing or is_decreasing\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Write your code here\n    Task: Write a function that takes a list of integers as input and returns True if the list is either monotonically increasing or monotonically decreasing. Otherwise, return False. A list is monotonically increasing if each element is greater than or equal to the previous element. A list is monotonically decreasing if each element is less than or equal to the previous element.\n\n    Examples:\n    Input: [4, 1, 1, 2]\n    Output: False\n\n    Input: [1, 2, 3, 4, 11, 1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Write your code here\n    return True\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == []:\n        return True\n    for i in range(1, len(v0)):\n        if v0[i] < v0[i-1]:\n            return False\n    for i in range(1, len(v0)):\n        if v0[i] > v0[i-1]:\n            return False\n    return True\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    t = [v0[0], v0[1]]\n    for i in range(2, len(v0)):\n        if v0[i] > t[i - 1]:\n            t += [v0[i]]\n        elif v0[i] < t[i - 1]:\n            t += [v0[i]]\n        else:\n            return False\n    return True\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v0 = [str(x) for x in v0]\n    if all(x == y for x, y in zip(v0, v0[1:])):\n        return True\n    if all(x <= y for x, y in zip(v0, v0[1:])):\n        return True\n    if all(x >= y for x, y in zip(v0, v0[1:])):\n        return True\n    return False\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Check if the list is empty or contains only one element\n    if len(v0) <= 1:\n        return True\n\n    # Check if the list is monotonically increasing or decreasing\n    return (all(x <= y for x, y in zip(v0, v0[1:])) or\n            all(x >= y for x, y in zip(v0, v0[1:])))\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return all([x <= y for x, y in zip(v0, v0[1:])]) or all([x >= y for x, y in zip(v0, v0[1:])])\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == []: return True\n    for i in range(1, len(v0)):\n        if v0[i] >= v0[i-1]:\n            flag = True\n        else:\n            flag = False\n    return flag\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = len(v0)\n    if n == 0:\n        return True\n    for i in range(1, n):\n        if v0[i] > v0[i-1]:\n            return True\n        elif v0[i] < v0[i-1]:\n            return True\n        else:\n            return False\n    return True\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/5",
+      "tokens": 237,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i < len(v0) - 1:\n            result.append(v1)\n    return result\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [\n        v for pair in zip(v0, [v1]*len(v0)) for v in pair\n    ][:-1] if v0 else []\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    ret = []\n    for element in v0:\n        ret.append(element)\n        ret.append(v1)\n    ret.pop()\n    return ret\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for x in v0:\n        result.append(x)\n        result.append(v1)\n    return result[:-1]  # Remove the last extra delimiter\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Create a new list by zipping together the original list with the delimiter repeated\n    # The zip function stops at the shortest input list, so we need to repeat the delimiter enough times\n    # to match the length of the original list\n    return [val for pair in zip(v0, v1 * len(v0)) for val in pair]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i != len(v0) - 1:\n            result.append(v1)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    return [x for n in v0 for x in (n, v1)][:-1]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i != len(v0) - 1:\n            result.append(v1)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [y for x in v0 for y in (x, v1)][:-1]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i < len(v0) - 1:\n            result.append(v1)\n    return result\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        result.append(v1)\n    return result[:-1]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)-1):\n        result.append(v0[i])\n        result.append(v1)\n    result.append(v0[-1])\n    return result\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [x for y in zip(v0, [v1]) for x in y]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Initialize result list\n    result = []\n    # Iterate over each element in v0\n    for element in v0:\n        # Append element to result\n        result.append(element)\n        # Append v1 to result\n        result.append(v1)\n    # Return result list\n    return result\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i != len(v0) - 1:\n            result.append(v1)\n    return result\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    # Iterate over elements of v0\n    for i in range(len(v0)):\n        # Append current element to result\n        result.append(v0[i])\n        # Append v1 if it's not the last element\n        if i != len(v0) - 1:\n            result.append(v1)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0)):\n        result.append(v0[i])\n        if i != len(v0) - 1:\n            result.append(v1)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return [v2 for v2 in v3 for v3 in v4 if v3 == v5]\n    # The above code is a placeholder and will not work as intended.\n    # Implement the function as described in the task.\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code here:\n    # BEGIN\n    # END\n    return [v1 if i % 2 else v0[i] for i in range(len(v0))]\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # First, we initialize an empty list to store the result\n    result = []\n    # We iterate over the elements of v0\n    for i in range(len(v0)):\n        # We append the current element of v0 to the result\n        result.append(v0[i])\n        # If we are not at the last element of v0, we append v1 to the result\n        if i < len(v0) - 1:\n            result.append(v1)\n    # Finally, we return the result\n    return result\n\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/54",
+      "tokens": 112,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    return sorted(v0) == sorted(v1)\n    # END SOLUTION\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert both strings to sets of characters to remove duplicates and compare\n    return set(v0) != set(v1)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return False\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Remove non-repeating characters from both words.\n    # The remaining characters will be sorted, ensuring that there are no duplicate characters.\n    # If the sorted strings are equal, it means the two words have the same characters.\n    return sorted(set(v0)) == sorted(set(v1))\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert the strings to sets of characters\n    s0 = set(v0)\n    s1 = set(v1)\n    \n    # Check if the sets are equal\n    if s0 == s1:\n        return True\n    else:\n        return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Create two sets of characters from the two words\n    s0 = set(v0)\n    s1 = set(v1)\n    # Check if the two sets of characters are equal\n    return s0 == s1\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Remove duplicates from each string\n    v0 = ''.join(sorted(set(v0)))\n    v1 = ''.join(sorted(set(v1)))\n    # Compare the sorted strings\n    return v0 == v1\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Remove duplicate characters from both words and compare the sets\n    return len(set(v0)) == len(set(v1))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return set(v0) != set(v1)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    return set(v0) == set(v1)\n    # END SOLUTION\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    for c in v0:\n        if c not in v1:\n            return False\n    for c in v1:\n        if c not in v0:\n            return False\n    return True\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    count = 0\n    for i in range(len(v0)):\n        if v0[i] == v1[i]:\n            count += 1\n    if count == len(v0):\n        return True\n    else:\n        return False\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0 == v1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return Counter(v0) == Counter(v1)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return set(v0) == set(v1)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    if len(v0) != len(v1):\n        return False\n    for i in range(len(v0)):\n        if v0[i] != v1[i]:\n            return False\n    return True\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    if sorted(v0) == sorted(v1):\n        return True\n    else:\n        return False\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return set(v0) == set(v1)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return sorted(v0) == sorted(v1) \n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    t0 = set(v0)\n    t1 = set(v1)\n    if t0 == t1:\n        return True\n    elif len(t0) == len(t1) and t0.issubset(t1):\n        return True\n    elif len(t0) == len(t1) and t1.issubset(t0):\n        return True\n    else:\n        return False\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/62",
+      "tokens": 186,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return list(map(lambda i, x: x * (i + 1), range(len(v0)), v0))[1:] if len(v0) > 1 else []\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    if len(v0) > 1:\n        return [v * i for i, v in enumerate(v0) if i > 0]\n    return []\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    if len(v0) == 1:\n        return []\n    return [v0[i] * i for i in range(1, len(v0))]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Check if the input list is empty\n    if len(v0) == 0:\n        return []\n    # Calculate the derivative by multiplying coefficients by their respective powers of x and excluding the constant term\n    return [v0[i] * i for i in range(1, len(v0))] if len(v0) > 1 else []\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [i * v0[i] for i in range(1, len(v0))] if len(v0) > 1 else []\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n  result = []\n  for i in range(1, len(v0)):\n    result.append(v0[i] * i)\n  return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) <= 1:\n        return []\n    return [v0[i] * i for i in range(1, len(v0))]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [b * i for i, b in enumerate(v0) if i > 0]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    v1 = []\n    for i in range(len(v0) - 1):\n        v1.append(v0[i] * (len(v0) - 1 - i))\n    return v1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) == 1:\n        return []\n    return [i * v0[i] for i in range(1, len(v0))]\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Your code here\n    pass\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    return [v0[i] * (i + 1) for i in range(len(v0)) if v0[i] != 0]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[i] * (len(v0) - i) for i in range(len(v0))]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your solution\n    return [v0[i] * (i + 1) for i in range(len(v0)) if v0[i] != 0]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Solution\n    res = []\n    for idx in range(len(v0)-1):\n        res.append(v0[idx]*(idx+1))\n    return res\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    res = []\n    for i in range(1, len(v0)):\n        res.append(i * v0[i])\n    return res\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    return [v0[i] * i for i in range(1, len(v0)) if v0[i] != 0] if v0 != [] else []\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return []\n    # Task: Implement this function\n    # Hints:\n    # 1. Try to understand the problem\n    # 2. Try to understand the task\n    # 3. Try to understand the solution\n    # 4. Try to understand the code\n    # 5. Try to understand the algorithm\n    # 6. Try to understand the logic\n    # 7. Try to understand the task\n    # 8. Try to understand the problem\n    # 9. Try to understand the task\n    # 10. Try\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    :param v0: input list\n    :return: list\n    \"\"\"\n    # [YOUR CODE HERE]\n    # Task: Return list of coefficients of derivative of polynomial given in input list\n    # Hint: Derivative of polynomial is obtained by taking derivative of each coefficient and multiplying it by power of x\n    # Hint: Power of x is obtained by taking index of coefficient\n    # Hint: Resulting list of coefficients of derivative of polynomial is obtained by taking derivative of each coefficient and multiplying it by power of x\n    # Hint: Resulting list of coefficients of derivative of polynomial is obtained by taking\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    # Task: Return derivative of the polynomial represented by v0\n    # The derivative is a polynomial with degree one less than the original\n    # The coefficients of the derivative are the original coefficients multiplied by their respective powers\n    # The last coefficient is discarded because the derivative does not have a constant term\n\n    # Initialize an empty list to store the coefficients of the derivative\n    derivative = []\n\n    # Iterate over the coefficients of the polynomial\n    for i in range(1, len(v0)):\n        # Multiply the coefficient by its power\n        derivative.append(v0[i] * i)\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/91",
+      "tokens": 166,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    import re\n    split = re.split('(?<=[.?!]) +', v0)\n    split = [i.strip() for i in split]\n    split = [i for i in split if \"I\" == i.split()[0]]\n    return len(split)\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    cnt = 0\n    for s in v0.split('.'):\n        s = s.strip()\n        if s and s[0] == 'I':\n            cnt += 1\n    return cnt\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Split the string into sentences\n    sentences = v0.split('.')\n    # Filter out the sentences that start with 'I'\n    boredoms = [sentence for sentence in sentences if 'I ' in sentence]\n    # Return the number of boredoms\n    return len(boredoms)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    import re\n    v0 = re.split('[.!? ]', v0)\n    x = [i for i in v0 if i.startswith('I')]\n    return len(x)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Split the string into sentences using '.', '?' or '!' as delimiters\n    sentences = v0.split('.')\n    # Filter out sentences that start with 'I' and count them\n    boredom_count = sum(1 for sentence in sentences if sentence.strip().startswith('I'))\n    return boredom_count\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v0 = v0.replace('?', '.').replace('!', '.').split('.')\n    return len([i for i in v0 if i.startswith('I ') and i[2] != ' '])\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return v0.count('I ')\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return len([s for s in re.split(\"[.?!]\", v0) if s.strip().startswith(\"I\")])\n    # END SOLUTION\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Split the input string into sentences based on '.', '?' or '!'\n    sentences = v0.split('.')\n    # Initialize a counter for boredoms\n    boredom_count = 0\n    # Iterate through each sentence\n    for sentence in sentences:\n        # Strip leading and trailing spaces from the sentence\n        sentence = sentence.strip()\n        # Check if the sentence starts with \"I\" and is not empty\n        if sentence.startswith('I') and sentence:\n            # Increment the boredom counter\n            boredom_count += 1\n    # Return the total number of boredoms\n    return boredom_count\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return len(list(filter(lambda x: x.startswith('I'), v0.split('.')))))\n    # END SOLUTION\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Split the text into sentences\n    sentences = v0.split('.')\n    # Initialize the count of bored\n    bored_count = 0\n    # Iterate through each sentence\n    for sentence in sentences:\n        # Check if the sentence starts with \"I\" and is not empty\n        if sentence.strip().startswith(\"I\"):\n            # Increment the bored count\n            bored_count += 1\n    return bored_count\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    result = 0\n    sentences = v0.split('. ')\n    for sentence in sentences:\n        words = sentence.split()\n        if words and words[0] == 'I':\n            result += 1\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    v0 = v0.lower()\n    v0 = v0.replace(\"!\", \".\")\n    v0 = v0.replace(\"?\", \".\")\n    v0 = v0.split(\".\")\n    v0 = [i for i in v0 if i]\n    v0 = [i for i in v0 if i.startswith(\"i\")]\n    return len(v0)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # split the string into sentences\n    sentences = v0.split('. ')\n    # count the number of bored sentences\n    bored_count = 0\n    for sentence in sentences:\n        # check if the sentence starts with the word \"I\"\n        if sentence.startswith('I'):\n            # increment the count of bored sentences\n            bored_count += 1\n    return bored_count\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v0 = v0.replace(\"\\n\", \" \")\n    v0 = v0.replace(\"?\", \".\")\n    v0 = v0.replace(\"!\", \".\")\n    v0 = v0.replace(\".\", \".\")\n    v0 = [i for i in v0.split(\". \") if len(i) > 0]\n    v0 = [i.strip() for i in v0]\n    v0 = [i for i in v0 if i.startswith(\"I\")]\n    return len(v0) \n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if not v0:\n        return 0\n    sents = v0.split(' ')\n    result = 0\n    for sent in sents:\n        if sent.startswith('I'):\n            result += 1\n    return result\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    cnt = 0\n    for s in v0.split(' '):\n        if s[0] == 'I':\n            cnt += 1\n    return cnt\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Split the text into sentences\n    sentences = v0.split('.')\n    # Initialize a counter for bored\n    bored = 0\n    # Iterate through each sentence\n    for sentence in sentences:\n        # Split the sentence into words\n        words = sentence.split()\n        # Check if the first word starts with \"I\"\n        if words[0] == \"I\":\n            # Increment the bored counter\n            bored += 1\n    # Return the total number of bored\n    return bored\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    res = 0\n    for s in v0.split():\n        if s.lower().startswith('i'):\n            res += 1\n    return res\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v0 = v0.strip()\n    if v0[-1] not in ['?', '.', '!', ' ': ']:\n        v0 += '.'\n    parts = v0.split(' ')\n    ret = [0]\n    for i in range(len(parts)):\n        if parts[i].ends() and parts[i][0] in ['?', '.', '!', ' ': '']:\n            ret.append(ret[-1])\n        elif parts[i].ends() and parts[i][0].upper() in ['?', '.', '!', ': ']:\n            ret.append(ret[-1] + 1)\n        else:\n            ret.append(ret[-1\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/4",
+      "tokens": 348,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    import numpy as np\n    x = np.array(v0)\n    x_mean = np.mean(x)\n    x_abs_diff = np.abs(x - x_mean)\n    mad = np.mean(x_abs_diff)\n    return mad\n    # END SOLUTION\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return 0.0\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Calculate Mean Absolute Deviation of a list around its mean.\n    :param v0: List of input numbers.\n    :return: Mean Absolute Deviation.\n    \"\"\"\n    mean_value = sum(v0) / len(v0)\n    mad_value = sum(abs(x - mean_value) for x in v0) / len(v0)\n    return mad_value\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    For a given list of input numbers, calculate Mean Absolute Deviation\n    around the mean of this dataset.\n    :param v0: list of numbers\n    :return: mean absolute deviation\n    \"\"\"\n    # BEGIN SOLUTION\n    mean = sum(v0) / len(v0)\n    mad = sum(abs(x - mean) for x in v0) / len(v0)\n    # END SOLUTION\n    return mad\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    mean = sum(v0) / len(v0)\n    sum_diff = sum(abs(x - mean) for x in v0)\n    return sum_diff / len(v0)\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    import numpy as np\n    mean = np.mean(v0)\n    x = np.array(v0)\n    result = np.mean(abs(x - mean))\n    return result\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return sum(abs(x0 - sum(v0) / len(v0)) for x0 in v0) / len(v0)\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    mean_value = sum(v0) / len(v0)\n    return sum(abs(x - mean_value) for x in v0) / len(v0)\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"Calculate the Mean Absolute Deviation around the mean of the input list.\"\"\"\n    # BEGIN SOLUTION\n    # calculate the mean of the input list\n    mean = sum(v0) / len(v0)\n    # calculate the absolute difference between each element and the mean\n    abs_diff = [abs(x - mean) for x in v0]\n    # calculate the mean of the absolute differences\n    mad = sum(abs_diff) / len(abs_diff)\n    return mad\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    mean = sum(v0) / len(v0)\n    return sum(abs(x - mean) for x in v0) / len(v0)\n    # END SOLUTION\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Calculate the mean of the given list\n    mean_v0 = sum(v0) / len(v0)\n    # Calculate the absolute difference between each element and the mean\n    abs_diff_v0 = [abs(x - mean_v0) for x in v0]\n    # Calculate the mean of the absolute differences\n    mean_abs_diff_v0 = sum(abs_diff_v0) / len(abs_diff_v0)\n    # Return the calculated mean absolute difference\n    return mean_abs_diff_v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    # Compute the mean of the list\n    mean_v0 = sum(v0) / len(v0)\n    # Initialize the total for the sum of absolute differences\n    total_diff = 0\n    # Iterate through the list to compute the sum of absolute differences\n    for val in v0:\n        total_diff += abs(val - mean_v0)\n    # Compute the average absolute difference (Mean Absolute Deviation)\n    mean_absolute_deviation = total_diff / len(v0)\n    # Return the result\n    return mean_absolute_deviation\n    # END SOLUTION\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    from statistics import mean\n    return mean(abs(x - mean(v0)) for x in v0)\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Input: List of numbers\n    # Output: Integer\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    from statistics import mean\n    # Your solution\n    # BEGIN SOLUTION\n    m = mean(v0)\n    s = sum(abs(x-m) for x in v0) / len(v0)\n    # END SOLUTION\n    return s\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    import numpy as np\n    x = np.array(v0)\n    x_mean = np.mean(x)\n    x_diff = np.abs(x - x_mean)\n    x_diff_mean = np.mean(x_diff)\n    return x_diff_mean\n    # END SOLUTION\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Calculating the mean of the list\n    mean = sum(v0) / len(v0)\n    # Calculating the sum of the absolute differences from the mean\n    abs_diff_sum = sum(abs(x - mean) for x in v0)\n    # Calculating the mean absolute difference\n    mean_abs_diff = abs_diff_sum / len(v0)\n    # Returning the calculated mean absolute difference\n    return mean_abs_diff\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    import numpy as np\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # BEGIN SOLUTION\n    return np.mean(np.abs(v0 - np.mean(v0)))\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN SOLUTION\n    # END SOLUTION\n    # BEGIN\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Calculate the mean of the list\n    mean = sum(v0) / len(v0)\n    # Calculate the sum of the absolute differences between each element and the mean\n    sum_abs_diff = sum(abs(x - mean) for x in v0)\n    # Calculate the mean absolute difference\n    mean_abs_diff = sum_abs_diff / len(v0)\n    return mean_abs_diff\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/46",
+      "tokens": 211,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    v1 = v2 = v3 = 0\n    v4 = 2\n    if v0 < 4:\n        return 0\n    for _ in range(v0 - 3):\n        v4, v3, v2, v1 = v4 + v3 + v2 + v1, v4, v3, v2\n    return v4\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the base cases for the sequence\n    if v0 == 0 or v0 == 1 or v0 == 3:\n        return 0\n    elif v0 == 2:\n        return 2\n\n    # Initialize a list to store the computed values of the sequence\n    fib4 = [0] * (v0 + 1)\n    fib4[2] = 2\n\n    # Compute the values of the sequence using a loop\n    for i in range(4, v0 + 1):\n        fib4[i] = fib4[i - 1] + fib\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    elif v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 0\n    else:\n        a, b, c, d = 0, 0, 2, 0\n        for i in range(4, v0 + 1):\n            a, b, c, d = b, c, d, a + b + c + d\n        return d\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the first four elements of the sequence\n    fib4 = [0, 0, 2, 0]\n    \n    # If the input value is less than 4, return the corresponding element from the initial list\n    if v0 < 4:\n        return fib4[v0]\n    \n    # Iterate from 4 to the input value to compute the n-th element of the sequence\n    for i in range(4, v0 + 1):\n        # Compute the n-th element based on the previous four elements\n        fib4.append(fib4[i - 1] + fib4\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 <= 3:\n        return 0 if v0 == 0 or v0 == 1 or v0 == 3 else 2\n    a, b, c, d = 0, 0, 2, 0\n    for _ in range(4, v0 + 1):\n        a, b, c, d = b, c, d, a + b + c + d\n    return d\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    a, b, c, d = 0, 0, 2, 0\n    for _ in range(v0):\n        a, b, c, d = b, c, d, a + b + c + d\n    return d\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Create an array to store the fib4 numbers up to n\n    fib4_nums = [0] * (v0 + 1)\n    # Set the first four values of the fib4 sequence\n    fib4_nums[0] = 0\n    fib4_nums[1] = 0\n    fib4_nums[2] = 2\n    fib4_nums[3] = 0\n    # Compute the fib4 numbers iteratively\n    for i in range(4, v0 + 1):\n        fib4_nums[i] = fib4_nums[i-1] + fib\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the sequence with the first four elements.\n    fib = [0, 0, 2, 0]\n    # Loop to compute the n-th element.\n    for i in range(4, v0 + 1):\n        # Calculate the n-th fib4 number using the previous four elements.\n        fib.append(fib[i - 1] + fib[i - 2] + fib[i - 3] + fib[i - 4])\n    # Return the n-th fib4 number.\n    return fib[v0]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    elif v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 0\n    else:\n        arr = [0, 0, 2, 0]\n        for i in range(4, v0 + 1):\n            arr.append(arr[-1] + arr[-2] + arr[-3] + arr[-4])\n        return arr[v0]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # fib4(0) -> 0\n    # fib4(1) -> 0\n    # fib4(2) -> 2\n    # fib4(3) -> 0\n\n    # fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).\n    # fib4(n-1) -> fib4(n-2) + fib4(n-3) + fib4(n-4) + fib4(n-5)\n    # fib4(n-2) -> fib4(n-3\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    #: Task: Implement a function that returns the nth Fibonacci number.\n    #: Fibonacci numbers are defined as follows:\n    #: fib(0) = 0\n    #: fib(1) = 0\n    #: fib(n) = fib(n-1) + fib(n-2) for n >= 2\n    #: Example:\n    #: fib(0) = 0\n    #: fib(1) = 0\n    #: fib(2) = 1\n    #: fib(3) = 1\n    #: fib(4) =\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Implement a function to calculate the nth number of the Fibonacci sequence.\n    # The Fibonacci sequence is defined as fib(n) = fib(n-1) + fib(n-2), with fib(0) = 0 and fib(1) = 1.\n    # Your implementation should be recursive, and handle the case where v0 is the nth number of the sequence.\n    # Example: f0(10) should return the 10th number of the Fibonacci sequence.\n\n    # Base cases: fib(0) = 0 and fib(1) = 1.\n    if v0\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0 or v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 3\n    else:\n        return f0(v0-1) + f0(v0-2) + f0(v0-3) + f0(v0-4)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Base Task: Fibonacci Number\n    f = [0, 1]\n    while len(f) <= v0:\n        f.append(f[-1] + f[-2])\n    return f[v0]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Fibonacci variant with 4 initial values\n    # Input: Integer n >= 0\n    # Output: Integer\n    # Examples:\n    # f0(0) == 0\n    # f0(1) == 0\n    # f0(2) == 2\n    # f0(3) == 0\n    # f0(4) == 2\n    # f0(5) == 4\n    # f0(6) == 8\n    # f0(7) == 14\n    # f0(8)\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0 or v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 3\n    else:\n        return f0(v0 - 1) + f0(v0 - 2) + f0(v0 - 3) + f0(v0 - 4)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    elif v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 0\n    else:\n        return f0(v0-1) + f0(v0-2) + f0(v0-3) + f0(v0-4)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    if v0 == 1:\n        return 0\n    if v0 == 2:\n        return 2\n    if v0 == 3:\n        return 0\n    return f0(v0-1) + f0(v0-2) + f0(v0-3) + f0(v0-4) \n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 0:\n        return 0\n    elif v0 == 1:\n        return 0\n    elif v0 == 2:\n        return 2\n    elif v0 == 3:\n        return 0\n    else:\n        return f0(v0-1) + f0(v0-2) + f0(v0-3) + f0(v0-4)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    from collections import deque\n    q = deque([0, 0, 2, 2])\n    for _ in range(v0):\n        q.append(q[0] + q[1] + q[2] + q[3])\n        q.popleft()\n    return q[-1]\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/93",
+      "tokens": 188,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    v1 = ''\n    for v2 in v0:\n        v3 = ''\n        if v2.islower():\n            v3 = chr(ord(v2) + 2)\n        else:\n            v3 = chr(ord(v2.lower()) + 2).upper()\n        if v3.lower() in 'aeiou':\n            v3 = chr(ord(v3) - 2)\n        v1 += v3.swapcase()\n    return v1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return v0.swapcase().translate(str.maketrans('AEIOUaeiou', 'cgikmoCGIKMO'))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v2 = ''\n    for i in v0:\n        if i.isalpha():\n            if i.islower():\n                i = i.upper()\n            else:\n                i = i.lower()\n            if i in 'AEIOU':\n                if i == 'U':\n                    i = 'a'\n                elif i == 'u':\n                    i = 'A'\n                else:\n                    i = chr(ord(i) + 2)\n        v2 += i\n    return v2\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return v0.swapcase().translate(str.maketrans('AEIOUaeiou', 'CGIKMcgikm'))\n    # return v0.swapcase().translate(str.maketrans('AEIOUaeiou', 'CGIKMcgikm', 'AEIOUaeiou'))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v1 = ''\n    for v2 in v0:\n        v3 = v2.swapcase()\n        v4 = v3.replace('a', 'c').replace('e', 'g').replace('i', 'k').replace('o', 'q').replace('u', 'w').replace('A', 'C').replace('E', 'G').replace('I', 'K').replace('O', 'Q').replace('U', 'W')\n        v1 += v4\n    return v1\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    vowels = 'aeiou'\n    mapping = {v: chr(ord(v) + 2) for v in vowels}\n    mapping.update({v.upper(): chr(ord(v.upper()) + 2) for v in vowels})\n    swap_case = str.maketrans('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ',\n                            'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz')\n    result = v0.translate(swap_case)\n    result = ''.join(mapping.get(c, c) for c in result)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0.swapcase().translate(str.maketrans(\n        \"AEIOUaeiou\",\n        \"GHIKLghikl\"\n    ))[:-1] if v0[-1].isupper() else v0.swapcase().translate(str.maketrans(\n        \"AEIOUaeiou\",\n        \"GHIKLghikl\"\n    ))[:-1] + ' '[:-1] if v0[-1].islower() else v0.swapcase().translate(str.maketrans(\n        \"AEIOUaeiou\",\n        \"GHIKLghikl\"\n    ))[:-\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    y = ''\n    for x in v0:\n        if x.isupper():\n            y += chr(ord(x.lower()) + 2)\n        elif x.islower():\n            y += chr(ord(x) + 2).upper()\n        else:\n            y += x\n    return y\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v3 = {'a': 'c', 'e': 'g', 'i': 'k', 'o': 'q', 'u': 'w'}\n    v1 = ''\n    for i in v0:\n        if i.isalpha():\n            if i.islower():\n                v1 += i.upper()\n            else:\n                v1 += i.lower()\n            if i.lower() in v3:\n                v1 += v3[i.lower()]\n            else:\n                v1 += i.lower()\n        else:\n            v1 += i\n    return v1.replace(' ', '')\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    result = []\n    for l in v0:\n        if l.isalpha():\n            l = l.swapcase()\n            if l.lower() in 'aeiou':\n                result.append(chr(((ord(l.lower()) - 97 + 2) % 26) + 97))\n            else:\n                result.append(l)\n        else:\n            result.append(l)\n    return ''.join(result)\n\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return v0.swapcase().translate(str.maketrans('abcdefghijklmnopqrstuvwxyz','abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    res = ''\n    for i in v0:\n        if i == 'a':\n            res += 'c'\n        elif i == 'b':\n            res += 'd'\n        elif i == 'c':\n            res += 'e'\n        elif i == 'd':\n            res += 'f'\n        elif i == 'e':\n            res += 'g'\n        elif i == 'f':\n            res += 'h'\n        elif i == 'g':\n            res += 'i'\n        elif i == 'h':\n            res += 'j'\n        elif i == 'i':\n            res += 'k'\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Define a helper function to convert each character\n    def convert(c):\n        # Check if the character is a vowel\n        if c in 'aeiou':\n            # Convert the vowel to the corresponding character\n            return chr(ord(c) + 2)\n        # Check if the character is an uppercase letter\n        elif c.isupper():\n            # Convert the uppercase letter to lowercase\n            return c.lower()\n        # Check if the character is a lowercase letter\n        elif c.islower():\n            # Convert the lowercase letter to uppercase\n            return c.upper()\n        # Return the character unchanged\n        else:\n            return\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Create a mapping of letters to their replacements\n    mapping = {' ': ' ', 'a': 'c', 'b': 'd', 'c': 'e', 'd': 'f', 'e': 'g', 'f': 'h', 'g': 'i', 'h': 'j', 'i': 'k', 'j': 'l', 'k': 'm', 'l': 'n', 'm': 'o', 'n': 'p', 'o': 'q', 'p': 'r', 'q': 's', 'r': 't', 's\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    t = 'abcdefghijklmnopqrstuvwxyz'\n    res = ''\n    for ch in v0:\n        if ch == t[0]: res += t[0]\n        elif ch == t[2]: res += t[0]\n        elif ch == t[5]: res += t[2]\n        elif ch == t[20]: res += t[1]\n        elif ch == t[21]: res += t[2]\n        elif ch == t[22]: res += t[3]\n        elif ch == t[24]: res += t[4]\n        elif ch == t[25]:\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    def f(s):\n        return \"\".join(\n            [\n                \" \" if (s == \" \") else (f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    def c(v):\n        s = ''\n        for i in v:\n            if i == ' ':\n                s += i\n            else:\n                s += chr(ord(i) + 3)\n        return s\n    def a(v):\n        s = ''\n        for i in v:\n            if i == ' ':\n                s += i\n            else:\n                s += chr(ord(i) - 2)\n        return s\n    def t(v):\n        s = ''\n        for i in v:\n            if i == ' ':\n                s += i\n            else:\n                s += chr(ord(i) +\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # create a dictionary for mapping of alphabet\n    d4 = {'a':'c','b':'d','c':'e','d':'f','e':'g','f':'h','g':'i','h':'j','i':'k','j':'l','k':'m','l':'n','m':'o','n':'p','o':'q','p':'r','q':'s','r':'t','s':'u','t':'v','u':'w','v':'x','w':'y','x':'z','y':'a','z':'x'}\n    # map the values according to the dictionary\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    d = {'a':'c','b':'d','c':'e','d':'f','e':'g','f':'h','g':'i','h':'j','i':'k','j':'l','k':'m','l':'n','m':'o','n':'p','o':'q','p':'r','q':'s','r':'t','s':'u','t':'v','u':'w','v':'x','w':'y','x':'z','y':'a','z':'b'}\n    s = []\n    for i in v0:\n        s.append(i if i not in d\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/0",
+      "tokens": 329,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            n = abs(v0[i] - v0[j])\n            if n < v1:\n                return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) <= v1:\n                return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) <= v1:\n                return True\n            return False\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) <= v1:\n                return True\n    return False\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                return True\n    return False\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    # Initialize flag\n    flag = False\n    # Iterate over each element in the list\n    for i in range(len(v0) - 1):\n        # Check if the absolute difference between the current element and the next element is less than the given value\n        if abs(v0[i] - v0[i + 1]) < v1:\n            # Set flag to True\n            flag = True\n    # Return the flag\n    return flag\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0 <= v1 <= 1\n\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code here\n    pass\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0 < v1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = []\n    for i in range(len(v0) - 1):\n        for j in range(i + 1, len(v0)):\n            if abs(v0[i] - v0[j]) < v1:\n                result.append((v0[i], v0[j]))\n    return result\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    # Convert the input lists to sets\n    set_v0 = set(v0)\n    set_v1 = set(v1)\n    \n    # Find the intersection of the sets\n    intersection = set_v0.intersection(set_v1)\n    \n    # Check if the intersection is empty\n    if not intersection:\n        return False\n    \n    # Return True if the intersection is not empty\n    return True\n    # END SOLUTION\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code here\n    def diff(x, y):\n        return abs(x - y)\n    def find_closest(a, b):\n        closest = float('inf')\n        for i in range(len(a)):\n            for j in range(len(b)):\n                diff = diff(a[i], b[j])\n                if diff < closest:\n                    closest = diff\n        return closest\n    closest = find_closest(v0, v1)\n    return closest < v1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v1 <= max([abs(i - j) for i in v0 for j in v0]) <= v1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code here\n    # Convert the string to a list of integers\n    # Check if any two integers in the list are closer to each other than the given integer\n    # Return True if they are, otherwise return False\n    # Your code here\n    # Convert the string to a list of integers\n    # Check if any two integers in the list are closer to each other than the given integer\n    # Return True if they are, otherwise return False\n    # Your code here\n    # Convert the string to a list of integers\n    # Check if any two integers in the list are closer to\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Check if all elements in the list are numbers\n    if all(isinstance(i, (int, float)) for i in v0):\n        # Check if all elements in the list are unique\n        if len(v0) == len(set(v0)):\n            # Sort the list\n            v0.sort()\n            # Initialize the minimum difference to infinity\n            min_diff = float('inf')\n            # Iterate through the list\n            for i in range(len(v0) - 1):\n                # Calculate the difference between consecutive elements\n                diff = abs(v0[i] - v0[i + 1])\n                #\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/64",
+      "tokens": 147,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # Initialize the vowel count to 0\n    x0 = 0\n    # Iterate through each character in the string\n    for y0 in v0:\n        # Check if the character is a vowel\n        if y0 in 'aeiou' or (y0 == 'y' and y0 != v0[-1]):\n            # Increment the vowel count\n            x0 += 1\n    # Return the total count of vowels\n    return x0\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    k1 = 0\n    for i in v0:\n        if i in 'aeiou':\n            k1 += 1\n    if v0[-1] == 'y':\n        k1 += 1\n    return k1\n    pass\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return sum(\n        1\n        for c in v0\n        if c in \"aeiou\" or (c == \"y\" and v0[-1] == c)\n    )  # sum 1 for each vowel, including 'y' at the end of word\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    x1 = 0\n    s1 = ''\n    for i in v0:\n        s1 += i\n    s1 = s1.lower()\n    if s1[-1] == 'y':\n        for i in s1:\n            if i == 'a' or i == 'e' or i == 'i' or i == 'o' or i == 'u' or i == 'y':\n                x1 += 1\n    elif s1[-1] != 'y':\n        for i in s1:\n            if i == 'a' or i == 'e' or i\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v2 = 0\n    if 'y' in v0 and v0[-1] == 'y':\n        v2 += 1\n    for v3 in 'aeiou':\n        v2 += v0.count(v3)\n    return v2\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Write your code here:\n    vowels = \"aeiou\" + (v0[-1] if v0[-1].lower() == \"y\" else \"\")\n    return sum(1 for char in v0 if char.lower() in vowels)\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    i = 0\n    for j in v0:\n        i += int(j in 'aeiou' or (j == 'y' and j == v0[-1]))\n    return i\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    vowels = ['a', 'e', 'i', 'o', 'u']\n    count = 0\n    for i in range(len(v0)):\n        if v0[i] in vowels:\n            count += 1\n    if v0[-1] == 'y':\n        count += 1\n    return count\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    y_is_vowel = lambda c: c == 'y' and v0[-1] == 'y'\n    return sum(\n        1\n        for c in v0.lower()\n        if c in 'aeiou' or y_is_vowel(c)\n    )\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Check if 'y' is at the end and count vowels\n    return (v0[-1] == 'y' and 1) + sum(x in 'aeiou' for x in v0)\n\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return sum(v0[i] in 'aeiou' or (i == len(v0) - 1 and v0[i] == 'y') for i in range(len(v0))) Task\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return len([char for char in v0 if char in set('aeiou') or (char == 'y' and char == v0[-1])])\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    vowels = ['a', 'e', 'i', 'o', 'u', 'y']\n    return sum(1 for v in v0 if v.lower() in vowels)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return sum(v0.lower().count(v) for v in 'aeiou' + ('' if v0[-1] != 'y' else 'y'))```\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    vowels = set(\"aeiou\")\n    if v0[-1] == 'y':\n        vowels.add('y')\n    return sum(1 for c in v0 if c in vowels)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    vowels = ('a', 'e', 'i', 'o', 'u')\n    vowel_count = 0\n    for char in v0:\n        if char in vowels:\n            vowel_count += 1\n    return vowel_count\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return sum(v0[i] in 'aeiou' or (v0[i] == 'y' and i == len(v0) - 1) for i in range(len(v0)))\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return len([c for c in v0 if c in ('a', 'e', 'i', 'o', 'u', 'y') and (c == v0[-1] or c != v0[-1])])\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    vowels = {'a', 'e', 'i', 'o', 'u'}\n    return sum(1 for c in v0 if c in vowels)\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/60",
+      "tokens": 95,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (v0 * v0 + v0) // 2\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))  # sum of sequence from 1 to n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (v0 * (v0 + 1)) // 2\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    output = 0\n    for i in range(1, v0 + 1):\n        output += i\n    return output\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return (v0 * (v0 + 1)) // 2\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0*(v0+1)//2\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    result = 0\n    for i in range(1, v0 + 1):\n        result += i\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0+1))\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1)) % v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if v0 == 1:\n        return 1\n    return v0 + f0(v0-1)\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    s = 0\n    for i in range(1, v0 + 1):\n        s += i\n    return s\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(1, v0 + 1))\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return sum(range(v0))\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    n = 1\n    while n <= v0:\n        n += 1\n    return n - 1\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/2",
+      "tokens": 282,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"Return the decimal part of the number.\"\"\"\n    # BEGIN SOLUTION\n    return v0 - int(v0)\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Write your code here.\n    # You may use any built-in function.\n    # Your code should return the correct result for any valid input.\n    # You are not allowed to use any external library.\n    # The result should be accurate to at least 15 decimal places.\n    return v0 - int(v0) # integer division and then subtract from the original number to get the decimal part\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return v0 - int(v0)\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return v0 - int(v0)\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Returns the decimal part of the input floating point number.\n    \n    :param v0: A positive floating point number.\n    :return: The decimal part of the input number.\n    \"\"\"\n    intPart = int(v0)  # Extract the integer part\n    decPart = v0 - intPart  # Compute the decimal part\n    return decPart\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Returns the decimal part of a positive floating point number.\n\n    Parameters:\n    v0 (float): A positive floating point number.\n\n    Returns:\n    float: The decimal part of the number.\n    \"\"\"\n    return v0 - int(v0) # return the difference between the original number and its integer part, which is the decimal part.\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # your code here\n    return v0 - int(v0)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    from math import floor\n    return v0 - floor(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0-int(v0) if v0-int(v0)>0 else 0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0-int(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0-int(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    import math\n    return math.modf(v0)[0]\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    import math\n    return v0 - math.floor(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    int(v0)\n    v0 = v0 % 1\n    return v0\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return v0 - int(v0)\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/9",
+      "tokens": 218,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    # Time complexity: O(n)\n    # Space complexity: O(1)\n    # Initialize the answer list with the first element\n    ans = [v0[0]]\n    # Iterate through the rest of the elements\n    for x in v0[1:]:\n        # Append the maximum of the last element in the answer list and the current element\n        ans.append(max(x, ans[-1]))\n    # Return the result\n    return ans\n    # END SOLUTION\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    maxs = []  # Initialize an empty list to store the rolling maximums\n    m = 0  # Initialize a variable to store the current maximum\n    for x in v0:  # Iterate through each element in the input list\n        if x > m:  # If the current element is greater than the current maximum\n            m = x  # Update the current maximum to the current element\n        maxs.append(m)  # Append the current maximum to the list of rolling maximums\n    return maxs  # Return the list of rolling maximums\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    max_so_far = v0[0]\n    max_so_far_list = [max_so_far]\n    for i in range(1, len(v0)):\n        max_so_far = max(max_so_far, v0[i])\n        max_so_far_list.append(max_so_far)\n    return max_so_far_list\n    # END SOLUTION\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    result = []\n    for i in range(len(v0)):\n        max_so_far = max(v0[:i+1])\n        result.append(max_so_far)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    result = []\n    max_so_far = float('-inf')\n    for value in v0:\n        max_so_far = max(max_so_far, value)\n        result.append(max_so_far)\n    return result\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the result list with the first element of v0\n    r = [v0[0]]\n    # Iterate over the elements in v0 starting from the second element\n    for (i, x) in enumerate(v0[1:], start=1):\n        # If the current element is greater than the last element in the result list,\n        # append it to the result list; otherwise, append the last element in the result list\n        r.append(max(x, r[-1]))\n    # Return the result list\n    return r\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Create an empty list to store the rolling maximum values\n    result = []\n    # Traverse through the list\n    for x in v0:\n        # Append the maximum value found so far to the result list\n        result.append(max(result[-1], x) if result else x)\n    return result\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n    # Hint: Use a max heap to solve the problem\n    pass\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    result = []\n    maxi = float('-inf')\n    for x in v0:\n        maxi = max(maxi, x)\n        result.append(maxi)\n    return result\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    n = len(v0)\n    # Initialize result list with the same length as input list\n    result = [0] * n\n    # Set the first element as the maximum (since it's the only element so far)\n    result[0] = v0[0]\n    # Iterate through the list starting from the second element\n    for i in range(1, n):\n        # If the current element is greater than the current maximum, update the maximum\n        if v0[i] > result[i-1]:\n            result[i] = v0[i]\n        # If the current element is less than\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Initialize result list with first element\n    result = [v0[0]]\n    # Iterate over elements starting from the second\n    for i in range(1, len(v0)):\n        # Append the maximum of the last element and the current element\n        result.append(max(result[-1], v0[i]))\n    # Return the result list\n    return result\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # TODO: Write code here\n    result = []\n    max_val = float('-inf')\n    for val in v0:\n        if val > max_val:\n            max_val = val\n        result.append(max_val)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your solution goes here\n    # Task: Given a list of integers, return a list of the same length where each element is the maximum of all\n    # elements from the original list up to the current index.\n    # Example: Given [1,2,3,4], return [1,2,3,4]\n    # Example: Given [1,2,3,4], return [4,4,4,4]\n    # Example: Given [4,3,2,1], return [4,4,4,4]\n    # Example: Given [1,1,\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    result = []\n    if not v0:\n        return result\n    result.append(v0[0])\n    for i in range(1, len(v0)):\n        result.append(max(result[-1], v0[i]))\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    result = []\n    max_val = float('-inf')\n    for num in v0:\n        max_val = max(max_val, num)\n        result.append(max_val)\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialization\n    if len(v0) == 0:\n        return []\n    # Initialization\n    res = [v0[0]]\n    for i in range(1, len(v0)):\n        # Update the result\n        res.append(max(res[-1], v0[i]))\n    return res\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    results = []\n    for i in range(len(v0)):\n        results.append(max(v0[:i+1]))\n    return results\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    t = []\n    for i in range(len(v0)):\n        if i == 0:\n            t.append(v0[i])\n        else:\n            t.append(max(t[-1], v0[i]))\n    return t\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element in the list `v0`.\n    # Task: Find the maximum element\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    def f(x):\n        max_val = float('-inf')\n        for val in x:\n            if val > max_val:\n                max_val = val\n        return max_val\n    return [f(x) for x in v0]\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/11",
+      "tokens": 155,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    return bin(int(v0, 2) ^ int(v1, 2))[2:]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = ''\n    for i in range(len(v0)):\n        result += str(int(v0[i]) ^ int(v1[i]))\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert inputs to integers\n    x, y = int(v0, 2), int(v1, 2)\n    # Perform binary XOR and convert back to string\n    return bin(x ^ y)[2:]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Write your code here\n    return bin(int(v0, 2) ^ int(v1, 2))[2:]  # Convert to integers, perform XOR, and convert back to binary string\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return str(int(v0, 2) ^ int(v1, 2))\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return bin(int(v0, 2) ^ int(v1, 2))[2:]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert binary strings to integers and perform XOR\n    result = int(v0, 2) ^ int(v1, 2)\n    # Convert the result back to binary string and return\n    return bin(result)[2:]\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = ''\n    for i in range(len(v0)):\n        result += str(int(v0[i]) ^ int(v1[i]))\n    return result\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return '1111'  # TODO: implement me\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert strings to integers with base 2 (binary)\n    i0 = int(v0, 2)\n    i1 = int(v1, 2)\n    # Perform bitwise XOR operation\n    xor_result = i0 ^ i1\n    # Convert the result back to a binary string and remove the '0b' prefix\n    return bin(xor_result)[2:] if xor_result > 0 else '0'  # Return '0' if the result is 0\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    # Task: Implement a function to perform binary XOR on two binary strings.\n    # Input: Two binary strings (v0 and v1).\n    # Output: A binary string representing the result of binary XOR.\n    # Example: f0('1', '0') should return '1'.\n    # Hint: Use Python built-in functions to convert strings to integers, perform XOR, and then convert the result back to a binary string.\n    # Note: The XOR operation is performed bit by bit, and the result is a new binary string.\n\n    # Step 1: Convert the binary strings to integers\n    int_v\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code goes here\n    return\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return int(v0) ^ int(v1)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return ''.join(x if x == y else '1' for x, y in zip(v0, v1))\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return bin(int(v0, 2) ^ int(v1, 2))[2:].zfill(2)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Convert the strings to integers\n    int_v0 = int(v0, 2)\n    int_v1 = int(v1, 2)\n\n    # Perform bitwise AND operation\n    result_int = int_v0 & int_v1\n\n    # Convert the result back to a string\n    result_str = bin(result_int)[2:]\n\n    return result_str\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    i = 0\n    t = ''\n    while i < len(v0):\n        t += str(int(v0[i]) ^ int(v1[i]))\n        i += 1\n    return t\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return int(v0) ^ int(v1)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return bin(int(v0, 2) ^ int(v1, 2))[2:]\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return f'{int(v0, 2) ^ int(v1, 2):b}'\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/13",
+      "tokens": 105,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    while True:\n        if v0 == v1:\n            return v0\n        elif v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v0 != v1:\n        if v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n\n    return v0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    while v1 != 0:\n        v0, v1 = v1, v0 % v1\n    return v0\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n    return v0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v0 != v1:\n        if v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n    return v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # BEGIN SOLUTION\n    while v0 != v1:\n        if v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n    return v0\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v0 != v1:\n        if v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n    return v0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    result = 0\n    # TODO: calculate greatest common divisor of v0 and v1\n    return result\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while True:\n        if v0 == 0:\n            return v1\n        elif v1 == 0:\n            return v0\n        if v0 > v1:\n            v0 -= v1\n        else:\n            v1 -= v0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        (v0, v1) = (v1, v0 % v1)\n    return abs(v0)\n\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    return gcd(v0, v1)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n    return v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return None\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n        return v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n    return v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    def gcd(a, b):\n        return b if a == 0 else gcd(b, a % b)\n    return gcd(v0, v1)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n    return v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    while v1:\n        v0, v1 = v1, v0 % v1\n    return v0\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Greatest Common Divisor (GCD) of two numbers\n    # https://en.wikipedia.org/wiki/Greatest_common_divisor\n    # https://www.geeksforgeeks.org/greatest-common-divisor-of-two-numbers/\n    # Euclidean algorithm\n    # gcd(a, b) = gcd(b, a mod b)\n    # gcd(a, b) = gcd(a mod b, b)\n    # gcd(a, b) = gcd(b, a mod b)\n    # gcd(a, b) = gcd(b, c)\n    # gcd(10, 20) = gcd(20\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return gcd(v0, v1)\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/14",
+      "tokens": 136,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    l0 = len(v0)\n    return [v0[0:i0] for i0 in range(1, l0 + 1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    :type v0: str\n    :rtype: List[str]\n    \"\"\"\n    # BEGIN SOLUTION\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return list(accumulate(v0, initial=''))[1:]\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0) + 1)]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Given a string, return a list of all prefixes from shortest to longest\n    # Example: prefixes(\"abcd\") = [\"a\", \"ab\", \"abc\", \"abcd\"]\n    # Hint: Use slicing to generate prefixes\n    # Hint: Use list comprehension to generate list of prefixes\n    # Hint: Use range() to generate list of indices for prefixes\n    # Hint: Use list slicing to generate prefixes\n    # Hint: Use list concatenation to combine list of prefixes\n    # Hint: Use list concatenation to combine list of prefixes\n    # Hint: Use list concatenation to combine list\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:ii] for ii in range(1, len(v0)+1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [v0[:i] for i in range(1, len(v0)+1)]\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Task: Task Return List of Prefixes of the Input String\n    # Input: A string\n    # Output: List of prefixes of the input string\n    # Example: f0('abc') returns ['a', 'ab', 'abc']\n    # Note: Task is to return all prefixes of the input string from shortest to longest\n    # Task is to return a list of all prefixes of the input string from the shortest to the longest\n    # The prefixes are to be returned in the order they are found\n    # The prefixes are to be returned in the order they are found from the shortest to the\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    t = []\n    for i in range(len(v0)):\n        t.append(v0[:i+1])\n    return t\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return [''.join(t) for t in zip(*[(v0[i:i+1]) for i in range(len(v0))])]]\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    return [''.join(t) for t in zip(*[(t[i] for i in range(len(t))) for t in [v0]]))]\n\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/15",
+      "tokens": 200,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    # Initialize an empty list to store the numbers\n    l0 = []\n    # Loop from 0 to v0 inclusive\n    for i in range(v0 + 1):\n        # Append each number to the list\n        l0.append(i)\n    # Convert the list of numbers to a string with space-delimited values\n    s0 = \" \".join(str(i) for i in l0)\n    # Return the resulting string\n    return s0\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return ' '.join(str(x) for x in range(v0 + 1))  # join converts list to string with spaces\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return ' '.join(str(x) for x in range(v0+1))\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    a = []\n    for i in range(v0 + 1):\n        a.append(str(i))\n    return ' '.join(a)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    return \" \".join(str(i) for i in range(v0 + 1))\n    # END SOLUTION\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a list of numbers from 0 to v0 inclusive\n    numbers = list(range(v0 + 1))\n    # Convert each number to a string\n    str_numbers = list(map(str, numbers))\n    # Join the string representations with spaces\n    result = ' '.join(str_numbers)\n    return result\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Generate space-separated numbers from 0 to n inclusive\n    return ' '.join(str(x) for x in range(v0 + 1))\n    \n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a list of numbers from 0 to v0 inclusive\n    # Convert each number to a string\n    # Join the string representations with a space\n    return ' '.join(str(x) for x in range(v0 + 1))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a list of numbers from 0 to v0 inclusive\n    numbers = list(range(v0 + 1))\n    # Convert each number to a string\n    str_numbers = [str(number) for number in numbers]\n    # Join the string representations with spaces\n    result = ' '.join(str_numbers)\n    return result\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize an empty list to store the numbers\n    a = []\n    # Loop through the range from 0 to v0 inclusive\n    for i in range(v0 + 1):\n        # Append each number to the list\n        a.append(i)\n    # Join the list elements into a space-delimited string and return\n    return ' '.join(map(str, a))\n\n",
+            "pass": true
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Create a range from 0 to v0 (inclusive)\n    # Convert the range to a list of strings\n    # Join the list with a space to form the result\n    return ' '.join([str(i) for i in range(v0 + 1)])\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    return ' '.join(str(i) for i in range(v0 + 1))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a range from 0 to v0 (inclusive) and convert each element to a string\n    return ' '.join(str(x) for x in range(v0 + 1))\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return ' '.join(str(x) for x in range(v0 + 1))\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Create a list of numbers from 0 to v0\n    # Convert the list to a string with elements separated by a space\n    return ' '.join([str(i) for i in range(v0 + 1)])\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Initialize the result string\n    result = \"\"\n    # Loop from 0 to v0\n    for i in range(v0 + 1):\n        # Append the current number followed by a space\n        result += str(i) + \" \"\n    # Return the result string, removing the trailing space\n    return result.strip()\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    s = ''\n    for i in range(v0+1):\n        s += str(i) + ' '\n    return s.strip()\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    return ' '.join(str(i) for i in range(v0 + 1)) if v0 >= 0 else ''\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    result = ''\n    for i in range(v0 + 1):\n        result += str(i) + ' '\n    return result.strip()\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    result = ''\n    for i in range(v0 + 1):\n        result += str(i) + ' '\n    # Removing trailing space\n    result = result.strip()\n    return result\n\n",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/18",
+      "tokens": 118,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0, v1):\n    x = 0\n    while v1 in v0:\n        x += 1\n        v0 = v0[v0.find(v1) + 1:]\n    return x\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    count = 0\n    start = 0\n    while start < len(v0):\n        pos = v0.find(v1, start)\n        if pos != -1:\n            count += 1\n            start = pos + 1\n        else:\n            break\n    return count\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return sum(v0[i:].startswith(v1) for i in range(len(v0)))\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0, v1):\n    cnt = 0\n    i = 0\n    while i < len(v0):\n        if v0[i:i+len(v1)] == v1:\n            cnt += 1\n            i += len(v1)\n        else:\n            i += 1\n    return cnt\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    # Your code here\n    count = 0\n    index = 0\n    while index < len(v0):\n        if v0[index:index+len(v1)] == v1:\n            count += 1\n            index += 1\n        else:\n            index += 1\n    return count\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    count = 0\n    # Iterate through the string and check for the substring\n    for i in range(len(v0) - len(v1) + 1):\n        if v0[i:i+len(v1)] == v1:\n            count += 1\n    return count\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    count = 0\n    start = 0\n    while start <= len(v0) - len(v1):\n        if v0[start:start + len(v1)] == v1:\n            count += 1\n            start += 1\n        else:\n            start += 1\n    return count\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0.count(v1)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return 0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0.count(v1)\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0, v1):\n    return v0.count(v1)\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/20",
+      "tokens": 324,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    closest_pair = None\n    closest_distance = float(\"inf\")\n\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            diff = abs(v0[i] - v0[j])\n            if diff < closest_distance:\n                closest_distance = diff\n                closest_pair = (min(v0[i], v0[j]), max(v0[i], v0[j]))\n\n    return closest_pair\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    result = ()\n    diff = float('inf')\n    for i in range(len(v0)-1):\n        for j in range(i+1, len(v0)):\n            d = abs(v0[i]-v0[j])\n            if d < diff:\n                diff = d\n                result = tuple(sorted((v0[i], v0[j])))\n\n    return result\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    if len(v0) < 2:\n        return None\n\n    # Sort the list to make it easier to find the closest pair\n    v0.sort()\n\n    # Initialize variables to track the closest pair and the smallest difference\n    closest_pair = None\n    smallest_diff = float('inf')\n\n    # Iterate through the list to find the closest pair\n    for i in range(len(v0) - 1):\n        diff = v0[i+1] - v0[i]\n        if diff < smallest_diff:\n            smallest_diff = diff\n            closest_pair = (v0[i], v0[i+1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    x1, x2 = v0[0], v0[1]\n    for i in range(len(v0) - 1):\n        x11, x12 = v0[i], v0[i + 1]\n        if abs(x11 - x12) < abs(x1 - x2):\n            x1, x2 = x11, x12\n\n    return (x1, x2) if x1 < x2 else (x2, x1)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\" Return two closest numbers from list \"\"\"\n    # sort the list\n    v = sorted(v0)\n    # find the two closest numbers\n    min_diff = float('inf')\n    closest_pair = (None, None)\n    for i in range(len(v) - 1):\n        diff = v[i + 1] - v[i]\n        if diff < min_diff:\n            min_diff = diff\n            closest_pair = (v[i], v[i + 1])\n    return closest_pair\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    res = (v0[0], v0[1])\n    dres = abs(v0[0] - v0[1])\n    for i in range(len(v0)):\n        for j in range(i+1, len(v0)):\n            d = abs(v0[i] - v0[j])\n            if d < dres:\n                dres = d\n                res = (v0[i], v0[j])\n    return sorted(res)\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    delta = float('inf')\n    a = 0\n    b = 0\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            delta_new = abs(v0[i] - v0[j])\n            if delta_new < delta:\n                a = v0[i]\n                b = v0[j]\n                delta = delta_new\n    if a > b:\n        return b, a\n    else:\n        return a, b\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Sort the list to make it easier to find the closest pair\n    sorted_v0 = sorted(v0)\n    # Initialize variables to store the closest pair\n    closest_pair = (sorted_v0[0], sorted_v0[1])\n    # Initialize the smallest difference to a large number\n    smallest_diff = abs(sorted_v0[1] - sorted_v0[0])\n\n    # Iterate through the sorted list and compare each pair of adjacent elements\n    for i in range(1, len(sorted_v0) - 1):\n        diff = abs(sorted_v0[i + 1] - sorted_v0\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    d = sorted([(v, abs(v - i)) for i in v0 for v in v0 if i != v], key=lambda x: x[1])\n    return (d[0][0], d[1][0]) if d[1][1] > 0 else (d[0][0], d[0][0])\n\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    d = {i: abs(i - j) for i in v0 for j in v0 if i != j}\n    return min(d, key=lambda x: d[x]), min(d, key=lambda x: d[x]) if d[min(d, key=lambda x: d[x])] == 0 else max(d, key=lambda x: d[x])\n\n\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    # Sort the values first\n    v0 = sorted(v0)\n    # Find the pair that is closest\n    closest_pair = (v0[i], v0[i + 1]) for i in range(len(v0) - 1)\n    # Return the pair with the smallest difference\n    return closest_pair\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Sort the list\n    v0 = sorted(v0)\n    # Initialize the minimum difference to a large number\n    min_diff = float('inf')\n    # Initialize the result\n    result = None\n    # Iterate through the list\n    for i in range(len(v0) - 1):\n        # Compute the difference between consecutive elements\n        diff = abs(v0[i] - v0[i + 1])\n        # If the difference is smaller than the current minimum difference\n        if diff < min_diff:\n            # Update the minimum difference and the result\n            min_diff = diff\n            result =\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v = sorted(v0)\n    d = []\n    for i in range(len(v)-1):\n        if v[i+1] - v[i] < 0:\n            d.append((v[i], v[i+1]))\n    return d\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    closest_pair = (None, None)\n    min_diff = float('inf')\n    for i in range(len(v0)):\n        for j in range(i + 1, len(v0)):\n            diff = abs(v0[i] - v0[j])\n            if diff < min_diff:\n                closest_pair = (v0[i], v0[j])\n                min_diff = diff\n    return closest_pair\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    # Your code here\n    #\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    assert v0\n    # BEGIN SOLUTION\n    # Sort the list and find the two adjacent elements that are closest to each other\n    v0.sort()\n    closest_pair = (v0[i+1] - v0[i] for i in range(len(v0) - 1))\n    # Return the pair of closest elements\n    return tuple(v0[i:i+2] for i in range(len(v0) - 1) if closest_pair == min(closest_pair))\n    # END SOLUTION\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    closest_pair = (min(v0), max(v0))\n    for i in range(len(v0)-1):\n        if abs(v0[i]-v0[i+1]) < abs(closest_pair[0]-closest_pair[1]):\n            closest_pair = (v0[i], v0[i+1])\n    return closest_pair\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    v0.sort()\n    return [v0[i] for i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range(len(v0)) if i in range\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Your code here\n    # First, we sort the list to make it easier to find the closest pair\n    sorted_v0 = sorted(v0)\n    # Then, we find the minimum difference between two adjacent elements\n    min_diff = min(abs(sorted_v0[i] - sorted_v0[i+1]) for i in range(len(sorted_v0)-1))\n    # Finally, we find the pair of elements that have this minimum difference\n    closest_pair = [sorted_v0[i] for i in range(len(sorted_v0)-1) if abs(sorted_v0[i] - sorted_v0[i+1\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n  if v0:\n    # Filter out non-numeric values and sort\n    numeric_values = sorted(filter(lambda x: isinstance(x, (int, int)), v0))\n    # Find the minimum absolute difference\n    diffs = [(abs(x - y)) for x, y in zip(numeric_values, numeric_values[1:])]\n    min_diff_index = diffs.index(min(diffs))\n    # Return the pair with the minimum difference\n    return numeric_values[min_diff_index:min_diff_index+2]\n  else:\n    return [] # Return empty list if input is None\n",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "HumanEval/21",
+      "tokens": 464,
+      "conditions": {
+        "exact": [
+          {
+            "code": "def f0(v0):\n    f = lambda x: (x - min(v0)) / (max(v0) - min(v0))\n    return list(map(f, v0)) if len(v0) > 1 else []  # Return an empty list if v0 has only one element\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    Transform list of numbers into new list where the smallest number becomes 0 and the largest becomes 1.\n\n    :param v0: List of numbers (at least two elements).\n    :return: New list of numbers after transformation.\n    \"\"\"\n    # Calculate the minimum and maximum values in the list\n    v0_min = min(v0)\n    v0_max = max(v0)\n\n    # Compute the range of the list\n    v0_range = v0_max - v0_min\n\n    # If the range is zero, all elements are the same, return a list of zeros\n    if v0\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    :type v0: List[float]\n    :rtype: List[float]\n    \"\"\"\n    v1 = list(sorted(v0))\n    return [(x - v1[0]) / (v1[-1] - v1[0]) for x in v0] if v1[-1] > v1[0] else [0.0] * len(v0)\n\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n\n    # BEGIN SOLUTION\n    # Find the minimum and maximum values in the list\n    min_val = min(v0)\n    max_val = max(v0)\n    \n    # Check if the range is zero (all elements are the same)\n    if min_val == max_val:\n        return [0.0] * len(v0)\n    \n    # Apply the linear transformation: (x - min_val) / (max_val - min_val)\n    transformed = [(x - min_val) / (max_val - min_val) for x in v0]\n    \n    return transformed\n    #\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Your code goes here\n    v0 = sorted(v0)\n    v1 = [0] * len(v0)\n    v1[v0.index(min(v0))] = 0\n    v1[v0.index(max(v0))] = 1\n    for i in range(len(v0)):\n        if v0[i] != min(v0) and v0[i] != max(v0):\n            v1[i] = (v0[i] - min(v0)) / (max(v0) - min(v0))\n    return v1\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    low = min(v0)\n    hi = max(v0)\n    assert hi > low\n    return [(x - low) / (hi - low) for x in v0]\n    # END SOLUTION\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    v1 = sorted(v0)\n    v2 = [(x - v1[0]) / (v1[-1] - v1[0]) for x in v0]\n    return v2\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # TODO: ADD YOUR CODE HERE\n    import numpy as np\n    v = np.array(v0)\n    v = (v - v.min()) / (v.max() - v.min())\n    return v.tolist()\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    assert len(v0) >= 2\n    # Your code here\n    # BEGIN SOLUTION\n    min_val = min(v0)\n    max_val = max(v0)\n    # END SOLUTION\n    # BEGIN SOLUTION\n    transformed_list = [(x - min_val) / (max_val - min_val) for x in v0]\n    # END SOLUTION\n    return transformed_list\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # BEGIN SOLUTION\n    # We want to find the max and min of our list\n    max_ = max(v0)\n    min_ = min(v0)\n    # We want to scale the list such that the max is 1 and the min is 0\n    # So we can just subtract the min and then divide by the range\n    # We first find the range by subtracting the min from the max\n    range_ = max_ - min_\n    # Then we can apply our transform to every element of the list\n    # We can use list comprehension to do this\n    # We have\n",
+            "pass": false
+          }
+        ],
+        "91": [
+          {
+            "code": "def f0(v0):\n    return v0/v0\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # TODO\n    v = v0\n    min_v = min(v)\n    max_v = max(v)\n    v = [(max_v - x) / (max_v - min_v) for x in v]\n    return v\n\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    max_v = max(v0)\n    min_v = min(v0)\n    return [(x - min_v) / (max_v - min_v) for x in v0]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    def f(v):\n        return v / max(abs(x) for x in v)\n    return f(v0)\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    def f(x):\n        return (x - min(v0)) / (max(v0) - min(v0))\n    v1 = list(map(f, v0))\n    return v1\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Convert to float\n    floats = [float(x) for x in v0]\n\n    # Get the range of the list\n    range_ = max(floats) - min(floats)\n\n    # If the range is 0, return the original list\n    if range_ == 0:\n        return [x for x in v0]\n\n    # Otherwise, return the list with each element normalized\n    return [float((x - min(floats)) / range_) for x in floats]\n\n",
+            "pass": true
+          },
+          {
+            "code": "def f0(v0):\n    # Ensure the list is not empty\n    if not v0:\n        return []\n    # Sort the list and find the minimum and maximum values\n    v0.sort()\n    v_min = v0[0]\n    v_max = v0[-1]\n    # Map the values to the new range [0, 1]\n    if v_min == v_max:\n        # If all values are the same, return a list of the same value\n        return [0.0] * len(v0)\n    else:\n        # Map the values to the new range [0, 1]\n        return [(x\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    # Convert the list to a numpy array\n    v = np.array(v0)\n    # Compute the minimum and maximum values\n    v_min = np.min(v)\n    v_max = np.max(v)\n    # Normalize the values\n    v_normalized = (v - v_min) / (v_max - v_min)\n    # Return the result\n    return v_normalized\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    f0(v0)\n    return\n",
+            "pass": false
+          },
+          {
+            "code": "def f0(v0):\n    \"\"\"\n    \"\"\"\n    v0 = [float(x) for x in v0]\n    v0 = sorted(v0)\n    v0 = [x - v0[0] for x in v0]\n    v0 = [x / (v0[-1] - v0[0]) for x in v0]\n    return v0\n\n",
+            "pass": false
+          }
+        ]
+      }
+    }
+  ]
+}

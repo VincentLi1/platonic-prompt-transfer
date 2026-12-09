@@ -96,6 +96,28 @@ The spec and examples have a median length of 142 tokens and range from 82 to 66
 
 On the 34 prompts longer than 128 tokens, the 7B’s pooled native cache passed 21 tasks, compared with 23 for its exact cache. The 4B’s pooled cache passed 0 of those 34, compared with 21 for its exact cache. The four checkpoints differ in architecture, training, or weight precision, so this comparison measures the tested checkpoints. [Length-filtered results and storage](outputs/neuralese_kv_pilot_report.md#native-caches-capped-at-128-slots)
 
+## Sampled KV compression on coding benchmarks
+
+Qwen2.5-Coder-7B-Instruct (3-bit MLX) prefills the task prefix and generates code from the exact or pooled cache plus a short text suffix. Sampling uses temperature 0.7, top-k 40, and a 128-token continuation limit. HumanEval and APPS use the sanitized MBPP pilot layout with a task description, five task-specific input/output examples, and a function signature. The unit tests check the generated function on held-out cases.
+
+| Benchmark | Cache | Pass@1 | Pass@3 | Pass@5 | Pass@10 |
+|:---|:---|---:|---:|---:|---:|
+| Sanitized MBPP pilot | Exact | 64.6% | 52/64 (81.3%) | — | — |
+| Sanitized MBPP pilot | 80 slots | 51.0% | 47/64 (73.4%) | — | — |
+| Original-format MBPP test split | Exact | 36.7% | 259/500 (51.8%) | — | — |
+| Original-format MBPP test split | 80 slots | 12.7% | 113/500 (22.6%) | — | — |
+| HumanEval pilot | Exact | 63.7% | 82.9% | 89.9% | 29/30 (96.7%) |
+| HumanEval pilot | 91 slots | 40.7% | 64.2% | 73.1% | 24/30 (80.0%) |
+| APPS pilot | Exact | 31.7% | 50.4% | 59.5% | 22/30 (73.3%) |
+| APPS pilot | 120 slots | 19.0% | 33.6% | 40.2% | 15/30 (50.0%) |
+| APPS pilot | 180 slots | 22.7% | 37.8% | 44.2% | 15/30 (50.0%) |
+
+Pass@k estimates the chance of at least one passing program in k attempts from the saved draws for each task. At the full attempt count it is the fraction of tasks solved. Each artifact contains the per-task programs, pass decisions, and prefix length. [Sanitized MBPP pilot](outputs/results_neuralese_mbpp_kv_passn_pilot.json) · [Original-format MBPP](outputs/results_neuralese_mbpp_kv_passn_mbpp.json) · [HumanEval](outputs/results_neuralese_mbpp_kv_passn_mbppstyle_humaneval_pass10.json) · [APPS](outputs/results_neuralese_mbpp_kv_passn_mbppstyle_apps_pass10.json)
+
+The two MBPP runs differ in task mix, examples, output format, and test version. On the 64 shared tasks, rescoring the pilot programs on the original tests gave 46/64 with exact KV and 43/64 at 80 slots. Programs generated with the original-format setup scored 39/64 and 16/64 on those same tests. This comparison captures the combined effect of the generation setup changes. [Paired rescore](outputs/results_neuralese_mbpp_kv_diagnose.json)
+
+The APPS sample contains 12 test and 18 train tasks, all used for evaluation. Six prefixes already fit in 180 slots and reuse the exact cache. On the 24 longer prefixes, exact KV solved 18, 120 slots solved 10, and 180 slots solved 11 at pass@10. Across all 30 tasks, the caps saved 49.8% and 28.1% of exact prefix KV bytes, respectively.
+
 ## Multimodal steering
 
 The laptop replication of Murphy and Brostow's Jacobian-space result used Pythia-160M and DeiT-Tiny. Matched text → vision and vision → text rotations gave +2.53 and +2.44 nats of mean target-relative logit lift, versus +0.16 and +0.13 with shuffled maps. Within-modality steering was stronger in the matched comparisons. The grounded vision-to-text pilot recovered zero exact answers through mapped activations. Audio results are exploratory. [Replication, photo QA, and audio results](outputs/jspace_replication_report.md)

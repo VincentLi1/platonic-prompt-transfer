@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" aria-labelledby="title description">
+  <title id="title">Code generation from a transferred KV cache</title>
+  <desc id="description">The donor call reads a Python spec and worked examples. It sends its exact cache for the baseline or a pooled cache for the compression experiment. The recipient call uses the same model checkpoint and gets the function signature as its text input. Generated code is scored by held-out tests.</desc>
+  <rect width="960" height="348" rx="20" fill="#101a29"/>
+
+  <g fill="#1c293b" stroke="#43576b">
+    <rect x="28" y="24" width="242" height="47" rx="10"/>
+    <rect x="690" y="24" width="242" height="47" rx="10"/>
+    <rect x="690" y="273" width="242" height="47" rx="10"/>
+  </g>
+  <g fill="#172437" stroke="#536a81">
+    <rect x="28" y="110" width="242" height="124" rx="14"/>
+    <rect x="690" y="110" width="242" height="124" rx="14"/>
+  </g>
+  <rect x="313" y="110" width="334" height="124" rx="14" fill="#123036" stroke="#429a91"/>
+
+  <path d="M149 71v27M811 71v27M811 234v27" fill="none" stroke="#a8b8c9" stroke-width="2"/>
+  <path d="M144 98h10l-5 8zM806 98h10l-5 8zM806 261h10l-5 8z" fill="#a8b8c9"/>
+  <path d="M270 172h30M647 172h30" fill="none" stroke="#58dfcb" stroke-width="2"/>
+  <path d="M300 167v10l8-5zM677 167v10l8-5z" fill="#58dfcb"/>
+
+  <g text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <g fill="#eaf2fb" font-size="16" font-weight="600">
+      <text x="149" y="53">Python spec + examples</text>
+      <text x="811" y="53">Function signature</text>
+      <text x="811" y="302">Run held-out tests</text>
+    </g>
+    <g fill="#f3f7ff" font-size="23" font-weight="700">
+      <text x="149" y="160">Donor call</text>
+      <text x="480" y="150">KV cache handoff</text>
+      <text x="811" y="160">Recipient call</text>
+    </g>
+    <g fill="#c3d1df" font-size="17">
+      <text x="149" y="189">Reads the spec</text>
+      <text x="811" y="189">Writes Python code</text>
+      <text x="480" y="181">Exact cache or pooled slots</text>
+    </g>
+    <text x="480" y="207" fill="#7cebdc" font-size="16" font-weight="600">Zero text tokens sent</text>
+    <text x="349" y="302" fill="#c3d1df" font-size="17">Both calls use the same model checkpoint.</text>
+  </g>
+</svg>
